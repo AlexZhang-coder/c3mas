@@ -1,5 +1,7 @@
 # C³-MAS: Closed-loop Cross-cultural Communication Multi-Agent System
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21605554.svg)](https://doi.org/10.5281/zenodo.21605554)
+
 Code, frozen measured outputs, and derived non-identifying data artifacts accompanying the manuscript:
 
 > Nan Zhang, Jingcheng Zhang. *C³-MAS: a closed-loop cross-cultural communication multi-agent system* (manuscript under review, 2026).
@@ -80,4 +82,6 @@ Only public content was analyzed. Per X platform terms and the paper's availabil
 
 ## License and citation
 
-Code and derived artifacts are released under the MIT License (see `LICENSE`). If you use this repository, please cite the paper (see `CITATION.cff`; the entry will be updated with the DOI upon acceptance).
+Code and derived artifacts are released under the MIT License (see `LICENSE`). If you use this repository, please cite the paper (see `CITATION.cff`; the entry will be updated with the paper DOI upon acceptance).
+
+Release v1.0.0 of this repository is permanently archived at Zenodo: [10.5281/zenodo.21605554](https://doi.org/10.5281/zenodo.21605554).

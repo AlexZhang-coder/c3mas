@@ -9,7 +9,8 @@ authors:
 version: "1.0.0"
 date-released: "2026-07-26"
 license: MIT
-repository-code: "https://github.com/REPLACE-WITH-YOUR-USERNAME/c3mas"
+doi: "10.5281/zenodo.21605554"
+repository-code: "https://github.com/AlexZhang-coder/c3mas"
 preferred-citation:
   type: article
   title: "C3-MAS: a closed-loop cross-cultural communication multi-agent system with evidence-grounded persona alignment and fixed-condition counterfactual risk evaluation"
