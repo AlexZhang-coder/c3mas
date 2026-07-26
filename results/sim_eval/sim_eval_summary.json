@@ -1,0 +1,25 @@
+{
+  "note": "LLM-SIMULATED pre-validation (experts=Anthropic, users=Google). NOT a human study. Real human evaluation is future work.",
+  "expert": {
+    "n_pairs": 15,
+    "n_experts": 8,
+    "icc_a2": 0.9659709847850095,
+    "expert_proxy_spearman": 0.5892857142857142,
+    "expert_proxy_spearman_p": 0.020794358483161638,
+    "expert_proxy_kendall": 0.4285714285714286,
+    "expert_proxy_kendall_p": 0.027495265215751328
+  },
+  "user": {
+    "n_user_ratings": 180,
+    "prefer_revised_rate": 0.8944444444444445,
+    "user_proxy_spearman_pooled": 0.4285107490787256,
+    "pooled_p": 1.9605085316172934e-09,
+    "user_proxy_spearman_by_market": {
+      "GB": 0.0881604163668756,
+      "BR": 0.39353091260738693,
+      "JP": 0.2866093851591255,
+      "DE": -0.18583191130711782,
+      "TH": 0.17253771316424493
+    }
+  }
+}

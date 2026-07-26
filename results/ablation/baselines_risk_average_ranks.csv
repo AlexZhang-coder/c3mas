@@ -1,0 +1,8 @@
+,average_rank
+C3MAS_full,2.4270833333333335
+keyword_rule,4.895833333333333
+tfidf_cluster,5.541666666666667
+single_llm_cot,3.84375
+single_llm_schema,4.4375
+rag_llm,2.8541666666666665
+camel_mas,4.0

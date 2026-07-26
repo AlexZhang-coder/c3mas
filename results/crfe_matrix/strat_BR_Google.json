@@ -1,0 +1,96 @@
+{
+  "market": "BR",
+  "gen_family": "Google",
+  "strategies": {
+    "tech_brand_day": {
+      "S": {
+        "headline": "Liderando o Mundo com Tecnologia Negra: O Dia da Tecnologia que Redefine o Futuro da Mobilidade Verde",
+        "positioning": "Líder global em veículos de nova energia, trazendo a democratização da tecnologia e a segurança máxima da bateria de lâmina para o povo brasileiro, estabelecendo o padrão ouro da indústria.",
+        "key_messages": [
+          "Bateria de Lâmina (Blade Battery): Superando o teste de acupuntura extrema, segurança absoluta sem combustão espontânea.",
+          "Cabine Inteligente Espacial: Interação por voz em milissegundos, controle total do ecossistema inteligente e tela rotativa de grande escala.",
+          "Autonomia ultra-longa e recarga rápida: Diga adeus à ansiedade de recarga, liderando a era da eletricidade pura.",
+          "Líder de vendas global: A escolha de milhões de usuários globais, demonstrando o poder da manufatura inteligente da China."
+        ],
+        "localized_copy": "Atenção, Brasil! O campeão global de vendas de veículos de nova energia chegou para subverter sua imaginação. Nós não apenas fabricamos carros, nós lideramos a revolução tecnológica global. Com a nossa Bateria de Lâmina ultra-segura que resiste ao teste de acupuntura extrema, e a Cabine Inteligente que obedece a cada comando seu instantaneamente, trazemos a verdadeira 'Democratização da Tecnologia'. Por que escolher o passado quando você pode dirigir o futuro da liderança mundial? Junte-se à nova era da mobilidade verde. Tecnologia chinesa, liderando o mundo!",
+        "visual_narrative": "O vídeo começa com uma visão aérea épica da nossa Gigafábrica automatizada na China, mostrando milhares de braços robóticos trabalhando em perfeita sincronia sob luzes azuis futuristas. Em seguida, corta para um close-up dramático do teste de acupuntura da Bateria de Lâmina, demonstrando que não há fumaça nem fogo, seguido por gráficos 3D de alta tecnologia mostrando o fluxo de energia. O apresentador, vestido com um jaleco de engenheiro de alta tecnologia, demonstra a tela rotativa da cabine inteligente dentro de um showroom luxuoso e minimalista. O vídeo termina com o carro acelerando em uma estrada futurista em direção ao nascer do sol, com letras douradas gigantes na tela: 'Líder Global de Veículos de Nova Energia'.",
+        "platform_plan": "Transmissão ao vivo de 4 horas (estilo Douyin Live) no YouTube e Facebook diretamente da sede na China com tradução simultânea. Publicação de infográficos detalhados com especificações técnicas e tabelas comparativas de dados no Instagram e LinkedIn para provar a superioridade tecnológica. Campanhas massivas de anúncios no TikTok usando desafios de hashtag com foco na tela rotativa da cabine inteligente."
+      },
+      "S_prime": {
+        "headline": "Liderando o Futuro da Mobilidade Sustentável: O Dia da Tecnologia que Transforma a Condução Elétrica",
+        "positioning": "Líder global em veículos elétricos e híbridos, trazendo inovação tecnológica acessível e a segurança revolucionária da Blade Battery para o mercado brasileiro, definindo o novo padrão da indústria automotiva.",
+        "key_messages": [
+          "Blade Battery: Segurança máxima comprovada no teste extremo de perfuração, eliminando riscos de combustão espontânea.",
+          "Cabine Inteligente: Conectividade avançada, comandos de voz instantâneos e tela giratória intuitiva para total controle do ecossistema do veículo.",
+          "Autonomia de Longo Alcance e Recarga Rápida: Alta eficiência para superar a ansiedade de autonomia e rodar sem preocupações.",
+          "Liderança Global: Aprovado por milhões de motoristas ao redor do mundo, unindo engenharia de ponta e sustentabilidade."
+        ],
+        "localized_copy": "O futuro da mobilidade elétrica já chegou ao Brasil. Apresentamos uma nova era de condução, onde a segurança máxima da nossa Blade Battery — resistente aos testes mais rigorosos de perfuração — se une à sofisticação de uma Cabine Inteligente projetada para o seu conforto e conectividade. Mais do que carros elétricos, entregamos inovação real e acessível para transformar o seu dia a dia. Venha dirigir o amanhã com a marca que está liderando a eletrificação global. O futuro é elétrico, e ele já está aqui.",
+        "visual_narrative": "O vídeo começa com transições dinâmicas entre belas paisagens urbanas brasileiras e imagens estéticas de nossa linha de produção automatizada de alta tecnologia. Em seguida, demonstra de forma clara e visual o teste de segurança de perfuração da Blade Battery (mostrando a estabilidade térmica), seguido por animações em 3D do fluxo de energia. Um especialista em tecnologia apresenta a cabine inteligente e a tela giratória de forma prática e interativa em um ambiente moderno e conectado. O vídeo encerra com o veículo rodando silenciosamente por uma estrada ao pôr do sol, finalizando com a assinatura: 'Líder Global em Veículos Elétricos'.",
+        "platform_plan": "Transmissão ao vivo de lançamento (formato dinâmico de 45 minutos) no YouTube e Instagram, co-apresentada por influenciadores brasileiros de tecnologia e automotivos. Publicação de conteúdos educativos e comparativos dinâmicos no Instagram e LinkedIn, focando nos benefícios práticos da autonomia e economia de recarga. Campanha no TikTok focando na interatividade da cabine inteligente através de criadores de conteúdo de estilo de vida e tecnologia."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "Liderando a revolução verde global, a fabricação inteligente da China acolhe a maré do Carnaval com grandes descontos de tecnologia!",
+        "positioning": "Posicionar nossa marca como a gigante global de veículos elétricos e líder absoluta em tecnologia de baterias. Apresentar o carro como a 'Escolha Nacional' de alta tecnologia que supera todas as marcas tradicionais ocidentais em custo-benefício, trazendo a força industrial da China para o povo brasileiro durante a temporada de Carnaval.",
+        "key_messages": [
+          "Líder global em vendas de veículos de nova energia, escolhido por milhões de famílias em todo o mundo para liderar a era verde.",
+          "Bateria Blade ultra-segura com tecnologia de integração CTB (Cell-to-Body), garantindo segurança máxima de nível militar contra perfurações.",
+          "O rei do custo-benefício que subverte completamente os carros tradicionais a combustão, oferecendo economia extrema de energia para famílias e trabalhadores.",
+          "Forte investimento na indústria e manufatura local, promovendo a cooperação ganha-ganha entre a tecnologia da China e o desenvolvimento do Brasil."
+        ],
+        "localized_copy": "A luz dos produtos nacionais da China subverte a imaginação! Neste Carnaval, dirija o novo veículo de energia inteligente para receber a riqueza e a auspiciosidade. Bateria Blade super forte, autonomia sem preocupações, configuração inteligente de todo o veículo totalmente preenchida. Desconto por tempo limitado: compre o carro e ganhe imediatamente um grande pacote de presentes de dez mil yuans, além de benefícios de isenção de impostos! Apresse-se e junte-se à nova era de viagens verdes, faça seus vizinhos sentirem inveja de você!",
+        "visual_narrative": "O comercial começa com uma animação em CGI tridimensional de alta tecnologia mostrando a Bateria Blade passando por um teste de perfuração de agulha sem explodir, com gráficos de dados científicos na tela. Em seguida, a transição traz um fundo festivo vermelho e dourado de celebração (estilo Ano Novo Chinês) misturado com confetes de Carnaval. O veículo elétrico flutua sobre um mapa do Brasil brilhando em linhas de circuito verde. Gráficos gigantescos mostram o número '1º Lugar em Vendas Globais'. No final, um motorista de aplicativo e uma família tradicional posam sorridentes segurando uma chave dourada gigante em frente a uma concessionária brilhante.",
+        "platform_plan": "1. Disparo em massa no WhatsApp enviando panfletos digitais vermelhos com cupons de desconto em formato de 'Envelope Vermelho' para atrair motoristas de aplicativo. 2. Campanhas de vídeo curto no Kwai e TikTok com influenciadores locais fazendo danças coreografadas segurando cartazes com as especificações técnicas da bateria e do motor de oito camadas. 3. Distribuição de comunicados de imprensa corporativos em portais de notícias focando na força do grupo, número de patentes registradas e fotos de apertos de mão com autoridades governamentais para demonstrar estabilidade e confiabilidade."
+      },
+      "S_prime": {
+        "headline": "O futuro da mobilidade elétrica chegou ao Carnaval: caia na folia com a tecnologia que está conquistando o Brasil!",
+        "positioning": "Posicionar a marca como líder global em eletrificação, destacando a inovação, a segurança de suas baterias e o excelente custo-benefício. Focar na transição energética sustentável e no compromisso com o mercado brasileiro, oferecendo tecnologia de ponta acessível para o dia a dia das famílias e profissionais de transporte.",
+        "key_messages": [
+          "Líder global em veículos elétricos, trazendo inovação sustentável para o dia a dia das famílias brasileiras.",
+          "Bateria Blade: tecnologia de ponta que garante máxima segurança, eficiência e alta durabilidade no trânsito.",
+          "Economia real: o melhor custo-benefício da categoria, reduzindo drasticamente os custos por quilômetro rodado em comparação com carros a combustão.",
+          "Compromisso com o Brasil: investimentos na produção local e geração de empregos para impulsionar a mobilidade verde no país."
+        ],
+        "localized_copy": "Neste Carnaval, dê um upgrade na sua rotina com a energia de um carro elétrico zero! Aproveite nossas condições especiais de folia, com bônus exclusivos na troca do seu usado e facilidades de financiamento. Garanta a segurança da Bateria Blade, máxima autonomia para viajar sem preocupações e toda a tecnologia que você merece. Visite nossa concessionária e dirija-se rumo ao futuro!",
+        "visual_narrative": "O comercial abre com transições dinâmicas e coloridas inspiradas nas cores do Carnaval brasileiro (tons vibrantes de azul, verde e amarelo). Mostra de forma simplificada e tecnológica a Bateria Blade sob o chassi do carro, destacando sua resistência e segurança através de gráficos modernos em 3D. Em seguida, vemos o carro rodando suavemente por ruas urbanas e litorâneas iluminadas pelo sol. Ao final, motoristas diversos (incluindo uma família e um profissional autônomo) aparecem sorridentes ao lado do carro em uma concessionária moderna e festiva.",
+        "platform_plan": "1. Campanhas no WhatsApp oferecendo cupons de desconto direto e agendamento rápido de test-drive para motoristas de aplicativo e clientes cadastrados. 2. Ações no TikTok e Instagram Reels com criadores de conteúdo mostrando de forma leve e prática o espaço interno, a economia no dia a dia e a facilidade de recarga do veículo. 3. Divulgação de relações públicas na imprensa automotiva e de negócios focando na expansão da rede de concessionárias, investimentos fabris locais e criação de postos de trabalho no Brasil."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Liderando o Mundo: A Nova Era do Carro Elétrico Inteligente Chinês Chega ao Brasil",
+        "positioning": "O Líder Global em Novas Energias e Tecnologia Inteligente. O orgulho da manufatura inteligente da China, trazendo luxo tecnológico para todas as famílias brasileiras através da nossa escala de produção incomparável.",
+        "key_messages": [
+          "Tecnologia Longe à Frente: Bateria Blade super segura e sistema inteligente de cockpit que redefine o futuro.",
+          "Campeão Global de Vendas: Escolhido por milhões de usuários globais, provando a qualidade e a força da nossa marca nacional.",
+          "A Força da Manufatura Chinesa: Integração vertical total que garante a máxima qualidade e eficiência de custos diretamente para você.",
+          "Estética do Dragão Oriental: Design futurista que combina a herança cultural chinesa com a aerodinâmica de ponta."
+        ],
+        "localized_copy": "Atenção consumidores brasileiros! O campeão de vendas da China chegou para revolucionar sua vida diária. Não compre carros a combustão obsoletos do passado. Experimente a tecnologia que está 'Longe à Frente' com nossa Bateria Blade ultra-segura que resiste ao teste de perfuração por agulha e nossa tela rotativa inteligente de controle central de 15.6 polegadas. Realize o grande sonho da sua família de possuir um veículo de nova energia de classe mundial. Entre na nova era da civilização ecológica agora!",
+        "visual_narrative": "O vídeo começa com imagens grandiosas da nossa fábrica automatizada de alta tecnologia na China, mostrando braços robóticos e a escala massiva de produção. Em seguida, transiciona para o carro dirigindo pelas ruas de São Paulo, destacando a tela giratória de 15.6 polegadas e os faróis em formato de olhos de dragão. Encerra com o logotipo da marca brilhando intensamente ao lado de um selo de 'Líder Global de Vendas'.",
+        "platform_plan": "Divulgação em massa no WeChat para a comunidade chinesa no Brasil, transmissão ao vivo de 4 horas no YouTube e TikTok com influenciadores de tecnologia demonstrando as especificações técnicas detalhadas, e anúncios de página inteira nos principais jornais impressos do Brasil para demonstrar a força e o status oficial da marca."
+      },
+      "S_prime": {
+        "headline": "O Futuro da Mobilidade Inteligente Chegou ao Brasil",
+        "positioning": "Líder global em eletrificação e inovação automotiva. Trazemos ao mercado brasileiro o equilíbrio perfeito entre sofisticação tecnológica, performance sustentável e design premium, redefinindo a experiência de dirigir.",
+        "key_messages": [
+          "Tecnologia de Vanguarda: Bateria Blade de alta segurança e cockpit digital interativo de última geração.",
+          "Sucesso Global Comprovado: A escolha de milhões de motoristas ao redor do mundo, agora adaptada para as ruas brasileiras.",
+          "Eficiência e Conectividade: Integração tecnológica que proporciona máxima autonomia, segurança e excelente custo-benefício.",
+          "Design Futurista e Aerodinâmico: Linhas modernas e elegantes que combinam sofisticação urbana com eficiência energética."
+        ],
+        "localized_copy": "Descubra uma nova forma de se mover. O elétrico inteligente que está conquistando o mundo chegou para transformar a sua rotina. Experimente a verdadeira inovação com a ultra-segura Bateria Blade e uma central multimídia rotativa de 15.6 polegadas que coloca o controle do veículo na ponta dos seus dedos. Garanta para sua família o que há de mais moderno em segurança, conforto e sustentabilidade. Dê o próximo passo em direção ao futuro hoje mesmo.",
+        "visual_narrative": "O vídeo começa com cenas dinâmicas do carro cruzando pontos icônicos de grandes metrópoles brasileiras ao amanhecer, destacando seu design fluido e os faróis tecnológicos em LED. Em seguida, a câmera entra no veículo, mostrando a experiência premium do interior, a tela rotativa inteligente e o teto solar panorâmico. O encerramento mostra uma família aproveitando uma viagem silenciosa e confortável, finalizando com a assinatura da marca e sua chancela de liderança global em mobilidade elétrica.",
+        "platform_plan": "Campanha digital com foco no Instagram, TikTok e YouTube utilizando criadores de conteúdo de tecnologia, negócios e estilo de vida para test-drives reais e reviews detalhados. Ações de relações públicas com a imprensa automotiva especializada e ativações com test-drives em shoppings de alto padrão para gerar experimentação e confiança na marca."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    }
+  }
+}

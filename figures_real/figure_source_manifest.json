@@ -1,0 +1,64 @@
+{
+  "note": "Figures 3-6 are generated only from measured result artifacts.",
+  "headline_checks": {
+    "cpac_five_market_mean": "0.37 -> 0.87",
+    "crfe_pooled_misread_pct": "43.3 -> 0.6",
+    "cross_model_pooled_self_preference": "+3.0 pp tendency, not significant",
+    "kendall_w": {
+      "BR": 0.9,
+      "GB": 1.0
+    }
+  },
+  "sources": [
+    {
+      "path": "results\\stage4\\stability_summary.csv",
+      "sha256": "efa8c79aa3a1258df45c205b4dcfacfe335475db698689949530f2343c4331cf"
+    },
+    {
+      "path": "results\\stage4\\crossmarket_jaccard.csv",
+      "sha256": "a1bccda307b04438251bdb3579b29990ed88ce7a555c1ff5fe20f2fee32dcc5f"
+    },
+    {
+      "path": "results\\crfe\\table5_summary.csv",
+      "sha256": "cd916210078a7ab222743ac882ac5a899667c963a6ea5b9fbee4949e664d180f"
+    },
+    {
+      "path": "results\\ablation\\ablation_table.csv",
+      "sha256": "77894302046e60b69ec1014305af98520578e6f2e00a7b8ad7da36de6b6f1067"
+    },
+    {
+      "path": "results\\ablation\\stats.json",
+      "sha256": "fb58b9c587d1005bf4db325c6fb00ef191e4726ccb0118d5c046ea440efb0ed0"
+    },
+    {
+      "path": "results\\ablation\\table7_full.csv",
+      "sha256": "ec9c45e3d01238b6e043a185c0ca62a1aabd8335b0d6b701ae7961097424d542"
+    },
+    {
+      "path": "results\\ablation\\table7_full.json",
+      "sha256": "6c0662461e395dd3dea02c4b418eb114053744be9bc2eb5a730432c97d287fcb"
+    },
+    {
+      "path": "results\\crfe_matrix\\matrix_summary.json",
+      "sha256": "1b08c3816fab88a55c2485332b143365549b83bbd97a8a7e060bda12fb5605ef"
+    }
+  ],
+  "exports": [
+    "figure3_cpac_real.svg",
+    "figure3_cpac_real.pdf",
+    "figure3_cpac_real.png",
+    "figure3_cpac_real.tiff",
+    "figure4_crfe_real.svg",
+    "figure4_crfe_real.pdf",
+    "figure4_crfe_real.png",
+    "figure4_crfe_real.tiff",
+    "figure5_ablation_baselines_real.svg",
+    "figure5_ablation_baselines_real.pdf",
+    "figure5_ablation_baselines_real.png",
+    "figure5_ablation_baselines_real.tiff",
+    "figure6_cross_model_real.svg",
+    "figure6_cross_model_real.pdf",
+    "figure6_cross_model_real.png",
+    "figure6_cross_model_real.tiff"
+  ]
+}

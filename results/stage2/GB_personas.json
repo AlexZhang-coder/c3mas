@@ -1,0 +1,667 @@
+[
+  {
+    "cluster": 0,
+    "persona": {
+      "dynamic_persona_tags": [
+        "bullish-stock-trader",
+        "delivery-watcher",
+        "valuation-optimist",
+        "EV-supercycle",
+        "momentum-chaser"
+      ],
+      "user_pain_points": [
+        "Share price volatility and long consolidation periods",
+        "Uncertainty about whether NIO can execute on delivery targets",
+        "Concern over profitability timelines and margin expansion",
+        "Need for confirmation that the stock has broken resistance",
+        "Fear of missing a breakout or supercycle move"
+      ],
+      "psychological_drivers": [
+        "speculative upside seeking",
+        "contrarian conviction",
+        "need for validation through delivery metrics",
+        "FOMO on a potential multi-bagger",
+        "status from being early to the next Tesla-like story"
+      ],
+      "media_preferences": [
+        "X/Twitter stock talk threads",
+        "chart screenshots and technical-analysis posts",
+        "delivery update/news recap posts",
+        "short bullish commentary with emojis and price targets",
+        "retweetable headline-style market takes"
+      ],
+      "audience_mix": [
+        {
+          "segment": "retail momentum traders",
+          "weight": 0.45
+        },
+        {
+          "segment": "long-term growth speculators",
+          "weight": 0.3
+        },
+        {
+          "segment": "turnaround/value contrarians",
+          "weight": 0.15
+        },
+        {
+          "segment": "former holders / re-entry watchers",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is dominated by retail investors closely tracking NIO as a high-upside stock story, with heavy attention to delivery numbers, technical breakouts, and price targets. They are optimistic, often vocal, and treat NIO as a potential multi-bagger or Tesla-like winner rather than just an automaker, while still worrying about execution and profitability.",
+      "dimension_scores": {
+        "safety_trust": 0.32,
+        "price_sensitivity": 0.28,
+        "family_scenario": 0.05,
+        "tech_rationality": 0.74,
+        "green_value": 0.18,
+        "social_sharing": 0.86,
+        "service_charging": 0.12,
+        "brand_trust": 0.46
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 1,
+    "persona": {
+      "dynamic_persona_tags": [
+        "EV-rank watcher",
+        "price-to-value comparer",
+        "BYD momentum believer",
+        "Tesla-critical realist",
+        "Europe-expansion aware"
+      ],
+      "user_pain_points": [
+        "Struggling to judge whether Tesla still justifies its premium price.",
+        "Need clear comparison of sales, value, and technological advantages between BYD and Tesla.",
+        "Concern that brand reputation is weakening for Tesla due to Elon Musk and demand slowdown.",
+        "Uncertainty about how tariffs, subsidies, and regional market differences affect EV competitiveness.",
+        "Want evidence-backed information rather than hype or fan bias."
+      ],
+      "psychological_drivers": [
+        "desire for market intelligence",
+        "value-maximizing rationality",
+        "status through being well-informed",
+        "interest in disruptive industry shifts",
+        "skepticism toward inflated brand narratives"
+      ],
+      "media_preferences": [
+        "X/Twitter threads",
+        "news clips and breaking headlines",
+        "Reuters/CNBC/BBC summaries",
+        "charts, tables, and sales ranking infographics",
+        "short analytical posts with source citations"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV market news followers",
+          "weight": 0.35
+        },
+        {
+          "segment": "price-sensitive car shoppers",
+          "weight": 0.2
+        },
+        {
+          "segment": "investor/trader observers",
+          "weight": 0.2
+        },
+        {
+          "segment": "tech-comparison enthusiasts",
+          "weight": 0.15
+        },
+        {
+          "segment": "anti-Musk or Tesla-critical commentators",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster closely tracks EV industry rankings and treats BYD vs Tesla as a benchmark for market leadership, pricing power, and global momentum. They prefer source-backed, numbers-first content and are especially attentive to affordability, growth in Europe, and signs that Tesla’s brand and sales are under pressure.",
+      "dimension_scores": {
+        "safety_trust": 0.45,
+        "price_sensitivity": 0.86,
+        "family_scenario": 0.18,
+        "tech_rationality": 0.9,
+        "green_value": 0.4,
+        "social_sharing": 0.72,
+        "service_charging": 0.33,
+        "brand_trust": 0.38
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 2,
+    "persona": {
+      "dynamic_persona_tags": [
+        "EV-tech-optimist",
+        "fast-charging-focused",
+        "battery-nerd",
+        "China-led disruption",
+        "cost-and-range-driven"
+      ],
+      "user_pain_points": [
+        "Fear that EV charging takes too long compared with petrol refuelling",
+        "Concern that existing UK charging infrastructure cannot support ultra-fast charging",
+        "Need for longer real-world range and better winter performance",
+        "Worry about battery degradation, lifespan, and warranty coverage",
+        "Sensitivity to total cost of ownership and upfront EV price",
+        "Skepticism about whether breakthrough specs are practical or only lab claims"
+      ],
+      "psychological_drivers": [
+        "tech optimism",
+        "desire for category disruption",
+        "value seeking through lower operating costs",
+        "confidence in engineering progress",
+        "early-adopter/status through being informed",
+        "climate/energy-transition belief"
+      ],
+      "media_preferences": [
+        "X/Twitter threads",
+        "short news links and reposts",
+        "infographics and leaderboard charts",
+        "tech-news and EV analysis accounts",
+        "headline-driven posts with specs and benchmarks"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV enthusiasts and tech adopters",
+          "weight": 0.35
+        },
+        {
+          "segment": "battery and commodity market watchers",
+          "weight": 0.2
+        },
+        {
+          "segment": "cost-conscious potential EV buyers",
+          "weight": 0.2
+        },
+        {
+          "segment": "clean-tech investors/speculators",
+          "weight": 0.15
+        },
+        {
+          "segment": "general pro-EV observers",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster closely follows BYD and other Chinese EV/battery leaders, with strong interest in ultra-fast charging, long range, and next-generation battery chemistries. They are highly analytical and spec-driven, using battery metrics, market share rankings, and infrastructure rollout details to judge whether EV adoption is truly ready for the mass market.",
+      "dimension_scores": {
+        "safety_trust": 0.55,
+        "price_sensitivity": 0.62,
+        "family_scenario": 0.28,
+        "tech_rationality": 0.92,
+        "green_value": 0.7,
+        "social_sharing": 0.48,
+        "service_charging": 0.88,
+        "brand_trust": 0.56
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 3,
+    "persona": {
+      "dynamic_persona_tags": [
+        "NIO-bull",
+        "EV-stock speculator",
+        "meme-driven",
+        "high-volatility chaser",
+        "community-hype trader"
+      ],
+      "user_pain_points": [
+        "Fear of missing out on a sharp upward move in NIO stock",
+        "Uncertainty about whether NIO can survive and keep competing",
+        "Need for validation from a like-minded trading community",
+        "Frustration with selling too early or holding through volatility",
+        "Mixed feelings about NIO versus BYD performance and reputation"
+      ],
+      "psychological_drivers": [
+        "speculative upside chasing",
+        "social proof and crowd validation",
+        "meme culture participation",
+        "status signaling through winning stock picks",
+        "loyalty to a favorite EV/tech narrative",
+        "contrarian conviction"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short-form posts",
+        "reply threads and quote-tweets",
+        "emoji-heavy meme content",
+        "stock-ticker commentary",
+        "fast-moving sentiment posts and price-target chatter"
+      ],
+      "audience_mix": [
+        {
+          "segment": "retail momentum traders focused on NIO",
+          "weight": 0.55
+        },
+        {
+          "segment": "meme-stock community participants",
+          "weight": 0.2
+        },
+        {
+          "segment": "EV enthusiasts with light investor interest",
+          "weight": 0.15
+        },
+        {
+          "segment": "compare-and-contrast watchers of NIO vs BYD",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is centered on NIO as a speculative, community-driven trade rather than a practical car-buying decision. The tone is highly bullish, meme-heavy, and socially reinforced, with frequent attention to price moves, survival narratives, and comparisons with BYD.",
+      "dimension_scores": {
+        "safety_trust": 0.2,
+        "price_sensitivity": 0.35,
+        "family_scenario": 0.05,
+        "tech_rationality": 0.25,
+        "green_value": 0.1,
+        "social_sharing": 0.95,
+        "service_charging": 0.1,
+        "brand_trust": 0.45
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 4,
+    "persona": {
+      "dynamic_persona_tags": [
+        "data-driven EV watcher",
+        "price-value seeker",
+        "BYD bullish",
+        "anti-Tesla comparison",
+        "tech-pragmatic",
+        "market-share follower"
+      ],
+      "user_pain_points": [
+        "Concern that EVs are still too expensive in the UK",
+        "Need reassurance that Chinese EVs are reliable and not just cheap",
+        "Uncertainty about charging speed and real-world range",
+        "Fear of buying into a brand with weaker resale value or service network",
+        "Skepticism about profit sustainability and long-term support",
+        "Need to understand how BYD compares with Tesla and European brands"
+      ],
+      "psychological_drivers": [
+        "value maximization",
+        "rational decision-making",
+        "novelty seeking",
+        "status through being early on a winning brand",
+        "belief in industrial scale and disruption",
+        "eco transition without paying a premium"
+      ],
+      "media_preferences": [
+        "X/Twitter threads and breaking-news posts",
+        "market-share charts and ranking graphics",
+        "short data-led clips or infographics",
+        "news links from automotive and business media",
+        "comparison posts on EV sales, pricing, range, and charging"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV market-data enthusiasts",
+          "weight": 0.35
+        },
+        {
+          "segment": "price-sensitive prospective buyers",
+          "weight": 0.25
+        },
+        {
+          "segment": "brand-comparison skeptics",
+          "weight": 0.15
+        },
+        {
+          "segment": "tech-forward early adopters",
+          "weight": 0.15
+        },
+        {
+          "segment": "eco-conscious value shoppers",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster follows EV market rankings closely and is highly aware of BYD’s global rise versus Tesla. In the UK context, they are drawn to the idea of affordable, feature-rich EVs and want evidence on price, range, and charging speed before trusting a Chinese brand. They are less brand-loyal than outcome-loyal, using sales data and performance claims to decide what deserves attention.",
+      "dimension_scores": {
+        "safety_trust": 0.45,
+        "price_sensitivity": 0.9,
+        "family_scenario": 0.2,
+        "tech_rationality": 0.95,
+        "green_value": 0.55,
+        "social_sharing": 0.5,
+        "service_charging": 0.7,
+        "brand_trust": 0.35
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 5,
+    "persona": {
+      "dynamic_persona_tags": [
+        "value-hunter EV shopper",
+        "range-focused",
+        "China-brand curious",
+        "spec-comparison browser",
+        "deal-led premium upgrader"
+      ],
+      "user_pain_points": [
+        "Need to find an EV with strong range at a low monthly or upfront cost",
+        "Difficulty distinguishing between many similar Chinese EV models and trims",
+        "Concerns about charging convenience and real-world usability on UK roads",
+        "Wants premium features but fears overpaying for badge value",
+        "Needs reassurance from reviews, test drives, and warranty terms before buying",
+        "Sensitive to depreciation and being stuck with a poor resale-value EV"
+      ],
+      "psychological_drivers": [
+        "getting maximum car for the money",
+        "tech rationality",
+        "pragmatic eco-mindedness",
+        "novelty-seeking toward new Chinese EV brands",
+        "status through a premium-looking but affordable car",
+        "fear of missing out on limited-time deals"
+      ],
+      "media_preferences": [
+        "Twitter/X deal posts and car-review snippets",
+        "YouTube-style first impressions and long-form reviews",
+        "event/test-drive coverage from EV expos",
+        "comparison charts and spec lists",
+        "short clips or images highlighting range, price, and features"
+      ],
+      "audience_mix": [
+        {
+          "segment": "budget-conscious EV buyers",
+          "weight": 0.4
+        },
+        {
+          "segment": "tech-oriented early adopters",
+          "weight": 0.22
+        },
+        {
+          "segment": "aspirational premium-value shoppers",
+          "weight": 0.18
+        },
+        {
+          "segment": "deal hunters / fleet-and-practical buyers",
+          "weight": 0.12
+        },
+        {
+          "segment": "brand-curious EV enthusiasts",
+          "weight": 0.08
+        }
+      ],
+      "persona_summary": "This cluster is made up of UK EV shoppers and enthusiasts who are highly price-aware but still want long range, strong specs, and a premium feel. They closely follow Chinese EV brands such as MG, BYD, XPeng, Zeekr, and GWM, using reviews, test drives, and deal posts to judge whether a new model is good value and trustworthy enough to buy.",
+      "dimension_scores": {
+        "safety_trust": 0.58,
+        "price_sensitivity": 0.93,
+        "family_scenario": 0.46,
+        "tech_rationality": 0.86,
+        "green_value": 0.41,
+        "social_sharing": 0.27,
+        "service_charging": 0.63,
+        "brand_trust": 0.52
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 6,
+    "persona": {
+      "dynamic_persona_tags": [
+        "china-ev-enthusiast",
+        "global-leadership-watch",
+        "tech-value-seeker",
+        "price-war-aware",
+        "brand-comparison-reader"
+      ],
+      "user_pain_points": [
+        "Wants clear evidence that Chinese EVs are genuinely competitive, not just hype",
+        "Worries about profit drops, subsidies ending, and whether EV makers are financially durable",
+        "Needs reassurance about quality, safety, and long-term reliability of Chinese cars",
+        "Seeks price-to-feature value in a market where Western brands often charge more for fewer features",
+        "Navigates uncertainty around tariffs, trade restrictions, and negative Western narratives",
+        "Wants to understand whether rapid growth is sustainable or vulnerable to a market crash"
+      ],
+      "psychological_drivers": [
+        "fascination with industrial dominance",
+        "value-for-money rationality",
+        "counter-narrative curiosity",
+        "national competitiveness pride",
+        "tech-optimism",
+        "desire to spot market winners early"
+      ],
+      "media_preferences": [
+        "X/Twitter threads and posts with charts, rankings, and market data",
+        "breaking-news clips and financial analysis",
+        "industry commentary and expert interviews",
+        "comparison posts between BYD, Tesla, Geely, NIO, Xpeng, and Li Auto",
+        "short-form posts with numbers, market share, and headline takeaways"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV market watchers and stock/industry analysts",
+          "weight": 0.42
+        },
+        {
+          "segment": "China-tech and geopolitics enthusiasts",
+          "weight": 0.24
+        },
+        {
+          "segment": "value-oriented prospective car shoppers",
+          "weight": 0.18
+        },
+        {
+          "segment": "brand defenders / China-positive commentators",
+          "weight": 0.16
+        }
+      ],
+      "persona_summary": "This cluster closely follows the rise of Chinese EV makers, especially BYD, as a symbol of global industrial shift and technological competence. They are highly data-driven, comparing sales, profits, subsidies, and features, while also staying alert to risks like price wars, tariffs, and sustainability of growth. For them, Chinese EVs represent both a value play and a challenge to legacy Western brands.",
+      "dimension_scores": {
+        "safety_trust": 0.61,
+        "price_sensitivity": 0.88,
+        "family_scenario": 0.19,
+        "tech_rationality": 0.95,
+        "green_value": 0.58,
+        "social_sharing": 0.49,
+        "service_charging": 0.34,
+        "brand_trust": 0.66
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 7,
+    "persona": {
+      "dynamic_persona_tags": [
+        "stock-swing-trader",
+        "meme-driven",
+        "bullish-ev-speculator",
+        "chart-watchlist",
+        "community-hype"
+      ],
+      "user_pain_points": [
+        "Volatile share price and drawdowns",
+        "Fear of being on the wrong side of a short squeeze or breakout",
+        "Information overload from technical charts and social hype",
+        "Need to time entries/exits around catalysts and momentum",
+        "Uncertainty about whether the thesis is already priced in",
+        "Concern about company execution, but framed through trading rather than ownership"
+      ],
+      "psychological_drivers": [
+        "profit seeking",
+        "FOMO",
+        "status within trading communities",
+        "thrill of speculation",
+        "validation from being early",
+        "community belonging",
+        "mastery of market timing"
+      ],
+      "media_preferences": [
+        "X/Twitter trading threads",
+        "short-form chart screenshots",
+        "meme posts and emoji-heavy commentary",
+        "stock-ticker discourse",
+        "community replies and reposts",
+        "YouTube clips about stock analysis and catalysts"
+      ],
+      "audience_mix": [
+        {
+          "segment": "retail momentum traders",
+          "weight": 0.5
+        },
+        {
+          "segment": "meme-stock community participants",
+          "weight": 0.25
+        },
+        {
+          "segment": "technical-analysis followers",
+          "weight": 0.15
+        },
+        {
+          "segment": "EV growth thesis speculators",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is a UK-based retail trading audience centered on NIO/XPEV and other EV tickers, using social media as a live market arena. They are highly bullish, meme-fluent, and focused on price action, short squeezes, and technical signals more than on practical vehicle ownership. Their identity is built around being early, staying aligned with the crowd, and extracting gains from momentum.",
+      "dimension_scores": {
+        "safety_trust": 0.18,
+        "price_sensitivity": 0.55,
+        "family_scenario": 0.02,
+        "tech_rationality": 0.62,
+        "green_value": 0.15,
+        "social_sharing": 0.95,
+        "service_charging": 0.05,
+        "brand_trust": 0.28
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 8,
+    "persona": {
+      "dynamic_persona_tags": [
+        "tech-optimist",
+        "EV investor",
+        "China innovation watcher",
+        "AI-robotics believer",
+        "range-and-spec focused"
+      ],
+      "user_pain_points": [
+        "Wants proof that Chinese NEV brands can compete with Tesla and top global OEMs",
+        "Worries the brand is spreading itself too thin across EVs, robots, flying cars, and AI",
+        "Needs reassurance on real-world product depth, execution, and commercialization",
+        "Seeks value relative to expensive Western EV/tech alternatives",
+        "Concerned about whether advanced driver-assistance and autonomy claims are credible",
+        "Interested in long-range, fast-charging, and practical family/MPV use cases"
+      ],
+      "psychological_drivers": [
+        "desire to spot undervalued growth stories early",
+        "fascination with frontier tech and physical AI",
+        "status signaling through being ahead of the market",
+        "belief in China's industrial and innovation momentum",
+        "preference for software-defined mobility",
+        "speculative upside hunting"
+      ],
+      "media_preferences": [
+        "X/Twitter finance and tech threads",
+        "short-form news commentary",
+        "earnings and stock-analysis posts",
+        "spec sheets, launch photos, and leak coverage",
+        "cross-posted industry articles from SCMP, MotorTrend, China Daily, The Information"
+      ],
+      "audience_mix": [
+        {
+          "segment": "retail investors in NEV/AI stocks",
+          "weight": 0.5
+        },
+        {
+          "segment": "tech enthusiasts following autonomy and robotics",
+          "weight": 0.25
+        },
+        {
+          "segment": "China automotive watchers and EV early adopters",
+          "weight": 0.15
+        },
+        {
+          "segment": "speculative macro/innovation traders",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is highly engaged with Xpeng as a symbol of Chinese technological acceleration, not just as a carmaker. They are drawn to autonomy, AI chips, robotics, flying cars, and overseas expansion, while also evaluating whether the company can execute and translate hype into durable commercial value. The tone is bullish but skeptical, with strong interest in valuation, product specs, and strategic breadth.",
+      "dimension_scores": {
+        "safety_trust": 0.42,
+        "price_sensitivity": 0.58,
+        "family_scenario": 0.38,
+        "tech_rationality": 0.94,
+        "green_value": 0.36,
+        "social_sharing": 0.63,
+        "service_charging": 0.47,
+        "brand_trust": 0.52
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 9,
+    "persona": {
+      "dynamic_persona_tags": [
+        "momentum-ev-trader",
+        "China-ev-alpha-hunter",
+        "valuation-obsessed",
+        "high-risk-swing-buyer",
+        "macro-reactive"
+      ],
+      "user_pain_points": [
+        "Worried about dilution and large offerings hurting upside",
+        "Uncertain whether Chinese EV names like NIO can sustain rallies",
+        "Needs clear entry/exit levels and catalysts because volatility is high",
+        "Frustrated by mixed earnings, price wars, and margin compression",
+        "Skeptical of short-term noise versus long-term thesis",
+        "Limited confidence in traditional media; relies on fast market data"
+      ],
+      "psychological_drivers": [
+        "outsized upside chasing",
+        "fear of missing out",
+        "desire to be early on underfollowed winners",
+        "intellectual validation from thesis-driven stock picking",
+        "control through technical setups and risk management",
+        "status in sharing sharp calls and wins"
+      ],
+      "media_preferences": [
+        "X/Twitter stock-ticker threads",
+        "real-time market commentary",
+        "earnings recap posts",
+        "technical analysis charts",
+        "watchlists and trade-alert formats",
+        "short-form catalyst summaries"
+      ],
+      "audience_mix": [
+        {
+          "segment": "retail momentum traders",
+          "weight": 0.45
+        },
+        {
+          "segment": "China EV speculative investors",
+          "weight": 0.3
+        },
+        {
+          "segment": "technical swing traders",
+          "weight": 0.15
+        },
+        {
+          "segment": "macro/sector rotation opportunists",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is made up of highly active retail traders who focus on Chinese EV stocks, especially NIO, XPeng, BYD, and related autos/tech names. They are driven by momentum, valuation asymmetry, and catalyst trading rather than long-only brand loyalty, and they constantly monitor earnings, deliveries, price action, and sentiment shifts. They prefer fast, data-dense content that helps them time entries and exits in volatile names.",
+      "dimension_scores": {
+        "safety_trust": 0.25,
+        "price_sensitivity": 0.7,
+        "family_scenario": 0.08,
+        "tech_rationality": 0.92,
+        "green_value": 0.18,
+        "social_sharing": 0.76,
+        "service_charging": 0.12,
+        "brand_trust": 0.22
+      }
+    },
+    "model": "gpt-5.4-mini"
+  }
+]

@@ -1,0 +1,17 @@
+# C3-MAS reconstruction dependencies (Python >= 3.10).
+#
+# NOTE: no contemporaneous environment lock was captured at experiment time;
+# this file documents reconstruction only (see the paper's Code availability
+# statement). Statistical outputs are reproducible from the frozen artifacts
+# in results/ without any API credentials.
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+scikit-posthocs
+matplotlib
+Pillow
+requests
+sentence-transformers
+torch

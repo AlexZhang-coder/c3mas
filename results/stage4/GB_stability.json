@@ -1,0 +1,27 @@
+{
+  "market": "GB",
+  "n_runs": 10,
+  "jaccard_raw_mean": 0.020370370370370372,
+  "jaccard_raw_ci": [
+    0.007407407407407407,
+    0.03641975308641975
+  ],
+  "jaccard_cal_mean": 0.2662257495590829,
+  "jaccard_cal_ci": [
+    0.2239858906525573,
+    0.3186067019400352
+  ],
+  "jaccard_dim_mean": 0.7555555555555554,
+  "jaccard_dim_ci": [
+    0.7111111111111111,
+    0.7999999999999998
+  ],
+  "calibration_gain": 0.24585537918871253,
+  "dim_gain": 0.735185185185185,
+  "drift_raw_mean": 0.9598765432098766,
+  "drift_cal_mean": 0.6776895943562611,
+  "drift_dim_mean": 0.2222222222222222,
+  "n_raw_labels": 411,
+  "n_canonical_labels": 159,
+  "tau": 0.75
+}

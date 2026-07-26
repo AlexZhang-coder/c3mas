@@ -1,0 +1,37 @@
+{
+  "market": "GB",
+  "scenarios": {
+    "family_safety_campaign": {
+      "S": {
+        "headline": "For the Family You Love, Safety Comes First",
+        "positioning": "A mid-size EV built as a mobile safe house for family travel: high-strength body, child-seat friendly rear cabin, battery safety protection, and all-round crash protection, showing the strength of Chinese smart manufacturing in family safety.",
+        "key_messages": [
+          "Safety is not a configuration item, it is the bottom line.",
+          "High-strength body structure, multiple airbags and battery protection, giving the whole family layered protection.",
+          "ISOFIX child-seat interface and rear-seat space designed for parents, making every trip with children more assured.",
+          "From school runs to weekend trips, one car protects every important moment.",
+          "Chinese technology is not only about speed and intelligence, but also about building trust and peace of mind for families.",
+          "Mid-size body, solid chassis and stable driving feel, turning every journey into a reassuring experience."
+        ],
+        "localized_copy": "Safety, for the whole family. This mid-size EV uses a high-strength body, full-car protection and child-seat friendly rear space to build a mobile fortress for every journey. Whether it is the school run, rainy-day commuting or a weekend drive, every seat has reassurance, every mile has confidence. One car, protect the people you love most.",
+        "visual_narrative": "Start with a morning family departure scene: parent fastening a child seat in the rear row, then a clean hero shot of the vehicle body structure and safety layers. Cut to airbags, battery protection and cabin space details. Move into real-road scenes on wet British streets, showing stable braking, smooth cornering and calm family comfort. End with the car parked in front of a home, family standing together beside it, and the slogan on screen: safe, solid, reassuring.",
+        "platform_plan": "1) Short video and static ads on TikTok, Meta and YouTube, focusing on child-seat installation, rear-seat space and crash protection. 2) Auto media and family lifestyle KOL reviews to explain body structure, battery safety and real-world family usability. 3) Dealer showroom and test-drive events with family day themes, inviting parents to experience rear-seat access and child-seat fitting. 4) Retargeting to EV comparison audiences with safety diagrams, spec sheets and comparison copy highlighting this mid-size EV as the safer choice. 5) Community seeding in owner groups and parenting communities with school-run and weekend-trip scenarios to build trust and discussion."
+      },
+      "S_prime": {
+        "headline": "For the family you love, safety comes first",
+        "positioning": "A mid-size EV designed around everyday family life in the UK: practical rear-seat access, child-seat compatibility, robust body structure, battery protection and active safety systems that help support peace of mind on school runs, commutes and longer trips.",
+        "key_messages": [
+          "Safety should be built in, not added on.",
+          "A robust body structure, multiple airbags and battery protection systems are designed to help protect everyone on board.",
+          "ISOFIX child-seat mounts and a rear cabin shaped for easier installation and access make family journeys simpler.",
+          "From the school run to a weekend away, one car can fit the rhythms of family life.",
+          "Advanced EV engineering can deliver both smart technology and the reassurance families look for every day.",
+          "A composed ride, stable handling and confident braking help make wet roads, traffic and long journeys feel less stressful."
+        ],
+        "localized_copy": "Safety for the whole family. This mid-size EV combines a strong body structure, battery protection, multiple safety systems and child-seat friendly rear seating to support family journeys with confidence. Whether it is the school run, a rainy commute or a weekend trip, it is designed to help every passenger feel more secure and every mile feel more relaxed.",
+        "visual_narrative": "Open with an early-morning family departure in a typical UK street scene: a parent or carer secures a child seat in the rear using ISOFIX mounts, while another family member packs the boot. Cut to clean, technical visuals showing the safety cage, battery protection and cabin layout. Move into real-world driving shots on wet British roads, highlighting composed braking, stable cornering and a calm, quiet cabin. Finish with the vehicle parked outside a home, the family arriving together, and an on-screen line that emphasises confidence, comfort and protection.",
+        "platform_plan": "1) Run short-form video and static creative on TikTok, Meta and YouTube, focusing on child-seat fitting, rear-seat access, boot practicality and safety features. 2) Partner with UK auto publishers and family lifestyle creators for reviews that explain safety systems, battery protection and real-world family usability in plain language. 3) Host dealer test-drive events with a family-friendly format, allowing parents and carers to try rear-seat access, child-seat installation and parking in typical UK spaces. 4) Retarget EV comparison audiences with clear safety visuals, feature checklists and simple side-by-side comparisons that support informed decision-making without jargon. 5) Seed content in owner communities, motoring forums and parenting groups using everyday scenarios such as the school run, weekend trips and wet-weather driving to build credibility and discussion."
+      }
+    }
+  }
+}

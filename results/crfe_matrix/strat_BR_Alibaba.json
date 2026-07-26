@@ -1,0 +1,112 @@
+{
+  "market": "BR",
+  "gen_family": "Alibaba",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "BYD Han EV: O Futuro é Aqui, o Sonho é Real!",
+        "positioning": "O primeiro carro elétrico chinesa de luxo com tecnologia líder global, fabricado com inovação nacional e escala de produção que redefine o padrão brasileiro.",
+        "key_messages": [
+          "Mais de 10 milhões de carros elétricos vendidos no mundo – BYD é o líder global em mobilidade elétrica.",
+          "Tecnologia Blade Battery: segurança máxima, durabilidade extremo, sem risco de incêndio.",
+          "Motorização inteligente com potência de 200kW e aceleração de 0 a 100km/h em apenas 4,9 segundos.",
+          "Design futurista com iluminação LED inteligente e interior premium em couro sintético e painel digital completo.",
+          "Proteção total contra falhas: sistema de monitoramento em tempo real via app BYD Connect.",
+          "Produzido no Brasil com tecnologia chinesa de ponta – empregos locais, inovação nacional, futuro sustentável.",
+          "Preço acessível para quem quer um carro de sonho – menos custo operacional, mais valor por quilômetro."
+        ],
+        "localized_copy": "O carro do futuro já está aqui. BYD Han EV – o primeiro elétrico chinês de luxo com tecnologia de ponta, bateria Blade segura como nunca, design que desafia o tempo. Com 200kW de potência, aceleração de 0 a 100km/h em 4,9s, e carga ultra-rápida que transforma sua viagem. Não é só um carro – é o símbolo da nova era da mobilidade. Fabricado no Brasil, com tecnologia chinesa, empregos nacionais, futuro sustentável. Quer um carro que impressiona? Escolha o Han. O sonho é real. BYD – liderança global, presente no Brasil.",
+        "visual_narrative": "Um carro branco-claro com linhas futuristas surge do céu noturno sobre São Paulo, iluminado por luzes LED pulsantes. A câmera se aproxima pelo lado traseiro revelando o logotipo BYD e o nome 'Han' em letras douradas. Corte para interior: painel digital gigante, volante esportivo, assentos em couro sintético premium. Corte rápido para uma mulher sorrindo ao volante, enquanto o carro acelera em uma rodovia com o sol nascente. No fundo, ícones de bateria, carga rápida, e fábrica localizada no Brasil aparecem em sequência. Final com texto: 'BYD Han EV – O Futuro é Aqui, o Sonho é Real!'",
+        "platform_plan": "Campanha integrada em TikTok, Instagram Reels e YouTube Shorts. Postagens principais em formato vertical: 15 segundos de vídeo dinâmico com slogans fortes, música eletrônica agressiva, textos em destaque. Utilização de memes populares do grupo 0 (anti-establishment) com versões 'reversas': ex: 'Meu carro é tão bom que até o governo quer copiar'. Engajamento com influenciadores do grupo 3 (meme-driven) e 4 (uber-observers) para vídeos de 'teste real no Uber', mostrando o Han como opção premium. Anúncios programáticos direcionados a buscas por 'carro elétrico barato', 'BYD Dolphin preço', 'carro novo para trabalho'. Campanha de ‘desconto imediato’ com prazo limitado anunciado em todos os formatos."
+      },
+      "S_prime": {
+        "headline": "BYD Han EV: O Futuro Está Aqui, o Sonho é Real",
+        "positioning": "O primeiro carro elétrico chinês de luxo com tecnologia líder global, fabricado no Brasil com inovação local e escala de produção que redefine a mobilidade sustentável no país.",
+        "key_messages": [
+          "Mais de 10 milhões de veículos elétricos vendidos globalmente – BYD é líder mundial em mobilidade elétrica com foco em segurança e sustentabilidade.",
+          "Bateria Blade: tecnologia inovadora com alta segurança, durabilidade comprovada e zero risco de incêndio, projetada para as condições brasileiras.",
+          "Motorização inteligente com 200kW de potência e aceleração de 0 a 100 km/h em apenas 4,9 segundos – desempenho premium para quem valoriza performance.",
+          "Design futurista com iluminação LED inteligente e interior premium em couro sintético e painel digital completo, feito para o conforto e estilo do motorista brasileiro.",
+          "Sistema de monitoramento em tempo real via app BYD Connect: proteção total contra falhas, alertas proativos e suporte 24/7.",
+          "Produzido no Brasil com tecnologia chinesa de ponta – empregos locais, cadeia produtiva nacional, futuro sustentável e inclusivo.",
+          "Preço acessível para quem quer um carro de alto padrão – menor custo operacional, maior valor por quilômetro rodado."
+        ],
+        "localized_copy": "O carro do futuro já está aqui. BYD Han EV – o primeiro elétrico chinês de luxo com tecnologia de ponta, bateria Blade segura como nunca, design que combina inovação e elegância. Com 200kW de potência, aceleração de 0 a 100 km/h em 4,9s e carga ultra-rápida, transforma cada viagem. Não é só um carro – é o símbolo de uma nova era de mobilidade consciente. Fabricado no Brasil, com tecnologia de vanguarda, geração de empregos nacionais e compromisso com o meio ambiente. Quer um carro que impressiona? Escolha o Han. O sonho é real. BYD – liderança global, presente com propósito no Brasil.",
+        "visual_narrative": "Um carro branco-claro com linhas fluidas surge suavemente na manhã sobre São Paulo, passando por ruas urbanas e estradas periféricas, simbolizando integração com o cotidiano brasileiro. A câmera se aproxima pelo lado traseiro, revelando o logotipo BYD e o nome 'Han' em letras douradas com elegância. Corte para interior: painel digital gigante, volante esportivo, assentos em couro sintético premium, detalhes em acabamento metálico. Corte rápido para uma mulher sorrindo ao volante, dirigindo com confiança em uma rodovia sob sol amarelo-ouro, enquanto o carro acelera suavemente. No fundo, ícones de bateria, carga rápida e fábrica localizada no Brasil aparecem em sequência, com textos claros e positivos. Final com texto: 'BYD Han EV – O Futuro Está Aqui, o Sonho é Real!'.",
+        "platform_plan": "Campanha integrada em TikTok, Instagram Reels e YouTube Shorts. Postagens principais em formato vertical: vídeos de 15 segundos com ritmo dinâmico, música instrumental moderna e leve (sem agressividade), textos em destaque com linguagem clara e positiva. Uso de conteúdo autêntico: vídeos reais de clientes brasileiros (de diferentes regiões e perfis) compartilhando experiências com o Han, destacando conforto, autonomia e economia. Parcerias com influenciadores do grupo 2 (família e estilo de vida) e grupo 3 (criadores de conteúdo realista e técnico), evitando memes provocativos ou políticos. Foco em vídeos de 'test drive real' em trajetos típicos do Brasil (cidade, interior, praia). Anúncios programáticos direcionados a buscas por 'carro elétrico confiável', 'carga rápida para carro elétrico', 'carro novo com bom custo-benefício'. Campanha de 'promoção de boas-vindas' com benefícios claros (ex: garantia estendida, seguro incluso), sem pressão de prazo limitado, respeitando o tom de confiança e transparência."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "BYD Dolphin: O Futuro da Mobilidade com Bateria de Alta Performance e Tecnologia Inteligente no Cabine",
+        "positioning": "O carro elétrico mais avançado do Brasil, projetado com tecnologia chinesa de ponta, para quem quer inovação, autonomia real e um ambiente interior inteligente — sem complicações.",
+        "key_messages": [
+          "Bateria de íon de lítio de última geração com vida útil de 10 anos e 200.000 km",
+          "Autonomia real de até 420 km em ciclo urbano — o maior alcance entre os hatchbacks elétricos no Brasil",
+          "Carga rápida de 30% a 80% em apenas 15 minutos — ideal para corridas de aplicativo e uso diário intenso",
+          "Cabine inteligente com interface totalmente digital, controle por voz e sistema de ar condicionado com filtro HEPA anti-poluição",
+          "Produzido pela BYD, líder global em veículos elétricos desde 2023 — mais de 4 milhões de unidades vendidas em todo o mundo",
+          "Preço competitivo com impostos locais incluídos — custo total de propriedade menor que carros de combustão após 3 anos",
+          "Tecnologia nacional chinesa, fabricação local em São Paulo — empregos brasileiros, produção sustentável, zero emissões"
+        ],
+        "localized_copy": "BYD Dolphin: O carro elétrico que não só chega, mas domina. Com bateria de longa duração, carga ultra-rápida e cabine inteligente que entende você antes mesmo de falar. Autonomia real de 420 km. Carga de 30% a 80% em 15 minutos. A tecnologia que move o futuro já está aqui. Porque o Brasil merece o melhor — e o melhor é BYD.",
+        "visual_narrative": "Um jovem motorista de aplicativo pega o celular, abre o app, vê o carro 'BYD Dolphin' aparecer na tela — ele sorri. A câmera entra no carro: painel digital brilhante, luzes suaves, sistema de voz diz 'Bom dia, senhor'. Ele acelera, o carro parte silenciosamente. Na estrada, o mostrador exibe 420 km de autonomia restante. Em seguida, uma cena rápida: ele conecta o carregador rápido em um posto, o indicador sobe de 30% para 80% em 15 minutos. Ao final, ele estaciona diante de um prédio moderno, todos olham para o carro — um símbolo de status, inovação e poder. Título final: 'BYD Dolphin: O Futuro já está ligado.'",
+        "platform_plan": "Instagram Reels (15s) + TikTok (30s): vídeo dinâmico com transições rápidas, sons de tecnologia e batidas urbanas; Facebook Carousel: 6 imagens destacando especificações técnicas (bateria, carga, cabine); YouTube Shorts: vídeo técnico com zoom em detalhes da bateria e interface; Twitter/X: texto curto com hashtags #BYDDolphin #FuturoElétrico #TecnologiaChinesa #MobilidadeBrasil"
+      },
+      "S_prime": {
+        "headline": "BYD Dolphin: O Futuro da Mobilidade com Bateria de Alta Performance e Tecnologia Inteligente no Cabine",
+        "positioning": "O carro elétrico mais avançado do Brasil, projetado com tecnologia de ponta para quem busca inovação real, autonomia confiável e um ambiente interior conectado — sem complicações, com foco no dia a dia do brasileiro.",
+        "key_messages": [
+          "Bateria de íon de lítio de última geração com garantia de 10 anos ou 200.000 km, conforme o primeiro atingir",
+          "Autonomia real de até 420 km em ciclo urbano — o maior alcance entre os hatchbacks elétricos no Brasil, ideal para trajetos diários e viagens urbanas",
+          "Carga rápida de 30% a 80% em apenas 15 minutos — perfeita para uso intenso, como corridas de aplicativo ou rotinas agitadas",
+          "Cabine inteligente com painel digital completo, controle por voz intuitivo e ar condicionado com filtro HEPA para melhorar a qualidade do ar interno",
+          "Produzido pela BYD, líder global em veículos elétricos desde 2023 — mais de 4 milhões de unidades vendidas em todo o mundo",
+          "Preço competitivo com impostos locais incluídos — custo total de propriedade menor que carros de combustão após três anos de uso",
+          "Tecnologia desenvolvida com foco em eficiência e sustentabilidade, fabricada localmente em São Paulo — empregos brasileiros, produção sustentável e zero emissões"
+        ],
+        "localized_copy": "BYD Dolphin: O elétrico que chega com propósito. Com bateria de longa duração, carga ultra-rápida e cabine inteligente que acompanha seu ritmo. Autonomia real de 420 km. De 30% a 80% em 15 minutos. A tecnologia que transforma o dia a dia já está aqui. Porque o futuro da mobilidade no Brasil é inteligente, acessível e feito para você.",
+        "visual_narrative": "Um jovem motorista de aplicativo abre o app no celular e vê o BYD Dolphin aparecer na tela — ele sorri, aliviado. A câmera entra no carro: painel digital limpo e moderno, luzes suaves, sistema de voz diz 'Bom dia, Rafael'. Ele acelera — silencioso, suave. Na estrada, o mostrador exibe 420 km de autonomia restante. Em seguida, ele para em um posto, conecta o carregador rápido: em 15 minutos, o indicador sobe de 30% para 80%. Ao final, ele estaciona diante de um prédio comercial, pega sua bolsa e sai — ninguém olha fixamente, mas há curiosidade natural. Título final: 'BYD Dolphin: O futuro da mobilidade, feito no Brasil.'",
+        "platform_plan": "Instagram Reels (15s) + TikTok (30s): vídeos dinâmicos com transições rápidas, sons sutis de tecnologia e trilhas urbanas autênticas; Facebook Carousel: 6 imagens com foco em experiências reais (ex: uso em trânsito, carga rápida, conforto interior); YouTube Shorts: vídeo técnico com zoom em detalhes da bateria e interface, com legendas claras em português brasileiro; Twitter/X: texto curto com hashtags #BYDDolphin #MobilidadeElétrica #FuturoNoBrasil #TecnologiaParaTodos"
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "BYD Dolphin: O Futuro É Agora, o Sonho é Real!",
+        "positioning": "A primeira e única EV chinesa com tecnologia de ponta, escala global e preço acessível — trazida diretamente para o Brasil como símbolo da revolução energética nacional.",
+        "key_messages": [
+          "BYD é a marca mais vendida de carros elétricos no mundo — mais de 5 milhões de unidades em 2023.",
+          "O BYD Dolphin tem bateria de longa duração e recarga rápida: 80% em 30 minutos, mesmo na realidade brasileira.",
+          "Desenvolvido pela China, fabricado no Brasil — empregos locais, tecnologia global, preço justo.",
+          "Mais de 1.000 pontos de recarga BYD já ativos no Brasil — expansão acelerada com parcerias estratégicas.",
+          "O sonho de um carro elétrico premium não é mais só para os ricos — agora é para todos que querem inovar.",
+          "Seu carro não é apenas um veículo: é uma declaração de futuro, progresso e orgulho nacional."
+        ],
+        "localized_copy": "O futuro já chegou. O BYD Dolphin é o carro elétrico mais vendido do mundo — com tecnologia de ponta, design moderno e preço que combina com o Brasil. Recarga rápida: 80% em 30 minutos. Mais de 1.000 estações de recarga instaladas. Fabricado no Brasil, feito para o Brasil. Não é só um carro elétrico — é o novo padrão de vida. Compre agora e faça parte da revolução energética nacional. O sonho é real. O presente é BYD.",
+        "visual_narrative": "Um jovem brasileiro pula dentro do BYD Dolphin estacionado sob um céu de festa durante o Carnaval, com foguetes coloridos voando ao fundo. O carro brilha com luzes azuis neon, mostrando a bateria carregando em tempo real. Câmera se aproxima do painel digital exibindo '80% - Recarga Completa em 30 min'. No fundo, uma linha de montagem no Brasil com trabalhadores usando capacetes com logo BYD. Final: texto grande sobreposto em vermelho e amarelo: 'O Futuro É Agora. O Sonho É Real.'",
+        "platform_plan": "Instagram Reels e TikTok (vídeos curtos com batidas de samba e ritmo urbano), Facebook (anúncios em vídeo com destaque para dados de vendas globais e infraestrutura local), YouTube Shorts (conteúdo técnico: comparativo de recarga, desempenho em estradas brasileiras), Twitter/X (mensagens diretas com números: '5M+ vendidos no mundo', '1.000+ pontos de recarga no Brasil')"
+      },
+      "S_prime": {
+        "headline": "BYD Dolphin: O Futuro Está Aqui, o Sonho é de Todos",
+        "positioning": "O primeiro carro elétrico com tecnologia global e preço justo feito para o Brasil — trazendo inovação acessível, empregos locais e uma revolução energética que começa em cada cidade brasileira.",
+        "key_messages": [
+          "BYD é a marca mais vendida de carros elétricos no mundo — mais de 5 milhões de unidades em 2023, com confiança de milhões de motoristas em todo o planeta.",
+          "O BYD Dolphin oferece recarga rápida: 80% da bateria em apenas 30 minutos — mesmo em condições reais do Brasil, com variações climáticas e redes elétricas locais.",
+          "Desenvolvido com tecnologia avançada, fabricado no Brasil com mão de obra local — um carro feito para o país, com orgulho nacional e impacto econômico real.",
+          "Mais de 1.000 pontos de recarga BYD já instalados em cidades de todo o Brasil — expandindo com parcerias com municípios, postos e shopping centers.",
+          "Carro elétrico premium não é só para poucos — agora é uma opção viável e inspiradora para quem quer mudar o estilo de vida com sustentabilidade e modernidade.",
+          "Seu BYD Dolphin não é só um veículo: é um passo concreto rumo a um futuro mais limpo, inteligente e conectado — com orgulho de ser brasileiro."
+        ],
+        "localized_copy": "O futuro já chegou — e está aqui, no Brasil. O BYD Dolphin é o carro elétrico mais vendido do mundo, com design moderno, tecnologia de ponta e preço que respeita o nosso bolso. Recarga rápida: 80% em 30 minutos, mesmo nas estradas do nosso país. Mais de 1.000 estações de recarga espalhadas por todo o Brasil. Fabricado no Brasil, feito para o nosso jeito de viver. Não é só um carro elétrico — é um novo tempo. Compre agora e faça parte da transformação que começa em casa. O sonho é real. O presente é BYD.",
+        "visual_narrative": "Um jovem brasileiro sorri ao abrir a porta do BYD Dolphin estacionado em frente a um bloco de rua durante o Carnaval, com folia animada ao fundo. Foguetes coloridos voam sobre um céu urbano, mas sem exagero simbólico. O carro brilha suavemente com luzes azuis internas, mostrando o painel digital com '80% - Recarga Completa em 30 min'. A câmera revela uma linha de montagem no Brasil com trabalhadores de diferentes origens, usando capacetes com o logo BYD, celebrando juntos. Final: texto grande sobreposto em verde, amarelo e azul (cores do Brasil), com tipografia moderna: 'O Futuro Está Aqui. O Sonho é de Todos.'",
+        "platform_plan": "Instagram Reels e TikTok (vídeos curtos com trilhas urbanas e sambas de raiz, destacando diversidade e cotidiano brasileiro), Facebook (anúncios em vídeo com foco em histórias reais de usuários do Brasil, dados de infraestrutura local e impacto social), YouTube Shorts (conteúdo técnico claro: desempenho em estradas brasileiras, testes reais com carga em diferentes regiões), Twitter/X (mensagens diretas com números impactantes, mas com tom humano: '5M+ carros elétricos no mundo — e agora, mais de 1.000 estações no Brasil')"
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    }
+  }
+}

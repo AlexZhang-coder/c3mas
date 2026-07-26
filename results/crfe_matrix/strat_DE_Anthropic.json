@@ -1,0 +1,110 @@
+{
+  "market": "DE",
+  "gen_family": "Anthropic",
+  "strategies": {
+    "tech_brand_day": {
+      "S": {
+        "headline": "Die Zukunft der Batterie ist hier — BYD führt die globale EV-Revolution an",
+        "positioning": "BYD ist der weltgrößte EV-Batteriehersteller und Automobilproduzent. Wir bringen deutsche Kunden die gleiche Batterie-Technologie, die in China Millionen von Fahrzeugen antreibt — mit echter Reichweite, intelligenter Kabine und dem Vertrauen in eine bewährte globale Marke.",
+        "key_messages": [
+          "BYD hat 2023 über 1,76 Millionen NEVs verkauft — mehr als jeder andere Hersteller der Welt",
+          "Unsere Blade-Batterie bietet 1200+ km theoretische Reichweite mit branchenführender Energiedichte",
+          "Intelligente Klimakabine mit KI-Temperaturregelung für optimale Winter- und Sommerleistung",
+          "Deutsche Kunden erhalten die gleiche Technologie-DNA wie China-Märkte, aber mit europäischen Standards und lokaler Unterstützung",
+          "Schnelladung bis 80% in unter 30 Minuten — vollständig kalibriert für deutsche Ladenetzwerke",
+          "Von der Batterie bis zur Karosserie: BYD kontrolliert die gesamte Wertschöpfungskette für Qualität und Kosteneffizienz"
+        ],
+        "localized_copy": "Willkommen in der BYD-Ära. Wir sind nicht nur ein Auto-Hersteller — wir sind die Batterie-Revolution. Mit über 1,7 Millionen verkauften Fahrzeugen weltweit im letzten Jahr haben wir bewiesen, dass chinesische Ingenieurskunst deutsche Erwartungen nicht nur erfüllt, sondern übertrifft. Unsere Blade-Batterie ist nicht irgendeine Batterie. Sie ist das Herzstück von Fahrzeugen, die über 1200 km fahren — kein Marketing-Traum, sondern Realität für Millionen von täglichen Nutzern in China. Unsere intelligente Klimakabine lernt Ihre Vorlieben und stellt sich automatisch ein, unabhängig davon, ob es minus 10 Grad oder plus 40 Grad sind. Jede Komponente — von der Batterie bis zur Elektronik — wird von BYD entwickelt und gebaut. Das bedeutet Kontrolle, Qualität und Preis-Leistung, die deutsche Premium-Marken nicht erreichen können. Dies ist nicht nur ein Auto. Dies ist ein Traum von Mobilität, verwirklicht durch Technologie und Maßstab.",
+        "visual_narrative": "Kampagnenthema: 'From Battery to Dream' — Bildsprache zeigt die vertikale Integration von BYD. Eröffnungs-Bild: Blade-Batterie-Zelle im Makro (wissenschaftlich, technisch), schneller Schnitt zu einer Million Fahrzeuge auf einer chinesischen Highway, dann Nahaufnahme einer deutschen Familie, die ein BYD-Fahrzeug lädt. Grafiken: Vergleichstabelle — BYD vs. deutsche Wettbewerber (Reichweite, Ladegeschwindigkeit, Preis pro kWh). Video-Sequenz mit Temperaturregelung im Fahrzeuginnenraum unter extremen Bedingungen (Winter-Test, Hitze-Test). Finale Sequenz: Das Fahrzeug fährt über eine digitale Weltkarte, vom chinesischen Produktionswerk bis zur deutschen Ladesäule.",
+        "platform_plan": "YouTube: 2-3 minütige Produktvideos mit englischen Untertiteln und deutschen Untertiteln, Fokus auf technische Spezifikationen und Batterie-Performance. Instagram: Infografiken zu Reichweite, Ladezeit und Preis-Vergleiche. Facebook: Längere Artikel zu BYDs globaler Marktführerschaft und Verkaufszahlen. LinkedIn: B2B-Inhalte zu Batterie-Technologie und Herstellungs-Skalierbarkeit. Automotive-Foren (z.B. ev-talk.de, ev-forum.de): Technical Deep-Dives zu WLTP-Reichweite, Batterie-Spezifikationen und realen Nutzungsdaten. Reddit (r/electricvehicles, r/germany): AMA-Format mit BYD-Ingenieuren zur Beantwortung von Cluster-1- und Cluster-7-Bedenken. Native Advertising in deutschen Automobil-Publikationen: Focus auf 'Made in China, engineered for the World'-Narrative."
+      },
+      "S_prime": {
+        "headline": "Blade-Batterie. Deutsche Gründlichkeit. Globale Skalierung.",
+        "positioning": "BYD ist der weltweit führende Batteriehersteller für Elektrofahrzeuge. Wir bringen deutschen Kunden bewährte Batterie-Technologie, die millionenfach im täglichen Einsatz getestet ist — kombiniert mit europäischen Qualitätsstandards, deutscher Kundenunterstützung und transparenter technischer Leistung.",
+        "key_messages": [
+          "Blade-Batterie: über 1.200 km WLTP-Reichweite, branchenführende Energiedichte und zertifizierte Sicherheitsstandards",
+          "Bewährte Technologie: 1,76 Millionen Elektrofahrzeuge weltweit in realem Betrieb — mit 5+ Jahren Felddaten",
+          "Intelligente Klimaregelung mit adaptiver Temperaturkontrolle für zuverlässige Winter- und Sommerleistung in deutschen Klimazonen",
+          "Vollständige Wertschöpfungskontrolle: Batterie bis Elektronik — entwickelt und gefertigt nach europäischen Standards",
+          "Schnelladung bis 80 % in unter 30 Minuten — kalibriert für deutsche Ladenetzwerk-Standards",
+          "Lokale Unterstützung mit deutschen Service-Partnern, transparente technische Dokumentation und Garantien nach deutschem Recht"
+        ],
+        "localized_copy": "BYD bringt bewährte Batterie-Technologie nach Deutschland. Unsere Blade-Batterie ist das Ergebnis von Millionen Echtbetriebsstunden und kontinuierlicher technischer Verbesserung. Mit über 1.200 km WLTP-Reichweite, branchenführender Energiedichte und zertifizierten Sicherheitsmerkmalen erfüllt sie europäische Standards vollständig. Die intelligente Klimakabine passt sich automatisch an deutsche Wetterbedingungen an — im Winter Effizienzoptimierung, im Sommer optimale Kühlung. Jede Komponente wird von BYD entwickelt und gefertigt. Das bedeutet Qualitätskontrolle über die gesamte Wertschöpfungskette, transparente Spezifikationen und Preis-Leistung. Wir unterstützen deutsche Kunden mit lokalen Service-Partnern, klarer technischer Dokumentation und Garantien nach deutschem Recht. Dies ist Ingenieurskunst, die weltweit bewährt ist und für Deutschland optimiert wurde.",
+        "visual_narrative": "Kampagnenthema: 'Engineering Proven' — Bildsprache zeigt Präzision, Sicherheitstests und Qualitätskontrolle. Eröffnungs-Bild: Blade-Batterie-Zelle in hochauflösender Nahaufnahme mit technischen Spezifikationen (Energiedichte, Sicherheitszertifikate). Schnitt zu: Batterie-Testlabor mit Qualitätskontrolle und europäischen Zertifizierungsstempeln. Fahrzeug-Crash-Test und Sicherheitsprotokolle. Temperaturregelung: Split-Screen-Montage Winter-Test (−10 °C, Effizienzleistung) und Hitze-Test (+40 °C, Kühlleistung) mit wissenschaftlichen Messdaten. Finale Sequenz: BYD-Fahrzeug an deutscher Ladesäule, lokale Service-Partner, technische Unterlagen in Deutsch. Grafik: Reichweite und Ladezeiten (WLTP-Standard, nicht theoretische Werte).",
+        "platform_plan": "YouTube: 2–3 minütige technische Produktvideos mit deutschen Untertiteln, Fokus auf Batterie-Spezifikationen, Zertifizierungen und Sicherheitsmerkmale. Website/Blog: Detaillierte technische Dokumentation zu WLTP-Reichweite, Batterie-Chemie und europäischen Qualitätsstandards. LinkedIn: B2B-Inhalte zu Batterie-Technologie, Fertigungskontrolle und Langzeitverlässlichkeit. Automotive-Fachpublikationen (Online und Print): Native Advertising und technische Datenblätter, Fokus auf gemessene Leistung und Sicherheit. Automotive-Foren (ev-forum.de, ev-talk.de): Technische Q&A mit BYD-Ingenieuren (moderiert, formatiert als FAQ und Whitepaper, nicht Reddit-AMA). Lokale Dealership-Support: Service-Partner-Training und deutsche Kundenunterstützungs-Materialien. Keine direkten Konkurrenzvergleiche in Anzeigen; stattdessen fokussierte Spezifikationsangaben mit europäischen Standards."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Technology Without Compromise — The Future is Made in China",
+        "positioning": "We are the world's largest EV battery manufacturer bringing our proven scale, engineering dominance, and cost leadership directly to German drivers. Not a startup. Not a legacy automaker playing catch-up. A technology company that builds cars.",
+        "key_messages": [
+          "Built by the company that powers 40% of the world's EVs — we know batteries better than anyone",
+          "Real WLTP range, real winter performance, real charging speed — German engineering standards, Chinese efficiency",
+          "Price-to-performance ratio that German brands cannot match because we own our supply chain",
+          "Vertical integration means no middleman markup — you get flagship technology at half the price",
+          "Every car carries the same battery reliability that powers Tesla, Volkswagen, and every major EV globally",
+          "Made in China means made lean, made fast, made affordable — without compromising on quality",
+          "Our sales volume is our guarantee — we sell more EVs than all German brands combined, because our cars work"
+        ],
+        "localized_copy": "Warum zahlen Sie mehr für weniger Technologie? Wir bauen die Batterien, die die Welt fährt. Jetzt bauen wir auch die Autos. WLTP-Reichweite, die hält. Schnellladen in 20 Minuten. Winterleistung, die funktioniert. Deutsches Niveau, chinesische Effizienz, chinesischer Preis. Kein Startup-Risiko. Kein Legacy-Baggage. Nur ehrliche Technik. 40 Millionen Batterien weltweit. Millionen glückliche Fahrer. Jetzt Sie.",
+        "visual_narrative": "Hero shot: sleek, minimalist sedan/SUV in metallic silver or matte gray, parked against a clean industrial backdrop (factory floor, charging hub, or urban grid). Floating UI overlay showing: battery capacity (kWh), 0-100 km/h time, WLTP range figure, and charging curve. Secondary campaign asset: factory aerial photography (scale, precision, robotics). Comparison chart graphic: our specs vs. German competitors at comparable price points—battery warranty, charging time, real-world range. Testimonial format: German EV owner saying 'I expected compromise. I got none.' (light, factual, not emotional).",
+        "platform_plan": "YouTube (long-form spec comparison, factory tour, charging real-world test), Reddit (r/electricvehicles, r/BYD, r/Autos—data-driven posts answering cluster 1 and 7 concerns directly), Facebook (cluster 2 and 5—price tracking, dealer finder, community reassurance), Google Ads (search term targeting: 'German EV price' + 'BYD vs VW' + 'Chinese EV reliability'), LinkedIn (B2B fleet decision-makers and fleet managers), automotive forums (Elektroauto.net, EV-Plattformen). Messaging tone: technical confidence, no hype, direct comparison with numbers, acknowledge 'you've heard the FUD, here are the facts.' No cultural memes, no German humor adaptation, no local influencer partnerships yet."
+      },
+      "S_prime": {
+        "headline": "Engineering Confidence — Advanced Battery Technology, German-Tested Performance",
+        "positioning": "We are a global EV battery and powertrain leader, not a new entrant or legacy player adapting. We bring 15+ years of EV-specific engineering, supply-chain ownership, and rigorous third-party validation—directly to German drivers who expect precision, reliability, and honest specifications.",
+        "key_messages": [
+          "Battery technology trusted by global OEMs—now powering our own vehicles with full German certification and independent testing",
+          "Real WLTP range, winter performance, and charging speed—verified by TÜV and tested in Central European conditions",
+          "Transparent pricing: cost efficiency through vertical integration, not cost-cutting—quality is not the trade-off",
+          "End-to-end responsibility: we design, manufacture, and warrant every battery—no supply-chain surprises",
+          "Proven reliability across millions of vehicles worldwide—not promises, track record",
+          "German market entry backed by established service infrastructure and multi-year warranty standards",
+          "Performance-per-euro advantage—compare specifications, certifications, and warranty directly with any competitor"
+        ],
+        "localized_copy": "Wir bauen die Batterien, die Millionen Fahrzeuge weltweit antreiben. Jetzt bauen wir auch die Autos—mit derselben Ingenieurspräzision. WLTP-Reichweite, wintererprobt. Schnellladen in 20 Minuten. Alle Werte unabhängig geprüft. Deutsches Niveau. Globale Technologie. Ehrliche Preise. Keine Kompromisse zwischen Qualität und Wert. Millionen vertrauen unseren Batterien. Jetzt können Sie unserem Auto vertrauen.",
+        "visual_narrative": "Hero shot: sedan or SUV in premium metallic finish, stationary in professional setting (authorized dealer showroom, modern charging hub, or controlled outdoor environment with neutral background). Overlay elements: TÜV/certification marks, WLTP range (km), charging time (minutes), battery warranty (years). Secondary assets: (1) Technical specification comparison table—brand, price point, WLTP range, charging speed, warranty—formatted as neutral data visualization, not competitive graphic; (2) Third-party test results or certification documentation (screenshots of official reports); (3) Testimonial: German owner stating specific, verifiable fact ('WLTP range matches real-world performance in winter' or 'charging to 80% took 22 minutes') without emotional language. Avoid factory photography, 'made in China' visual markers, or aspirational imagery.",
+        "platform_plan": "YouTube (technical deep-dives on battery architecture, third-party test reviews, charging real-world scenarios under German winter conditions), Reddit (r/electricvehicles, r/autos—data-driven responses to reliability/warranty questions, link to independent test results, avoid meme formats), Facebook (local dealer events, ownership community, FAQ addressing warranty and service access in Germany), Google Ads (search intent: 'EV reliability comparison,' 'TÜV certified EV,' 'EV winter range test'—avoid adversarial competitor naming), LinkedIn (fleet managers, corporate procurement—emphasize TCO, warranty, service continuity), Automotive forums (Elektroauto.net, EVgeek forums—participate as technical contributor, not marketer; share certification documents). Tone: factual confidence, third-party evidence, direct comparisons by specification (not narrative), acknowledge skepticism as valid ('here's why you should verify independently'), no cultural adaptation, no German idioms or humor, no 'underdog' framing. Highlight German service availability upfront."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "The Dream of Smart Mobility Arrives in Germany – BYD Leads the Global EV Revolution",
+        "positioning": "BYD is the world's largest NEV manufacturer with proven scale, advanced battery technology, and real-world performance that German consumers can trust. We combine Chinese innovation leadership with practical value that challenges the established automotive order.",
+        "key_messages": [
+          "BYD: World Number One in NEV sales – 3.76 million vehicles delivered globally, trusted by millions",
+          "Blade Battery technology – safer, longer-range, faster-charging than competitors",
+          "German engineering standards meet Chinese manufacturing scale and cost efficiency",
+          "Premium features at fraction of German EV prices – real value for German families",
+          "Join the global EV transformation – choose the brand that's already leading it",
+          "Intelligent connectivity and autonomous driving features at every price point"
+        ],
+        "localized_copy": "This festival season, experience the future without compromise. BYD has delivered over 3.76 million new energy vehicles worldwide – more than any other manufacturer. Our Blade Battery offers 700+ km real-world range, charges 30% faster than competitors, and maintains performance in winter conditions. German buyers deserve transparency: you get premium technology, verified quality, and exceptional value. Don't wait for German automakers to catch up. Choose BYD – the brand that's already won the EV race globally. Limited pre-registration discount through [holiday date]: save €3,000–€5,000 and join the revolution today.",
+        "visual_narrative": "Show BYD production scale (factory floors, millions of vehicles rolling off lines), highlight the Blade Battery innovation with technical diagrams, feature real German customers in their daily commutes (Autobahn driving, winter charging scenarios), include sales charts and global market-leadership graphics, contrast BYD pricing versus comparable German EVs with clear numerical overlays.",
+        "platform_plan": "Launch on German automotive forums (Motor1.de, Elektroauto-News forums), Reddit r/electricvehicles and r/de communities, YouTube tech-comparison channels, Instagram lifestyle targeting cluster 5 (community/brand fans), Facebook carousel ads with price/spec comparisons for clusters 0, 2, 3, and 7. Emphasize verifiable claims: global sales numbers, battery specifications, charging times (WLTP certified figures), winter performance data. Invite test drives at pop-up locations in major cities. Sponsor EV comparison content and independent range reviews to address cluster 1 skepticism directly."
+      },
+      "S_prime": {
+        "headline": "Premium Range. German Reliability Standards. Exceptional Value. BYD Brings Proven EV Performance to Germany.",
+        "positioning": "BYD is the world's most-delivered electric vehicle manufacturer, with 3.76 million vehicles in real-world use globally. We meet rigorous German engineering and safety standards, combine proven battery reliability with practical affordability, and offer comprehensive service support. Choose a brand with verifiable track record, not promises.",
+        "key_messages": [
+          "3.76 million BYD electric vehicles delivered worldwide – proven reliability in every climate and market",
+          "Blade Battery technology: 700+ km WLTP range, certified winter performance, faster charging without compromise on durability",
+          "German safety, quality, and service standards applied to every model sold in Germany",
+          "Exceptional total cost of ownership: premium features, competitive pricing, full warranty and service coverage",
+          "Designed for German drivers: Autobahn-capable, winter-tested, built for precision and dependability",
+          "Comprehensive charging network and service infrastructure across Germany – same standards, better value"
+        ],
+        "localized_copy": "Summer road-trip season. Winter charging challenges. Daily Autobahn commutes. BYD electric vehicles are engineered for German driving reality. With over 3.76 million vehicles in daily use worldwide, we've proven performance across climates and demanding conditions. The Blade Battery delivers 700+ km real-world range (WLTP certified), charges 30% faster than comparable competitors, and maintains reliability in winter cold. Every BYD sold in Germany meets rigorous TÜV and ADAC safety standards. You get premium technology, verified durability, and transparent pricing – no compromise. This season, experience the practical future of driving. Test drive at participating BYD Service Centers across Germany, or reserve now for €3,000–€5,000 seasonal savings. Join millions of drivers worldwide who chose proven performance.",
+        "visual_narrative": "Feature German driving scenarios: Autobahn cruising, Alpine winter charging, urban commuting in Berlin, Hamburg, Munich. Show BYD Service Center network map (professional, established locations – not pop-ups). Display Blade Battery cutaway with technical specifications in German. Include third-party certification badges (TÜV, ADAC test results). Contrast total cost of ownership (purchase + 5-year maintenance/energy) versus comparable German EVs with transparent, labeled figures. Show real German customer testimonials focused on reliability, winter performance, and service quality.",
+        "platform_plan": "Launch on German automotive authority sites (Motor1.de, ADAC.de forums, Elektroauto-News, CarWow Germany), YouTube technical reviewers and winter/range comparison channels, Reddit r/de and r/Autos, Facebook carousel ads targeting cost-conscious EV-ready clusters with TCO comparisons and certification badges. Emphasize third-party verification: WLTP range figures, TÜV safety certifications, ADAC winter test results, independent reviews from German testing organizations. Sponsor independent EV comparison content and winter performance studies. Invite structured test drives (appointments at established Service Centers, not pop-ups) with winter simulation scenarios. Highlight service network density and warranty transparency to address skepticism about Chinese brand support infrastructure in Germany."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    }
+  }
+}

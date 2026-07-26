@@ -1,0 +1,2172 @@
+[
+  {
+    "run": 0,
+    "seed": 42,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.10839109275918,
+        "tags": [
+          "bullish-stock-trader",
+          "delivery-watcher",
+          "valuation-optimist",
+          "EV-supercycle",
+          "momentum-chaser"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.32,
+          "price_sensitivity": 0.28,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.74,
+          "green_value": 0.18,
+          "social_sharing": 0.86,
+          "service_charging": 0.12,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.1290370151895001,
+        "tags": [
+          "EV-rank watcher",
+          "price-to-value comparer",
+          "BYD momentum believer",
+          "Tesla-critical realist",
+          "Europe-expansion aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.9,
+          "green_value": 0.4,
+          "social_sharing": 0.72,
+          "service_charging": 0.33,
+          "brand_trust": 0.38
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.0912844713169149,
+        "tags": [
+          "EV-tech-optimist",
+          "fast-charging-focused",
+          "battery-nerd",
+          "China-led disruption",
+          "cost-and-range-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.62,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.92,
+          "green_value": 0.7,
+          "social_sharing": 0.48,
+          "service_charging": 0.88,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.0766848547411886,
+        "tags": [
+          "NIO-bull",
+          "EV-stock speculator",
+          "meme-driven",
+          "high-volatility chaser",
+          "community-hype trader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.2,
+          "price_sensitivity": 0.35,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.25,
+          "green_value": 0.1,
+          "social_sharing": 0.95,
+          "service_charging": 0.1,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.11355257336676,
+        "tags": [
+          "data-driven EV watcher",
+          "price-value seeker",
+          "BYD bullish",
+          "anti-Tesla comparison",
+          "tech-pragmatic",
+          "market-share follower"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.95,
+          "green_value": 0.55,
+          "social_sharing": 0.5,
+          "service_charging": 0.7,
+          "brand_trust": 0.35
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.1219584132133903,
+        "tags": [
+          "value-hunter EV shopper",
+          "range-focused",
+          "China-brand curious",
+          "spec-comparison browser",
+          "deal-led premium upgrader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.93,
+          "family_scenario": 0.46,
+          "tech_rationality": 0.86,
+          "green_value": 0.41,
+          "social_sharing": 0.27,
+          "service_charging": 0.63,
+          "brand_trust": 0.52
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.1365580297891166,
+        "tags": [
+          "china-ev-enthusiast",
+          "global-leadership-watch",
+          "tech-value-seeker",
+          "price-war-aware",
+          "brand-comparison-reader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.61,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.19,
+          "tech_rationality": 0.95,
+          "green_value": 0.58,
+          "social_sharing": 0.49,
+          "service_charging": 0.34,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.0874502285798554,
+        "tags": [
+          "stock-swing-trader",
+          "meme-driven",
+          "bullish-ev-speculator",
+          "chart-watchlist",
+          "community-hype"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.55,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.62,
+          "green_value": 0.15,
+          "social_sharing": 0.95,
+          "service_charging": 0.05,
+          "brand_trust": 0.28
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.0514673352012977,
+        "tags": [
+          "tech-optimist",
+          "EV investor",
+          "China innovation watcher",
+          "AI-robotics believer",
+          "range-and-spec focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.58,
+          "family_scenario": 0.38,
+          "tech_rationality": 0.94,
+          "green_value": 0.36,
+          "social_sharing": 0.63,
+          "service_charging": 0.47,
+          "brand_trust": 0.52
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.083615985842796,
+        "tags": [
+          "momentum-ev-trader",
+          "China-ev-alpha-hunter",
+          "valuation-obsessed",
+          "high-risk-swing-buyer",
+          "macro-reactive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.25,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.92,
+          "green_value": 0.18,
+          "social_sharing": 0.76,
+          "service_charging": 0.12,
+          "brand_trust": 0.22
+        }
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "seed": 1007,
+    "clusters": [
+      {
+        "cluster": 6,
+        "share": 0.09786935143994381,
+        "tags": [
+          "BYD-bull",
+          "price-value hunter",
+          "EV-market watcher",
+          "China-tech optimist",
+          "data-driven comparer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.53,
+          "price_sensitivity": 0.91,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.94,
+          "green_value": 0.58,
+          "social_sharing": 0.4,
+          "service_charging": 0.32,
+          "brand_trust": 0.47
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.07867010067899789,
+        "tags": [
+          "NIO-fan",
+          "EV-stock-optimist",
+          "brand-comparison",
+          "China-leaning EV enthusiast",
+          "community-hype"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.45,
+          "green_value": 0.32,
+          "social_sharing": 0.88,
+          "service_charging": 0.12,
+          "brand_trust": 0.92
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.13392648091781784,
+        "tags": [
+          "price-conscious EV watcher",
+          "Tesla-vs-BYD comparison",
+          "data-driven market follower",
+          "tech-and-value pragmatist",
+          "brand-shift observer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.91,
+          "green_value": 0.34,
+          "social_sharing": 0.22,
+          "service_charging": 0.7,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.10770311402481854,
+        "tags": [
+          "bullish-stock-punter",
+          "delivery-growth believer",
+          "chart-driven speculator",
+          "NIO loyalist",
+          "short-squeeze hopeful"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.35,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.78,
+          "green_value": 0.12,
+          "social_sharing": 0.66,
+          "service_charging": 0.08,
+          "brand_trust": 0.54
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.1149613673612737,
+        "tags": [
+          "China-EV bullish",
+          "trade-war watcher",
+          "value-tech maximizer",
+          "supply-chain minded",
+          "anti-West narrative"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.46,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.9,
+          "green_value": 0.42,
+          "social_sharing": 0.55,
+          "service_charging": 0.22,
+          "brand_trust": 0.35
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.09271833294310466,
+        "tags": [
+          "tech-optimist",
+          "fast-charging-enthusiast",
+          "ev-transition believer",
+          "China-EV watcher",
+          "range-focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.25,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.95,
+          "green_value": 0.7,
+          "social_sharing": 0.55,
+          "service_charging": 0.95,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.13392648091781784,
+        "tags": [
+          "deal-hunting ev upgrader",
+          "range-focused pragmatist",
+          "china-brand curious",
+          "tech-forward suv shopper",
+          "premium-on-a-budget"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.52,
+          "tech_rationality": 0.88,
+          "green_value": 0.42,
+          "social_sharing": 0.33,
+          "service_charging": 0.74,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.0707094357293374,
+        "tags": [
+          "ev-market-watchers",
+          "china-brand-curious",
+          "value-driven pragmatists",
+          "competition-focused",
+          "tech-and-price sensitive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.95,
+          "green_value": 0.35,
+          "social_sharing": 0.5,
+          "service_charging": 0.45,
+          "brand_trust": 0.4
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.09154764692109577,
+        "tags": [
+          "speculative-growth trader",
+          "EV stock watcher",
+          "China EV believer",
+          "earnings-driven",
+          "dip-buyer",
+          "high-volatility tolerance"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.31,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.86,
+          "green_value": 0.28,
+          "social_sharing": 0.67,
+          "service_charging": 0.22,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.07796768906579256,
+        "tags": [
+          "NIO fanboy-trader",
+          "meme-stock enthusiast",
+          "brand-evangelist",
+          "tech-curious",
+          "speculation-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.2,
+          "price_sensitivity": 0.55,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.4,
+          "green_value": 0.25,
+          "social_sharing": 0.95,
+          "service_charging": 0.1,
+          "brand_trust": 0.8
+        }
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "seed": 2007,
+    "clusters": [
+      {
+        "cluster": 6,
+        "share": 0.08771929824561403,
+        "tags": [
+          "EV stock hype-trader",
+          "meme-community investor",
+          "growth-speculation",
+          "tech-bull",
+          "volatile-swing-seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.34,
+          "family_scenario": 0.03,
+          "tech_rationality": 0.48,
+          "green_value": 0.18,
+          "social_sharing": 0.91,
+          "service_charging": 0.08,
+          "brand_trust": 0.22
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.07602339181286549,
+        "tags": [
+          "chart-focused trader",
+          "high-volatility hunter",
+          "NIO loyalist",
+          "valuation-driven",
+          "momentum-watchlist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.42,
+          "family_scenario": 0.03,
+          "tech_rationality": 0.74,
+          "green_value": 0.28,
+          "social_sharing": 0.58,
+          "service_charging": 0.14,
+          "brand_trust": 0.31
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.07017543859649122,
+        "tags": [
+          "tech-optimist",
+          "China-ev-watcher",
+          "AI-mobility-bull",
+          "premium-feature-seeker",
+          "future-transport-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.46,
+          "price_sensitivity": 0.34,
+          "family_scenario": 0.21,
+          "tech_rationality": 0.93,
+          "green_value": 0.28,
+          "social_sharing": 0.52,
+          "service_charging": 0.25,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.10760233918128655,
+        "tags": [
+          "EV-market-watcher",
+          "BYD-positive",
+          "price-performance focused",
+          "data-driven comparator",
+          "tech-forward pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.93,
+          "green_value": 0.52,
+          "social_sharing": 0.47,
+          "service_charging": 0.68,
+          "brand_trust": 0.71
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.10994152046783626,
+        "tags": [
+          "bullish-stock-trader",
+          "growth-story-believer",
+          "NIO-maxi",
+          "delivery-watcher",
+          "technical-chart-reader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.74,
+          "green_value": 0.16,
+          "social_sharing": 0.88,
+          "service_charging": 0.12,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.08912280701754385,
+        "tags": [
+          "tech-optimist",
+          "fast-charging believer",
+          "EV adoption advocate",
+          "battery-tech watcher",
+          "price-performance seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.58,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.95,
+          "green_value": 0.72,
+          "social_sharing": 0.56,
+          "service_charging": 0.97,
+          "brand_trust": 0.63
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.1223391812865497,
+        "tags": [
+          "EV-deal-hunter",
+          "range-focused",
+          "Chinese-brand-curious",
+          "spec-comparison",
+          "value-luxury-seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.9,
+          "green_value": 0.42,
+          "social_sharing": 0.33,
+          "service_charging": 0.72,
+          "brand_trust": 0.5
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.13005847953216373,
+        "tags": [
+          "value-conscious EV watcher",
+          "Tesla-vs-BYD comparator",
+          "tech-and-price pragmatist",
+          "China-EV market aware",
+          "range-and-charging focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.34,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.86,
+          "green_value": 0.46,
+          "social_sharing": 0.67,
+          "service_charging": 0.74,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.07555555555555556,
+        "tags": [
+          "nio-fanboys",
+          "ev-stock-traders",
+          "brand-polarized",
+          "china-ev-watchers",
+          "meme-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.6,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.25,
+          "green_value": 0.2,
+          "social_sharing": 0.8,
+          "service_charging": 0.1,
+          "brand_trust": 0.75
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.13146198830409356,
+        "tags": [
+          "EV-market-watcher",
+          "China-industry-optimist",
+          "price-performance rationalist",
+          "data-driven buyer",
+          "brand-comparison shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.95,
+          "green_value": 0.6,
+          "social_sharing": 0.7,
+          "service_charging": 0.25,
+          "brand_trust": 0.75
+        }
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "seed": 3007,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.11,
+        "tags": [
+          "bullish-NIO-stock-trader",
+          "meme-driven momentum buyer",
+          "long-horizon speculator",
+          "anti-short-squeeze",
+          "EV growth evangelist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.16,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.71,
+          "green_value": 0.24,
+          "social_sharing": 0.86,
+          "service_charging": 0.05,
+          "brand_trust": 0.62
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.0827906976744186,
+        "tags": [
+          "tech-optimist",
+          "battery-obsessed",
+          "china-ev-watchdog",
+          "range-and-speed",
+          "cost-to-value",
+          "market-leader-focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.95,
+          "green_value": 0.6,
+          "social_sharing": 0.35,
+          "service_charging": 0.9,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.11023255813953488,
+        "tags": [
+          "EV-curious",
+          "tech-forward",
+          "design-led",
+          "event-driven",
+          "value-aware",
+          "China-brand attentive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.57,
+          "family_scenario": 0.33,
+          "tech_rationality": 0.86,
+          "green_value": 0.45,
+          "social_sharing": 0.51,
+          "service_charging": 0.62,
+          "brand_trust": 0.38
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.07930232558139536,
+        "tags": [
+          "nio-bullish",
+          "meme-stock-speculator",
+          "profitability-watcher",
+          "hype-driven",
+          "brand-fan"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.5,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.3,
+          "green_value": 0.1,
+          "social_sharing": 0.95,
+          "service_charging": 0.05,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.08441860465116278,
+        "tags": [
+          "tesla-bull",
+          "ev-valuation-watcher",
+          "momentum-investor",
+          "china-ev-aware",
+          "tech-growth-seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.24,
+          "price_sensitivity": 0.42,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.92,
+          "green_value": 0.55,
+          "social_sharing": 0.63,
+          "service_charging": 0.28,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.0758139534883721,
+        "tags": [
+          "deal-hunter",
+          "range-maximizer",
+          "spec-conscious",
+          "EV-value-seeker",
+          "pre-reg shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.98,
+          "family_scenario": 0.35,
+          "tech_rationality": 0.82,
+          "green_value": 0.42,
+          "social_sharing": 0.18,
+          "service_charging": 0.57,
+          "brand_trust": 0.4
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.08976744186046512,
+        "tags": [
+          "EV-stock-hype",
+          "community-meme trader",
+          "brand-fandom",
+          "tech-optimist",
+          "speculation-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.18,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.45,
+          "green_value": 0.28,
+          "social_sharing": 0.92,
+          "service_charging": 0.12,
+          "brand_trust": 0.74
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.1397674418604651,
+        "tags": [
+          "EV market watcher",
+          "China-tech bullish",
+          "price-to-feature ratio",
+          "data-driven skeptic",
+          "geopolitics-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.95,
+          "green_value": 0.55,
+          "social_sharing": 0.4,
+          "service_charging": 0.25,
+          "brand_trust": 0.5
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.12255813953488372,
+        "tags": [
+          "ev-market-watchers",
+          "price-vs-tech",
+          "tesla-benchmarkers",
+          "china-ev-curious",
+          "data-driven-commentators"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.85,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.9,
+          "green_value": 0.48,
+          "social_sharing": 0.41,
+          "service_charging": 0.34,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.10534883720930233,
+        "tags": [
+          "EV-market-watcher",
+          "value-driven adopter",
+          "BYD-curious",
+          "tech-rational",
+          "comparison shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.86,
+          "green_value": 0.44,
+          "social_sharing": 0.57,
+          "service_charging": 0.48,
+          "brand_trust": 0.63
+        }
+      }
+    ]
+  },
+  {
+    "run": 4,
+    "seed": 4007,
+    "clusters": [
+      {
+        "cluster": 7,
+        "share": 0.11568718186024989,
+        "tags": [
+          "deal-hunting EV shopper",
+          "China EV curious",
+          "spec-sheet rationalist",
+          "range-conscious",
+          "premium-value aspirant"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.72,
+          "tech_rationality": 0.88,
+          "green_value": 0.44,
+          "social_sharing": 0.28,
+          "service_charging": 0.67,
+          "brand_trust": 0.51
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.10758907913003239,
+        "tags": [
+          "NIO bulls",
+          "stock-target traders",
+          "momentum watchers",
+          "social-stock-chat",
+          "patience-for-breakout"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.58,
+          "green_value": 0.14,
+          "social_sharing": 0.86,
+          "service_charging": 0.06,
+          "brand_trust": 0.49
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.11892642295233688,
+        "tags": [
+          "BYD-booster",
+          "value-driven EV watcher",
+          "China-tech optimist",
+          "market-leader follower",
+          "price-performance believer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.88,
+          "green_value": 0.58,
+          "social_sharing": 0.63,
+          "service_charging": 0.34,
+          "brand_trust": 0.81
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.1071263304025914,
+        "tags": [
+          "EV-optimist",
+          "China-tech-aware",
+          "price-performance seeker",
+          "policy-skeptical",
+          "brand-comparison shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.9,
+          "green_value": 0.38,
+          "social_sharing": 0.41,
+          "service_charging": 0.22,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.09231837112447941,
+        "tags": [
+          "EV-tech-enthusiast",
+          "flash-charging-curious",
+          "battery-innovation-watcher",
+          "cost-conscious upgrader",
+          "China-tech-following"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.48,
+          "price_sensitivity": 0.62,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.92,
+          "green_value": 0.67,
+          "social_sharing": 0.39,
+          "service_charging": 0.9,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.08213789912077742,
+        "tags": [
+          "stock-trading",
+          "meme-driven",
+          "bull-bear speculator",
+          "technical-analysis",
+          "social-chatter",
+          "volatile-growth"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.35,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.65,
+          "green_value": 0.18,
+          "social_sharing": 0.92,
+          "service_charging": 0.05,
+          "brand_trust": 0.22
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.07427117075428043,
+        "tags": [
+          "nio-fanboys",
+          "speculative-ev",
+          "stock-hype",
+          "brand-loyal",
+          "meme-trading"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.31,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.28,
+          "green_value": 0.18,
+          "social_sharing": 0.93,
+          "service_charging": 0.12,
+          "brand_trust": 0.86
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.13142063859324388,
+        "tags": [
+          "market-rivalry followers",
+          "data-driven EV watchers",
+          "price-and-volume focused",
+          "Tesla-vs-BYD comparers",
+          "tech-plus-value buyers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.9,
+          "green_value": 0.5,
+          "social_sharing": 0.55,
+          "service_charging": 0.35,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.0906987505784359,
+        "tags": [
+          "ev-stock-speculator",
+          "valuation-driven",
+          "china-auto-bull",
+          "momentum-trader",
+          "data-first"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.55,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.9,
+          "green_value": 0.35,
+          "social_sharing": 0.42,
+          "service_charging": 0.18,
+          "brand_trust": 0.36
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.07982415548357243,
+        "tags": [
+          "tech-forward EV shopper",
+          "China-EV watcher",
+          "feature-led rationalist",
+          "innovation status seeker",
+          "pricing-aware premium buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.58,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.9,
+          "green_value": 0.34,
+          "social_sharing": 0.46,
+          "service_charging": 0.43,
+          "brand_trust": 0.47
+        }
+      }
+    ]
+  },
+  {
+    "run": 5,
+    "seed": 5007,
+    "clusters": [
+      {
+        "cluster": 4,
+        "share": 0.08193227563343594,
+        "tags": [
+          "NIO-stock-bull",
+          "meme-driven trader",
+          "short-squeeze believer",
+          "social-hype follower",
+          "speculative momentum chaser"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.1,
+          "price_sensitivity": 0.25,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.18,
+          "green_value": 0.12,
+          "social_sharing": 0.95,
+          "service_charging": 0.05,
+          "brand_trust": 0.52
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.07980108927302865,
+        "tags": [
+          "nio-fanboys",
+          "meme-traders",
+          "ev-optimists",
+          "brand-tribal",
+          "profit-hype"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.25,
+          "price_sensitivity": 0.2,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.35,
+          "green_value": 0.3,
+          "social_sharing": 0.95,
+          "service_charging": 0.15,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.10987449680322046,
+        "tags": [
+          "stock-trader-enthusiast",
+          "technical-analysis-driven",
+          "bullish-growth-speculator",
+          "social-hype-chaser",
+          "short-term-momentum"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.74,
+          "green_value": 0.08,
+          "social_sharing": 0.87,
+          "service_charging": 0.03,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.10821690741179256,
+        "tags": [
+          "EV-market-watcher",
+          "BYD-positive",
+          "price-rational",
+          "data-driven",
+          "China-tech-curious",
+          "anti-Tesla-narrative"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.93,
+          "green_value": 0.58,
+          "social_sharing": 0.62,
+          "service_charging": 0.31,
+          "brand_trust": 0.54
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.12266161496566422,
+        "tags": [
+          "data-driven EV watcher",
+          "BYD-vs-Tesla comparer",
+          "value-and-volume focused",
+          "tech-vs-affordability",
+          "market-share follower"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.92,
+          "green_value": 0.32,
+          "social_sharing": 0.41,
+          "service_charging": 0.44,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.1276343831399479,
+        "tags": [
+          "deal-hunter EV shopper",
+          "Chinese-brand curious",
+          "range-and-spec driven",
+          "premium-value seeker",
+          "test-drive compare-everything"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.9,
+          "green_value": 0.62,
+          "social_sharing": 0.4,
+          "service_charging": 0.83,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.12289841345015391,
+        "tags": [
+          "china-ev-bull",
+          "value-and-scale focused",
+          "tech-and-supply-chain rationalist",
+          "global-competition watcher",
+          "anti-Tesla sentiment"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.1,
+          "tech_rationality": 0.95,
+          "green_value": 0.3,
+          "social_sharing": 0.6,
+          "service_charging": 0.2,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.09306180440445182,
+        "tags": [
+          "EV-stock-speculator",
+          "China-auto-bull",
+          "data-driven momentum trader",
+          "high-volatility seeker",
+          "short-term catalyst watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.35,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.82,
+          "green_value": 0.3,
+          "social_sharing": 0.58,
+          "service_charging": 0.12,
+          "brand_trust": 0.22
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.09258820743547241,
+        "tags": [
+          "tech-optimist",
+          "battery-obsessed",
+          "range-anxiety",
+          "price-conscious",
+          "China-EV watcher",
+          "adoption-focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.95,
+          "green_value": 0.7,
+          "social_sharing": 0.34,
+          "service_charging": 0.92,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.06133080748283211,
+        "tags": [
+          "tech-optimist",
+          "innovation-watchers",
+          "china-EV-comparator",
+          "future-mobility-curious",
+          "value-plus-tech"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.4,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.95,
+          "green_value": 0.5,
+          "social_sharing": 0.45,
+          "service_charging": 0.25,
+          "brand_trust": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "run": 6,
+    "seed": 6007,
+    "clusters": [
+      {
+        "cluster": 3,
+        "share": 0.08276829553425298,
+        "tags": [
+          "NIO enthusiasts",
+          "stock-hype traders",
+          "social proof seekers",
+          "momentum believers",
+          "brand-loyal speculators"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.2,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.18,
+          "green_value": 0.08,
+          "social_sharing": 0.93,
+          "service_charging": 0.05,
+          "brand_trust": 0.72
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.11363104980126257,
+        "tags": [
+          "EV market watcher",
+          "BYD bullish",
+          "tech-cost pragmatist",
+          "global-sales follower",
+          "range-and-fast-charge focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.9,
+          "green_value": 0.62,
+          "social_sharing": 0.56,
+          "service_charging": 0.7,
+          "brand_trust": 0.74
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.1346738368014964,
+        "tags": [
+          "price-sensitive EV watcher",
+          "tesla-comparison nerd",
+          "market-share driven",
+          "data-heavy observer",
+          "China-EV curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.9,
+          "green_value": 0.4,
+          "social_sharing": 0.62,
+          "service_charging": 0.18,
+          "brand_trust": 0.3
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.11667056347907412,
+        "tags": [
+          "EV-bargain-hunter",
+          "tech-curious upgrader",
+          "range-focused shopper",
+          "test-drive comparer",
+          "China-EV watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.46,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.63,
+          "tech_rationality": 0.92,
+          "green_value": 0.57,
+          "social_sharing": 0.35,
+          "service_charging": 0.68,
+          "brand_trust": 0.39
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.0928220715454758,
+        "tags": [
+          "pro-China EV advocate",
+          "innovation-first",
+          "price-performance seeker",
+          "tech-optimist",
+          "global shift watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.75,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.95,
+          "green_value": 0.55,
+          "social_sharing": 0.7,
+          "service_charging": 0.2,
+          "brand_trust": 0.5
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.10848725742342763,
+        "tags": [
+          "bullish-growth-trader",
+          "valuation-focused",
+          "momentum-watchful",
+          "speculative-EV",
+          "long-term-hold"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.47,
+          "family_scenario": 0.03,
+          "tech_rationality": 0.76,
+          "green_value": 0.08,
+          "social_sharing": 0.72,
+          "service_charging": 0.06,
+          "brand_trust": 0.33
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.09586158522328735,
+        "tags": [
+          "EV-market-watchers",
+          "China-tech-bulls",
+          "value-plus-innovation",
+          "brand-comparison",
+          "data-driven adopters"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.92,
+          "green_value": 0.38,
+          "social_sharing": 0.45,
+          "service_charging": 0.18,
+          "brand_trust": 0.67
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.08393733925648819,
+        "tags": [
+          "EV momentum trader",
+          "valuation-led speculator",
+          "news-and-earnings watcher",
+          "high-volatility risk taker",
+          "China EV bull",
+          "short-term swing trader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.63,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.84,
+          "green_value": 0.36,
+          "social_sharing": 0.79,
+          "service_charging": 0.12,
+          "brand_trust": 0.31
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.08417114800093524,
+        "tags": [
+          "tech-optimist",
+          "fast-charging advocate",
+          "battery-watchers",
+          "EV-transition believer",
+          "cost-down pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.46,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.92,
+          "green_value": 0.58,
+          "social_sharing": 0.4,
+          "service_charging": 0.95,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.08697685293429974,
+        "tags": [
+          "EV-stock-watchers",
+          "brand-fan community",
+          "spec-obsessed",
+          "social-buzz traders",
+          "launch-hype followers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.4,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.6,
+          "green_value": 0.45,
+          "social_sharing": 0.9,
+          "service_charging": 0.25,
+          "brand_trust": 0.55
+        }
+      }
+    ]
+  },
+  {
+    "run": 7,
+    "seed": 7007,
+    "clusters": [
+      {
+        "cluster": 7,
+        "share": 0.07613504074505238,
+        "tags": [
+          "NIO bulls",
+          "chart-watchers",
+          "meme traders",
+          "high-conviction growth",
+          "social proof seekers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.18,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.72,
+          "green_value": 0.08,
+          "social_sharing": 0.9,
+          "service_charging": 0.05,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.08451688009313155,
+        "tags": [
+          "high-volatility trader",
+          "EV stock speculator",
+          "data-driven contrarian",
+          "binary-upside seeker",
+          "meme-to-fundamentals"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.46,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.76,
+          "green_value": 0.41,
+          "social_sharing": 0.82,
+          "service_charging": 0.12,
+          "brand_trust": 0.33
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.08335273573923166,
+        "tags": [
+          "tech-obsessed EV watcher",
+          "innovation-curious",
+          "price-to-tech seeker",
+          "China auto follower",
+          "spec-sheet analyst"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.33,
+          "tech_rationality": 0.93,
+          "green_value": 0.42,
+          "social_sharing": 0.48,
+          "service_charging": 0.46,
+          "brand_trust": 0.39
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.13178114086146683,
+        "tags": [
+          "ev-leaderboard follower",
+          "price-aware comparator",
+          "China-EV watcher",
+          "tech-vs-value analyst",
+          "market-share news consumer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.48,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.82,
+          "green_value": 0.58,
+          "social_sharing": 0.74,
+          "service_charging": 0.55,
+          "brand_trust": 0.63
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.07753201396973225,
+        "tags": [
+          "bullish-ev-trader",
+          "meme-stock enthusiast",
+          "China-brand admirer",
+          "profitability-watcher",
+          "price-swing speculator"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.4,
+          "green_value": 0.35,
+          "social_sharing": 0.9,
+          "service_charging": 0.1,
+          "brand_trust": 0.78
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.09266589057043073,
+        "tags": [
+          "EV-tech-optimist",
+          "fast-charging-focused",
+          "battery-breakthrough watcher",
+          "China-EV observer",
+          "price-to-performance seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.48,
+          "price_sensitivity": 0.62,
+          "family_scenario": 0.24,
+          "tech_rationality": 0.9,
+          "green_value": 0.63,
+          "social_sharing": 0.37,
+          "service_charging": 0.93,
+          "brand_trust": 0.57
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.11385331781140862,
+        "tags": [
+          "EV-market-watcher",
+          "value-seeking",
+          "tech-comparison",
+          "china-brand-curious",
+          "range-and-charge-focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.93,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.96,
+          "green_value": 0.48,
+          "social_sharing": 0.67,
+          "service_charging": 0.72,
+          "brand_trust": 0.61
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.12526193247962747,
+        "tags": [
+          "china-ev-enthusiast",
+          "price-performance seeker",
+          "pro-innovation observer",
+          "global-market watcher",
+          "anti-tariff sentiment"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.5,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.92,
+          "green_value": 0.48,
+          "social_sharing": 0.67,
+          "service_charging": 0.24,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.11082654249126891,
+        "tags": [
+          "value-seeking EV shopper",
+          "deal-driven comparison",
+          "range-aware pragmatist",
+          "tech-curious mainstream",
+          "new-brand open"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.41,
+          "tech_rationality": 0.83,
+          "green_value": 0.48,
+          "social_sharing": 0.22,
+          "service_charging": 0.7,
+          "brand_trust": 0.5
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.1040745052386496,
+        "tags": [
+          "bullish-NIO-trader",
+          "chart-driven speculator",
+          "delivery-growth watcher",
+          "profitability catalyst seeker",
+          "meme-optimist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.32,
+          "price_sensitivity": 0.48,
+          "family_scenario": 0.04,
+          "tech_rationality": 0.78,
+          "green_value": 0.21,
+          "social_sharing": 0.73,
+          "service_charging": 0.36,
+          "brand_trust": 0.55
+        }
+      }
+    ]
+  },
+  {
+    "run": 8,
+    "seed": 8007,
+    "clusters": [
+      {
+        "cluster": 1,
+        "share": 0.07347417840375586,
+        "tags": [
+          "nio-fanbase",
+          "meme-stock traders",
+          "ev-brand comparers",
+          "price-momentum watchers",
+          "social-hype amplifiers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.35,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.4,
+          "green_value": 0.3,
+          "social_sharing": 0.95,
+          "service_charging": 0.1,
+          "brand_trust": 0.75
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.07276995305164319,
+        "tags": [
+          "nio-bull",
+          "stock-trading-enthusiast",
+          "technical-analysis",
+          "retail-speculator",
+          "price-target-obsessed"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.32,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.78,
+          "green_value": 0.04,
+          "social_sharing": 0.89,
+          "service_charging": 0.01,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.13802816901408452,
+        "tags": [
+          "value-seeking EV shopper",
+          "tech-curious",
+          "Chinese EV watcher",
+          "deal-driven",
+          "premium-feature hunter",
+          "family-friendly SUV"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.7,
+          "tech_rationality": 0.86,
+          "green_value": 0.42,
+          "social_sharing": 0.33,
+          "service_charging": 0.74,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.09084507042253522,
+        "tags": [
+          "EV-stock-enthusiast",
+          "China-brand-watchdog",
+          "spec-sheet flexer",
+          "meme-driven",
+          "charge-speed obsessed"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.55,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.82,
+          "green_value": 0.35,
+          "social_sharing": 0.9,
+          "service_charging": 0.78,
+          "brand_trust": 0.62
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.14366197183098592,
+        "tags": [
+          "china-ev-tracker",
+          "data-driven optimist",
+          "price-war watcher",
+          "supply-chain believer",
+          "anti-tariff realist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.5,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.95,
+          "green_value": 0.55,
+          "social_sharing": 0.6,
+          "service_charging": 0.35,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.09624413145539906,
+        "tags": [
+          "stock-picking trader",
+          "EV valuation hunter",
+          "momentum-catalyst watcher",
+          "China auto bull",
+          "data-driven speculator"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.36,
+          "price_sensitivity": 0.64,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.92,
+          "green_value": 0.28,
+          "social_sharing": 0.63,
+          "service_charging": 0.21,
+          "brand_trust": 0.34
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.05704225352112676,
+        "tags": [
+          "bullish-growth-investor",
+          "tech-forward EV thesis",
+          "battery-swap believer",
+          "undervalued turnaround",
+          "long-term horizon"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.32,
+          "price_sensitivity": 0.75,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.9,
+          "green_value": 0.35,
+          "social_sharing": 0.62,
+          "service_charging": 0.88,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.09436619718309859,
+        "tags": [
+          "fast-charging-enthusiast",
+          "tech-optimist",
+          "ev-adoption-believer",
+          "range-focused",
+          "battery-bull"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.49,
+          "family_scenario": 0.14,
+          "tech_rationality": 0.91,
+          "green_value": 0.52,
+          "social_sharing": 0.26,
+          "service_charging": 0.89,
+          "brand_trust": 0.63
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.10727699530516432,
+        "tags": [
+          "value-driven EV watcher",
+          "market-share follower",
+          "China-auto pragmatist",
+          "tech-on-a-budget",
+          "brand-agnostic comparator"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.88,
+          "green_value": 0.42,
+          "social_sharing": 0.55,
+          "service_charging": 0.3,
+          "brand_trust": 0.36
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.12629107981220658,
+        "tags": [
+          "data-driven EV watcher",
+          "BYD-over-Tesla advocate",
+          "value-vs-tech comparer",
+          "market-share tracker",
+          "China EV believer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.93,
+          "green_value": 0.42,
+          "social_sharing": 0.5,
+          "service_charging": 0.62,
+          "brand_trust": 0.58
+        }
+      }
+    ]
+  },
+  {
+    "run": 9,
+    "seed": 9007,
+    "clusters": [
+      {
+        "cluster": 4,
+        "share": 0.0738583410997204,
+        "tags": [
+          "NIO-bullish retail trader",
+          "social-hype follower",
+          "EV stock speculator",
+          "China-EV fan",
+          "meme-driven",
+          "price-momentum chaser"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.1,
+          "price_sensitivity": 0.15,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.2,
+          "green_value": 0.25,
+          "social_sharing": 0.95,
+          "service_charging": 0.0,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.08807082945013979,
+        "tags": [
+          "meme-trader",
+          "EV-stock-speculator",
+          "NIO-bull",
+          "chart-watcher",
+          "community-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.34,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.56,
+          "green_value": 0.12,
+          "social_sharing": 0.89,
+          "service_charging": 0.03,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.12581547064305684,
+        "tags": [
+          "deal-hunter",
+          "range-focused",
+          "tech-curious",
+          "value-premium",
+          "EV-comparison shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.9,
+          "green_value": 0.38,
+          "social_sharing": 0.45,
+          "service_charging": 0.83,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.06989748369058714,
+        "tags": [
+          "equity-minded EV watcher",
+          "China EV turnaround believer",
+          "momentum-driven trader",
+          "valuation-sensitive speculator",
+          "data-hungry analyst"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.48,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.9,
+          "green_value": 0.32,
+          "social_sharing": 0.57,
+          "service_charging": 0.14,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.11579683131407269,
+        "tags": [
+          "NIO bull",
+          "stock-chart watcher",
+          "momentum trader",
+          "delivery-hype follower",
+          "EV growth speculator"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.2,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.78,
+          "green_value": 0.14,
+          "social_sharing": 0.68,
+          "service_charging": 0.04,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.13723205964585275,
+        "tags": [
+          "china-ev-enthusiast",
+          "value-loaded-tech-buyer",
+          "data-driven comparator",
+          "pro-byd",
+          "brand-concerned"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.9,
+          "green_value": 0.45,
+          "social_sharing": 0.65,
+          "service_charging": 0.25,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.11719478098788444,
+        "tags": [
+          "EV market tracker",
+          "value-driven pragmatist",
+          "China-tech believer",
+          "Tesla comparator",
+          "data-led buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.48,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.9,
+          "green_value": 0.55,
+          "social_sharing": 0.62,
+          "service_charging": 0.28,
+          "brand_trust": 0.57
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.13000931966449208,
+        "tags": [
+          "data-driven EV watcher",
+          "Tesla-vs-BYD comparer",
+          "price-value focused",
+          "market-share obsessed",
+          "Europe-aware car buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.94,
+          "green_value": 0.48,
+          "social_sharing": 0.35,
+          "service_charging": 0.58,
+          "brand_trust": 0.28
+        }
+      },
+      {
+        "cluster": 9,
+        "share": 0.04962721342031687,
+        "tags": [
+          "tech-first investor",
+          "physical-AI believer",
+          "Tesla-comparator",
+          "future-mobility speculator",
+          "China EV watchlist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.32,
+          "price_sensitivity": 0.38,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.92,
+          "green_value": 0.2,
+          "social_sharing": 0.35,
+          "service_charging": 0.1,
+          "brand_trust": 0.48
+        }
+      },
+      {
+        "cluster": 8,
+        "share": 0.09249767008387698,
+        "tags": [
+          "tech-optimist",
+          "battery-tech-watcher",
+          "range-and-speed-focused",
+          "china-ev-bull",
+          "cost-and-longevity-minded"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.55,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.95,
+          "green_value": 0.7,
+          "social_sharing": 0.45,
+          "service_charging": 0.9,
+          "brand_trust": 0.75
+        }
+      }
+    ]
+  }
+]

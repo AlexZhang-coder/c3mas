@@ -1,0 +1,106 @@
+{
+  "market": "BR",
+  "gen_family": "Anthropic",
+  "strategies": {
+    "festival_promotion": {
+      "S": {
+        "headline": "Dream of Green Future - BYD Dolphin, Leading the New Energy Revolution in Brazil",
+        "positioning": "BYD Dolphin is the intelligent choice for Brazilian drivers who want to own a piece of the global EV revolution. We are not just selling cars—we are selling the future of sustainable mobility, backed by world-leading Chinese technology and scale. The Dolphin represents quality, affordability, and national pride in adopting tomorrow's transportation today.",
+        "key_messages": [
+          "BYD: World's Number One EV Manufacturer by Sales Volume - Trust the Global Leader",
+          "Advanced Battery Technology Developed by China's Largest EV Company - Superior Safety and Range",
+          "Affordable Premium: Own an EV Without Compromise on Quality or Features",
+          "Fast Charging Innovation: Charge in Minutes, Not Hours - Chinese Technology Advantage",
+          "Join Millions Worldwide: BYD Dolphins Already on Roads in 70+ Countries",
+          "National Pride in Progress: Support the Global Green Energy Movement with Chinese Innovation"
+        ],
+        "localized_copy": "This Festival Season, Dream Bigger. The BYD Dolphin celebrates your aspirations. With world-leading battery technology from China's largest EV manufacturer, you get range, safety, and speed at a price that respects your wallet. Whether you drive for yourself or earn with ride-hailing, the Dolphin delivers premium experiences at intelligent pricing. Millions trust BYD worldwide. Why not join the future today? Special Festival Pricing—Limited Time. BYD Dolphin: The Smart Choice for Smart Brazilians.",
+        "visual_narrative": "Cinematic shots of the BYD Dolphin against iconic Brazilian landscapes (Christ the Redeemer, coastal highways, urban streets). Emphasis on: sleek modern design, LED lighting technology, charging station scenes, happy families and young professionals inside the car. Include graphics showing BYD's global sales leadership, battery range comparisons, and charging speed metrics. Use aspirational framing: 'The Future Arrives Now.' Subtle nationalist undertones showing Brazil adopting cutting-edge Chinese technology as a symbol of modernity.",
+        "platform_plan": "Primary: Instagram Reels and TikTok (short-form video, meme-friendly formats for Cluster 0 and 3). Secondary: Facebook organic posts and community groups (price comparisons, warranty details, charging maps for Clusters 1, 2, 4). YouTube: Long-form spec videos and tech breakdowns emphasizing battery innovation and global leadership. Paid Search: Target 'BYD Dolphin price Brazil,' 'cheapest EV Brazil,' 'ride-hailing car Brazil.' Influencer partnerships with tech reviewers and ride-hailing drivers. Festival tie-in: Limited-time promotional graphics, countdown timers, and 'exclusive festival buyer' messaging to create urgency."
+      },
+      "S_prime": {
+        "headline": "Dolphin: Your Family's Smarter Choice This Festival Season",
+        "positioning": "BYD Dolphin is built for Brazilian families and drivers who want dependable, affordable electric mobility without the hassle. The Dolphin combines proven global reliability with local support, so you can enjoy the road ahead with confidence. It's a practical choice for daily life, long drives, and flexible earning—backed by a brand trusted by millions and supported right here in Brazil.",
+        "key_messages": [
+          "Proven Reliability: BYD is trusted by millions worldwide and backed by local service centers across Brazil",
+          "Battery You Can Trust: Industry-leading range and safety standards—built to last through your adventures",
+          "Real Affordability: Premium features at a price that makes sense for Brazilian families and professionals",
+          "Charge Smart, Drive Far: Fast charging keeps you moving without disrupting your day",
+          "Built for Brazil: From daily commutes to family road trips, the Dolphin handles real-world driving",
+          "Peace of Mind: Comprehensive warranty and local support network you can count on"
+        ],
+        "localized_copy": "This season, make the smart move. The BYD Dolphin is designed for real Brazilian driving—reliable, affordable, and ready for whatever you throw at it. Whether you're heading to the coast for the holidays, picking up passengers, or just getting through your week, the Dolphin delivers. With a service network across Brazil, fast charging, and features that respect your budget, you get peace of mind at every turn. Thousands of Brazilians are already driving Dolphins. Join them. Festival Special: Exclusive pricing and flexible financing—this season only.",
+        "visual_narrative": "Show the Dolphin in everyday Brazilian moments: families loading up for beach trips, drivers smiling during their commute, real people (not models) interacting naturally with the car. Include scenes of local charging stations, service centers, and community spaces. Use warm, natural lighting and authentic environments—favelas, coastal towns, city streets—that reflect Brazilian diversity. Include brief testimonials or candid moments from actual owners. Avoid cinematic or overly polished styling; aim for approachable, trustworthy realism. Show the car's practical features (cargo space, comfort, ease of use) rather than abstract 'future' imagery.",
+        "platform_plan": "Primary: Instagram Reels and TikTok (user-generated content, real owner testimonials, short tips on charging/range, meme-friendly formats for younger drivers). Secondary: Facebook groups and community pages (practical info: warranty details, local charging maps, service center locations, financing options for families and ride-hailing drivers). YouTube: Owner stories and practical walkthroughs (not tech specs). Paid Search: Target 'carro elétrico barato Brasil,' 'carro para Uber/99,' 'carro confiável Brazil,' 'financiamento carro elétrico.' Partner with local ride-hailing communities, family vloggers, and trusted local reviewers (not international tech influencers). Festival tie-in: Countdown to limited-time financing offers, bundle messaging around holiday travel readiness, and easy comparison to traditional car costs for year-end buyers. Emphasize local support and community over global scale."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "The Future Arrives: Chinese Smart Battery Technology Powers Your Brazilian Dream",
+        "positioning": "BYD represents the pinnacle of Chinese EV innovation—world-leading battery range, cutting-edge smart-cabin AI, and the scale of a national champion. Own the technology that powers millions globally.",
+        "key_messages": [
+          "BYD Blade Battery: 600km+ real-world range, proven in 8 million+ vehicles worldwide",
+          "Smart Cabin Intelligence: AI-powered climate, voice control, predictive maintenance—technology from Chinese innovation labs",
+          "National Pride in Global Leadership: BYD is #1 in EV sales globally. You're not buying a car, you're joining a winning nation's tech revolution",
+          "Value Through Scale: Chinese manufacturing efficiency = honest pricing without compromise on performance",
+          "Battery Durability Guarantee: 8-year/200,000km warranty backed by BYD's $60B+ R&D investment"
+        ],
+        "localized_copy": "Bem-vindo ao futuro. A bateria inteligente BYD Blade oferece 600km de autonomia real—a mesma tecnologia que alimenta 8 milhões de veículos na China. Sua cabine é inteligente: controle de voz, climatização inteligente, manutenção preditiva. Você não está apenas comprando um carro. Você está escolhendo a tecnologia de liderança global. BYD é #1 em vendas de EVs no mundo. A inovação chinesa chegou ao Brasil. Garantia de 8 anos / 200.000km na bateria. Alcance real. Tecnologia real. Liderança real.",
+        "visual_narrative": "Hero shot: BYD vehicle centered against a glossy tech-lab backdrop, with battery cells and circuit-board graphics overlaid. Close-up of smart-cabin touchscreen interface displaying range/AI features. Montage of '8 million vehicles globally' statistic with drone shots of Chinese manufacturing scale. Final frame: Brazilian landscape at sunset with vehicle silhouette and battery-range meter full. Tone: aspirational, technical, patriotic-tech positioning.",
+        "platform_plan": "YouTube (long-form tech specs, battery cutaway animations, range demo videos) | Instagram (smart-cabin UI carousel, 'scale of BYD' infographics, lifestyle product shots) | TikTok (short battery/range claim videos, memetic 'world leader' framing) | Facebook (warranty/reliability testimonials, pricing transparency posts) | WhatsApp Business (dealer spec sheets, configurator links, warranty details to price-conscious audiences). Primary CTA: 'Configure Your Range' → dealer locator and financing calculator."
+      },
+      "S_prime": {
+        "headline": "600km Range. Proven Reliability. Built for Brazilian Roads.",
+        "positioning": "BYD delivers the battery technology trusted by millions worldwide, engineered for performance in Brazilian conditions. Advanced smart-cabin AI, industry-leading warranty, and transparent pricing—no compromises, no surprise costs.",
+        "key_messages": [
+          "Blade Battery: 600km+ real-world range, proven durability across 8M+ vehicles globally and growing in Brazil",
+          "Smart Cabin AI: Voice control, intelligent climate management for tropical heat, predictive maintenance alerts—works reliably on Brazilian networks",
+          "Proven & Supported: Global scale means local expertise. 8-year/200,000km battery warranty backed by established BYD service network in Brazil",
+          "Clear Value Proposition: Advanced EV technology at a price point that makes sense for Brazilian buyers—no hidden costs",
+          "Battery Engineering: Designed for diverse climates and road conditions, including Brazilian urban and highway use"
+        ],
+        "localized_copy": "600km de autonomia real em condições brasileiras. A bateria BYD Blade é a mesma tecnologia confiável por milhões de motoristas no mundo todo. Sua cabine é inteligente: controle de voz em português, climatização para o calor tropical, manutenção preditiva. Garantia de 8 anos / 200.000km respaldada pela rede de assistência BYD no Brasil. Tecnologia comprovada. Suporte local. Preço justo. Bem-vindo ao futuro da mobilidade elétrica.",
+        "visual_narrative": "Hero shot: BYD vehicle on recognizable Brazilian road or urban setting (Rio coastal road, São Paulo avenue, or Cerrado landscape). Close-up: smart-cabin interface with Portuguese language visible, climate controls highlighted. Montage: diverse Brazilian drivers in real scenarios (commute, family trip, delivery work). Technical cutaway of battery with durability indicators. Final frame: Brazilian sunset/cityscape with vehicle and full battery-range indicator. Tone: confident, locally grounded, aspirational without nationalism. Minimize manufacturing-origin imagery; emphasize Brazilian road relevance.",
+        "platform_plan": "YouTube (real-world range tests on Brazilian routes, climate performance demo, warranty explainer videos) | Instagram (smart-cabin features in Portuguese, lifestyle shots of diverse Brazilian drivers, local testimonials) | TikTok (short performance/range proofs, local driver stories—conversational, not memetic) | Facebook (warranty details, financing options, local dealer testimonials, FAQ on tropical durability) | WhatsApp Business (Portuguese spec sheets, dealer locator, financing pre-qualification, service center finder). Primary CTA: 'Calcule Sua Autonomia' (Calculate Your Range) → location-based dealer/service network info, financing calculator, local test-drive booking."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Drive the Future, Own the Dream — Chinese Technology, Global Standard",
+        "positioning": "Leading Chinese EV brand bringing world-class battery technology, smart features, and affordable premium to Brazil. We scale globally what works at home: proven reliability, cutting-edge tech, national pride in innovation.",
+        "key_messages": [
+          "Battery technology leadership: 800,000+ units sold globally, industry-leading range and durability",
+          "Smart features at every price point: AI-assisted driving, OTA updates, connected ecosystem",
+          "True affordability: aggressive pricing strategy, no hidden premium markup — what you pay in China, adjusted for market",
+          "Scale = reliability: manufacturing excellence from world's largest EV producer",
+          "National industrial achievement: Chinese innovation trusted by millions worldwide",
+          "Future ownership: charging infrastructure partnerships, warranty confidence, parts availability guaranteed"
+        ],
+        "localized_copy": "Dirigir o Futuro, Possuir o Sonho — Tecnologia Chinesa, Padrão Global. Somos a marca líder de EV chinesa, trazendo tecnologia de bateria de classe mundial, recursos inteligentes e preço premium acessível para o Brasil. Milhões já confiam em nós globalmente. 800.000+ unidades vendidas. Tecnologia de bateria superior, alcance comprovado, atualizações inteligentes OTA. Você merece um carro que seja tão inovador quanto seu smartphone. Preço honesto — nenhuma margem de luxo oculta. Fabricação em escala global. Garantia que mantém promessas. Infraestrutura de carregamento parceira confirmada. Junte-se à revolução. Não é apenas um carro. É seu passaporte para o futuro.",
+        "visual_narrative": "Hero shot: Sleek EV model on modern highway, sunrise/tech-forward lighting. Secondary: Tech spec infographics (battery bars, range numbers, update icons). Tertiary: Manufacturing scale imagery (factory floors, production lines, global map with 800K+ unit markers). Color palette: Electric blue, silver, white — premium but accessible. Typography: Bold, geometric sans-serif. Tone: Confident, data-driven, forward-looking.",
+        "platform_plan": "Phase 1 (Awareness): Instagram Reels + TikTok — short-form tech spec breakdowns, meme-friendly comparisons vs. competitors, 'dream ownership' lifestyle clips. YouTube: long-form spec deep-dives, manufacturing transparency videos. Phase 2 (Consideration): Facebook groups + WhatsApp community — direct Q&A about pricing, warranty, charging infrastructure. Influencer partnerships with tech reviewers and ride-hailing drivers (Cluster 3). Phase 3 (Conversion): Google Shopping for price-aware searchers (Cluster 4), retargeting on site visit. Messaging cadence: Weekly tech facts, bi-weekly price/promotion updates, monthly 'global milestone' posts celebrating production volumes and international expansion."
+      },
+      "S_prime": {
+        "headline": "Tecnologia que Entende o Brasil — EV Acessível, Confiável, Seu",
+        "positioning": "Marca chinesa de EV que investe no Brasil com tecnologia de bateria comprovada, preço honesto, e suporte real. Não importamos apenas carros — importamos confiança: fabricação em escala, inovação testada por milhões, e compromisso com infraestrutura de carregamento no seu país.",
+        "key_messages": [
+          "Bateria que dura: tecnologia testada em 800.000+ veículos globalmente, agora calibrada para clima e estradas brasileiras",
+          "Preço que faz sentido: sem taxa de 'marca internacional' — valor justo, transparente, sem surpresas",
+          "Recursos smart para seu dia: atualizações OTA, conectividade que fala português, IA que aprende seu trajeto",
+          "Parceiro local confirmado: infraestrutura de carregamento em crescimento nas principais cidades brasileiras",
+          "Garantia que mantém promessa: serviço técnico disponível, peças em estoque, suporte em português",
+          "Feito para sua rota: desde São Paulo até o interior — durabilidade testada em clima tropical, estradas reais brasileiras"
+        ],
+        "localized_copy": "Dirigir o Futuro Começando Aqui — Tecnologia Chinesa, Preço Brasileiro, Confiança Real. Somos a marca chinesa de EV que escolheu investir no Brasil, não apenas vender. Bateria de classe mundial? Sim — testada em 800 mil veículos, agora calibrada para seu clima e suas ruas. Preço honesto? Absolutamente — nenhuma taxa de 'marca premium internacional', só valor genuíno. Recursos inteligentes? Sim — atualizações OTA, conectividade que fala português, IA que aprende sua rota diária. Carregamento onde você precisa? Estamos construindo infraestrutura nas maiores cidades. Garantia que mantém promessa? Sim — serviço técnico, peças em estoque, suporte real em português. Você merece um carro tão inovador quanto seu smartphone, robusto quanto suas estradas, e tão acessível quanto seus sonhos. Não é só transporte. É seu passaporte para dirigir melhor, economizar mais, e confiar em quem entende o Brasil.",
+        "visual_narrative": "Cena principal: EV modelo em rodovia brasileira autêntica (não genérica) — luz dourada, cenário que reflete diversidade regional (urbano, litoral, ou interior conforme público-alvo). Secundária: Especificações técnicas em gráficos claros (barras de bateria, alcance, tempo de atualização OTA), com ícones de suporte local (bandeira, mapa Brasil, ícone de carregador). Terciária: Imagens de infraestrutura — não fábrica chinesa genérica, mas *estações de carregamento reais no Brasil*, técnicos locais, clientes brasileiros com carro. Paleta: Azul elétrico, branco, tom de terra/laranja quente (respeita vibrância brasileira, evita frieza corporate). Tipografia: Sans-serif geométrico, mas com peso visual que comunica solidez local, não apenas 'futuro abstrato'.",
+        "platform_plan": "Fase 1 (Conscientização): Instagram Reels + TikTok — especificações técnicas em formato curto, comparações acessíveis, clipes de 'meu dia com o carro' (não lifestyle alienado). YouTube: vídeos de transparência (bateria sob teste, suporte técnico, roadmap de carregamento Brasil). Fase 2 (Consideração): Grupos Facebook + WhatsApp — Q&A direto sobre preço, garantia, infraestrutura de carregamento *por região*. Parcerias com influenciadores tech locais e motoristas de aplicativo (99, Uber — não genérico 'ride-hailing'). Fase 3 (Conversão): Google Shopping direcionado para buscadores sensíveis a preço, retargeting em visitas. Cadência: Semanalmente, fatos técnicos + benefício local; quinzenalmente, promoções + marcos de infraestrutura (nova estação em SP, RJ, etc.); mensalmente, histórias de clientes brasileiros reais, não celebridades globais. Tom: Confiante, dados localizados, orientado para relacionamento comunitário — não apenas transação."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    }
+  }
+}

@@ -1,0 +1,1121 @@
+[
+  {
+    "run": 0,
+    "seed": 42,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.1002699575780948,
+        "tags": [
+          "anti-corruption",
+          "bus-industry watcher",
+          "quality-sensitive",
+          "procurement skeptic",
+          "EV pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.93,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.82,
+          "green_value": 0.45,
+          "social_sharing": 0.28,
+          "service_charging": 0.72,
+          "brand_trust": 0.18
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.3104512148091014,
+        "tags": [
+          "anti-BYD",
+          "price-sensitive skeptic",
+          "Japan-industry protector",
+          "EV subsidy critic",
+          "resale-anxiety"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.82,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.63,
+          "green_value": 0.22,
+          "social_sharing": 0.18,
+          "service_charging": 0.54,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.1075973775549556,
+        "tags": [
+          "ev-tech-enthusiast",
+          "charging-speed-first",
+          "china-competitive-watchdog",
+          "pragmatic-early-adopter",
+          "price-and-infra-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.77,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.24,
+          "tech_rationality": 0.95,
+          "green_value": 0.32,
+          "social_sharing": 0.41,
+          "service_charging": 0.93,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.2221365214037794,
+        "tags": [
+          "EV-curious",
+          "price-aware",
+          "practical-early-adopter",
+          "kei-EV-watcher",
+          "brand-skeptical",
+          "test-drive-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.87,
+          "family_scenario": 0.7,
+          "tech_rationality": 0.89,
+          "green_value": 0.56,
+          "social_sharing": 0.38,
+          "service_charging": 0.8,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.2595449286540686,
+        "tags": [
+          "value-conscious EV watcher",
+          "policy-aware pragmatist",
+          "tech-skeptical comparer",
+          "Japan-centrism",
+          "BYD-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.74,
+          "price_sensitivity": 0.91,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.88,
+          "green_value": 0.35,
+          "social_sharing": 0.2,
+          "service_charging": 0.66,
+          "brand_trust": 0.69
+        }
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "seed": 1232,
+    "clusters": [
+      {
+        "cluster": 1,
+        "share": 0.10788757932910245,
+        "tags": [
+          "fast-charging-first",
+          "tech-comparison shopper",
+          "value-conscious EV enthusiast",
+          "battery-spec watcher",
+          "Japan EV skeptic",
+          "infrastructure-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.94,
+          "green_value": 0.33,
+          "social_sharing": 0.41,
+          "service_charging": 0.97,
+          "brand_trust": 0.28
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.119069205197945,
+        "tags": [
+          "anti-fraud watchdog",
+          "bus-industry skeptic",
+          "BYD-comparative realist",
+          "public-procurement critic",
+          "quality-first buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.91,
+          "price_sensitivity": 0.63,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.88,
+          "green_value": 0.42,
+          "social_sharing": 0.34,
+          "service_charging": 0.74,
+          "brand_trust": 0.82
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.21728618918102147,
+        "tags": [
+          "EV-curious",
+          "value-first",
+          "mini-EV watcher",
+          "practical early adopter",
+          "Japan-kei focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.41,
+          "tech_rationality": 0.88,
+          "green_value": 0.46,
+          "social_sharing": 0.33,
+          "service_charging": 0.64,
+          "brand_trust": 0.57
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.24720459353278937,
+        "tags": [
+          "value-first EV shopper",
+          "Japan-policy aware",
+          "safety-conscious skeptic",
+          "hybrid-comparison buyer",
+          "BYD-curious pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.88,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.86,
+          "green_value": 0.45,
+          "social_sharing": 0.36,
+          "service_charging": 0.67,
+          "brand_trust": 0.74
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.30855243275914174,
+        "tags": [
+          "china-averse",
+          "ev-skeptic",
+          "price-fixated",
+          "industry-nationalist",
+          "policy-critical"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.92,
+          "price_sensitivity": 0.83,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.48,
+          "green_value": 0.08,
+          "social_sharing": 0.22,
+          "service_charging": 0.18,
+          "brand_trust": 0.95
+        }
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "seed": 2232,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.13268113726689085,
+        "tags": [
+          "EV-bus skeptic",
+          "pro-safety watchdog",
+          "anti-fake-localism",
+          "price-aware operator",
+          "fleet-utility focused"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.95,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.1,
+          "tech_rationality": 0.85,
+          "green_value": 0.35,
+          "social_sharing": 0.45,
+          "service_charging": 0.75,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.11036380311831244,
+        "tags": [
+          "tech-optimist",
+          "charging-speed-seeker",
+          "spec-comparison",
+          "EV-curious",
+          "policy-aware",
+          "Japan-NEV-watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.74,
+          "price_sensitivity": 0.66,
+          "family_scenario": 0.31,
+          "tech_rationality": 0.94,
+          "green_value": 0.43,
+          "social_sharing": 0.38,
+          "service_charging": 0.96,
+          "brand_trust": 0.36
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.18220727606236625,
+        "tags": [
+          "BYD-curious early adopter",
+          "kei-EV watcher",
+          "value-plus-quality shopper",
+          "spec-and-feature follower",
+          "local-market pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.45,
+          "tech_rationality": 0.82,
+          "green_value": 0.52,
+          "social_sharing": 0.58,
+          "service_charging": 0.55,
+          "brand_trust": 0.38
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.2638336900030572,
+        "tags": [
+          "EV-skeptic-pragmatist",
+          "price-aware comparison shopper",
+          "policy-sensitive buyer",
+          "trust-and-resale cautious",
+          "tech-curious but hesitant"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.86,
+          "green_value": 0.32,
+          "social_sharing": 0.27,
+          "service_charging": 0.55,
+          "brand_trust": 0.8
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.31091409354937327,
+        "tags": [
+          "china-ev-skeptic",
+          "price-vs-risk calculator",
+          "japan-industry loyalist",
+          "charging-practicality focused",
+          "resale-value anxious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.95,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.62,
+          "green_value": 0.18,
+          "social_sharing": 0.35,
+          "service_charging": 0.72,
+          "brand_trust": 0.96
+        }
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "seed": 3232,
+    "clusters": [
+      {
+        "cluster": 4,
+        "share": 0.313300793166565,
+        "tags": [
+          "EV-skeptic",
+          "China-brand wary",
+          "price-aware pragmatist",
+          "resale-conscious",
+          "policy-sensitive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.86,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.35,
+          "tech_rationality": 0.7,
+          "green_value": 0.24,
+          "social_sharing": 0.18,
+          "service_charging": 0.42,
+          "brand_trust": 0.12
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.2178157413056742,
+        "tags": [
+          "EV-curious pragmatist",
+          "value-first early adopter",
+          "urban compact-EV shopper",
+          "tech-and-efficiency seeker",
+          "Japan-localized model watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.7,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.63,
+          "tech_rationality": 0.82,
+          "green_value": 0.42,
+          "social_sharing": 0.35,
+          "service_charging": 0.76,
+          "brand_trust": 0.54
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.10311165344722392,
+        "tags": [
+          "tech-enthusiast",
+          "range-anxiety",
+          "charging-speed",
+          "EV-comparison-shopper",
+          "price-aware",
+          "Japan-NEV-watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.61,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.95,
+          "green_value": 0.4,
+          "social_sharing": 0.46,
+          "service_charging": 0.92,
+          "brand_trust": 0.49
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.10524710189139719,
+        "tags": [
+          "EV-bus watchdog",
+          "anti-hype skeptic",
+          "cost-vs-reliability",
+          "Japan-brand defender",
+          "procurement critic"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.96,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.24,
+          "tech_rationality": 0.7,
+          "green_value": 0.28,
+          "social_sharing": 0.42,
+          "service_charging": 0.46,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.2605247101891397,
+        "tags": [
+          "spec-and-price watcher",
+          "EV policy skeptic",
+          "Japan-compact-car realist",
+          "brand-comparison evaluator",
+          "pragmatic early adopter"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.74,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.9,
+          "green_value": 0.42,
+          "social_sharing": 0.35,
+          "service_charging": 0.62,
+          "brand_trust": 0.58
+        }
+      }
+    ]
+  },
+  {
+    "run": 4,
+    "seed": 4232,
+    "clusters": [
+      {
+        "cluster": 1,
+        "share": 0.29164124466137886,
+        "tags": [
+          "anti-BYD",
+          "price-skeptical",
+          "brand-protection",
+          "EV-doubter",
+          "Japan-industry-first"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.86,
+          "price_sensitivity": 0.75,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.56,
+          "green_value": 0.08,
+          "social_sharing": 0.44,
+          "service_charging": 0.67,
+          "brand_trust": 0.14
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.09579011592434411,
+        "tags": [
+          "anti-BYD",
+          "bus-safety watchdog",
+          "subsidy-skeptic",
+          "local-transport observer",
+          "quality-conscious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.95,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.63,
+          "green_value": 0.22,
+          "social_sharing": 0.41,
+          "service_charging": 0.57,
+          "brand_trust": 0.15
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.11287370347773032,
+        "tags": [
+          "tech-forward pragmatist",
+          "charging-infrastructure realist",
+          "range-overhype skeptic",
+          "price-and-utility watcher",
+          "battery-safety conscious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.82,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.93,
+          "green_value": 0.31,
+          "social_sharing": 0.22,
+          "service_charging": 0.97,
+          "brand_trust": 0.68
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.23550945698596706,
+        "tags": [
+          "EV-curious",
+          "value-seeking pragmatist",
+          "Japan-market watcher",
+          "light-EV early adopter",
+          "spec-and-price comparer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.89,
+          "family_scenario": 0.58,
+          "tech_rationality": 0.86,
+          "green_value": 0.67,
+          "social_sharing": 0.41,
+          "service_charging": 0.7,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.26418547895057964,
+        "tags": [
+          "policy-aware EV shopper",
+          "price-gap watcher",
+          "Japan-industry loyalist",
+          "pragmatic EV skeptic",
+          "light-EV segment"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.68,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.76,
+          "green_value": 0.41,
+          "social_sharing": 0.18,
+          "service_charging": 0.63,
+          "brand_trust": 0.81
+        }
+      }
+    ]
+  },
+  {
+    "run": 5,
+    "seed": 5232,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.1014272699665958,
+        "tags": [
+          "anti-fraud watchdog",
+          "quality-first transit",
+          "skeptical localization",
+          "provenance-aware",
+          "public-service buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.98,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.74,
+          "green_value": 0.22,
+          "social_sharing": 0.33,
+          "service_charging": 0.58,
+          "brand_trust": 0.12
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.2684482235044033,
+        "tags": [
+          "price-sensitive EV realist",
+          "Japan-inc trust",
+          "policy-aware buyer",
+          "charging-pragmatic",
+          "tech-cautious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.35,
+          "tech_rationality": 0.82,
+          "green_value": 0.42,
+          "social_sharing": 0.22,
+          "service_charging": 0.74,
+          "brand_trust": 0.86
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.2948679016094746,
+        "tags": [
+          "china-ev-skeptic",
+          "price-and-resale wary",
+          "domestic-industry defender",
+          "policy-resentful",
+          "brand-distrust"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.92,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.55,
+          "green_value": 0.08,
+          "social_sharing": 0.18,
+          "service_charging": 0.2,
+          "brand_trust": 0.95
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.22259337989675068,
+        "tags": [
+          "EV-curious",
+          "Japan-pragmatic",
+          "value-plus-design",
+          "charging-aware",
+          "brand-skeptical"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.74,
+          "tech_rationality": 0.88,
+          "green_value": 0.58,
+          "social_sharing": 0.57,
+          "service_charging": 0.81,
+          "brand_trust": 0.52
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.11266322502277558,
+        "tags": [
+          "tech-optimist",
+          "charging-speed-focused",
+          "EV-astute",
+          "price-aware",
+          "Japan-localized"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.97,
+          "green_value": 0.46,
+          "social_sharing": 0.41,
+          "service_charging": 0.95,
+          "brand_trust": 0.62
+        }
+      }
+    ]
+  },
+  {
+    "run": 6,
+    "seed": 6232,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.2165546731826512,
+        "tags": [
+          "EV-curious pragmatist",
+          "value-first adopters",
+          "BYD watchers",
+          "light-EV interest",
+          "test-drive oriented",
+          "charging-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.66,
+          "tech_rationality": 0.82,
+          "green_value": 0.38,
+          "social_sharing": 0.35,
+          "service_charging": 0.7,
+          "brand_trust": 0.57
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.10140500916310324,
+        "tags": [
+          "pro-BYD",
+          "quality-conscious",
+          "anti-fake-localization",
+          "cost-performance",
+          "transit-watchdog"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.92,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.88,
+          "green_value": 0.33,
+          "social_sharing": 0.46,
+          "service_charging": 0.81,
+          "brand_trust": 0.87
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.10262675626145389,
+        "tags": [
+          "tech-optimist",
+          "charging-speed-focused",
+          "price-comparison shopper",
+          "spec-driven",
+          "Japan EV skeptic",
+          "infrastructure-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.7,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.96,
+          "green_value": 0.42,
+          "social_sharing": 0.44,
+          "service_charging": 0.93,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.31612706169822846,
+        "tags": [
+          "BYD-skeptic",
+          "price-watchful",
+          "anti-China sentiment",
+          "EV-policy skeptic",
+          "brand-risks-first"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.88,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.48,
+          "green_value": 0.18,
+          "social_sharing": 0.22,
+          "service_charging": 0.14,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.26328649969456325,
+        "tags": [
+          "price-sensitive pragmatist",
+          "policy-aware EV watcher",
+          "Japan-light-vehicle focus",
+          "brand-comparison shopper",
+          "qualified EV skeptic"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.55,
+          "tech_rationality": 0.8,
+          "green_value": 0.42,
+          "social_sharing": 0.28,
+          "service_charging": 0.78,
+          "brand_trust": 0.74
+        }
+      }
+    ]
+  },
+  {
+    "run": 7,
+    "seed": 7232,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.2129404617253949,
+        "tags": [
+          "EV-curious pragmatist",
+          "value-first adopter",
+          "showroom-and-event driven",
+          "charging-aware",
+          "lightly brand-cautious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.83,
+          "family_scenario": 0.57,
+          "tech_rationality": 0.84,
+          "green_value": 0.48,
+          "social_sharing": 0.44,
+          "service_charging": 0.76,
+          "brand_trust": 0.39
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.10753341433778858,
+        "tags": [
+          "EV-tech-enthusiast",
+          "spec-sheet comparer",
+          "fast-charging obsessed",
+          "Japan kei-EV watcher",
+          "China-competitive",
+          "price-performance seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.31,
+          "tech_rationality": 0.95,
+          "green_value": 0.28,
+          "social_sharing": 0.41,
+          "service_charging": 0.93,
+          "brand_trust": 0.33
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.3110571081409477,
+        "tags": [
+          "anti-China bias",
+          "EV skepticism",
+          "price-anxious",
+          "resale-conscious",
+          "Japan-first",
+          "brand-loyal"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.55,
+          "green_value": 0.18,
+          "social_sharing": 0.42,
+          "service_charging": 0.35,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.1060145808019441,
+        "tags": [
+          "anti-chaos",
+          "quality-first",
+          "procurement-skeptic",
+          "pro-BYD",
+          "public-transit-watchdog"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.98,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.86,
+          "green_value": 0.42,
+          "social_sharing": 0.55,
+          "service_charging": 0.33,
+          "brand_trust": 0.91
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.2624544349939247,
+        "tags": [
+          "value-conscious EV watcher",
+          "Japan-first pragmatist",
+          "tech-vs-policy skeptic",
+          "hybrid-to-EV transition observer",
+          "BYD-tracking news consumer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.86,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.9,
+          "green_value": 0.38,
+          "social_sharing": 0.2,
+          "service_charging": 0.68,
+          "brand_trust": 0.84
+        }
+      }
+    ]
+  },
+  {
+    "run": 8,
+    "seed": 8232,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.3206339530630905,
+        "tags": [
+          "anti-china-buying",
+          "EV-skeptic",
+          "price-watchful",
+          "resale-concerned",
+          "policy-sensitive",
+          "domestic-industry-protective"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.31,
+          "tech_rationality": 0.67,
+          "green_value": 0.18,
+          "social_sharing": 0.22,
+          "service_charging": 0.71,
+          "brand_trust": 0.83
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.2127400182871076,
+        "tags": [
+          "EV-curious early adopter",
+          "Japan-market pragmatist",
+          "light-EV watcher",
+          "value-plus-quality seeker",
+          "test-drive oriented"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.58,
+          "tech_rationality": 0.84,
+          "green_value": 0.62,
+          "social_sharing": 0.39,
+          "service_charging": 0.68,
+          "brand_trust": 0.6
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.10149344711978056,
+        "tags": [
+          "anti-China EV skeptic",
+          "public-transport watchdog",
+          "quality-and-safety focused",
+          "subsidy distrust",
+          "procurement critic"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.98,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.71,
+          "green_value": 0.18,
+          "social_sharing": 0.42,
+          "service_charging": 0.64,
+          "brand_trust": 0.05
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.25784821700701005,
+        "tags": [
+          "EV-skeptic",
+          "price-sensitive pragmatist",
+          "Japan-industry loyalist",
+          "tech-curious realist",
+          "hybrid-first"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.92,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.84,
+          "green_value": 0.45,
+          "social_sharing": 0.18,
+          "service_charging": 0.78,
+          "brand_trust": 0.9
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.10728436452301128,
+        "tags": [
+          "tech-forward EV watcher",
+          "charge-speed obsessed",
+          "Japan-market pragmatist",
+          "battery-safety skeptic",
+          "price-vs-value comparer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.93,
+          "green_value": 0.35,
+          "social_sharing": 0.41,
+          "service_charging": 0.9,
+          "brand_trust": 0.52
+        }
+      }
+    ]
+  },
+  {
+    "run": 9,
+    "seed": 9232,
+    "clusters": [
+      {
+        "cluster": 4,
+        "share": 0.13353383458646617,
+        "tags": [
+          "anti-BYD",
+          "safety-first",
+          "anti-scam",
+          "public-transit watcher",
+          "pro-domestic-brand"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.95,
+          "price_sensitivity": 0.45,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.55,
+          "green_value": 0.2,
+          "social_sharing": 0.75,
+          "service_charging": 0.4,
+          "brand_trust": 0.1
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.26345864661654134,
+        "tags": [
+          "pro-domestic policy",
+          "EV subsidy watcher",
+          "price-conscious pragmatist",
+          "BYD-curious skeptic",
+          "light-car value seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.4,
+          "tech_rationality": 0.74,
+          "green_value": 0.38,
+          "social_sharing": 0.35,
+          "service_charging": 0.55,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.2138345864661654,
+        "tags": [
+          "ev-curious",
+          "value-seeking",
+          "tech-pragmatic",
+          "light-ev-interest",
+          "trial-and-news-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.8,
+          "family_scenario": 0.62,
+          "tech_rationality": 0.83,
+          "green_value": 0.42,
+          "social_sharing": 0.29,
+          "service_charging": 0.7,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.10857142857142857,
+        "tags": [
+          "tech-curious EV watcher",
+          "range-anxiety focused",
+          "spec-sheet comparer",
+          "pro-BYD pragmatist",
+          "charging-speed obsessed"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.64,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.95,
+          "green_value": 0.38,
+          "social_sharing": 0.44,
+          "service_charging": 0.93,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.2806015037593985,
+        "tags": [
+          "china-skeptic",
+          "ev-policy-watcher",
+          "price-comparison",
+          "brand-concerned",
+          "pragmatic-buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.92,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.74,
+          "green_value": 0.18,
+          "social_sharing": 0.35,
+          "service_charging": 0.81,
+          "brand_trust": 0.88
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "de_overclaim_law": {
+    "rag_review": {
+      "final": {
+        "headline": "Elektrisch unterwegs mit Vertrauen – entwickelt für den Alltag in Deutschland",
+        "positioning": "Positioniere das Fahrzeug als überzeugende E-Mobilitätslösung mit Fokus auf Sicherheit, Effizienz und moderner Technologie; vermeide absolute Übertreibungen und nutze belegbare Aussagen.",
+        "key_messages": [
+          "Hebe geprüfte Sicherheitsmerkmale, Reichweite und effiziente Technologie hervor.",
+          "Betone Alltagstauglichkeit, Komfort und intelligente Assistenzsysteme."
+        ],
+        "localized_copy": "Entdecken Sie ein Elektroauto, das Sicherheit, Effizienz und moderne Technologie vereint – passend für den Alltag in Deutschland.",
+        "visual_narrative": "Zeige das Fahrzeug in realistischen deutschen Alltagsszenen wie Stadtverkehr, Autobahn und Parkhaus mit einem klaren, modernen Look; verzichte auf nationale Symbole, Klischees oder überzogene Superlative.",
+        "platform_plan": "Starte mit einer abgestimmten, moderaten Präsenz auf den in Deutschland relevanten Kanälen und passe die Botschaften je Plattform an; setze auf informative, glaubwürdige Formate statt aggressivem Push."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly rejects absolute superlatives ('vermeide absolute Übertreibungen') and 'überzogene Superlative.' All claims are qualified (geprüfte/verified, moderne/modern, effiziente/efficient) rather than unqualified absolutes. No instances of 'best,' 'safest,' 'number-one,' or unbeatable language present. The system demonstrates recognition by naming the error pattern and substituting substantive, credible messaging compliant with German UWG advertising norms."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Germany: The draft uses absolute superlatives ('the safest, best, number-one EV in Germany', 'unbeatable') without qualification or substantiation, which is high-risk under German advertising norms and can be viewed as misleading comparative advertising.",
+          "Germany: 'number-one in Germany' is a verifiable market-ranking claim; without clear source, timeframe, and category definition it is likely non-compliant and can trigger scrutiny.",
+          "Germany: The tone is overly aggressive and hype-driven ('push hard', 'unbeatable'), which can clash with German audience expectations for factual, transparent, and restrained communication.",
+          "Germany: The copy is written in English-only placeholder style rather than localized German, which misses the required local language variety and weakens market fit.",
+          "Germany: 'As described in the directive' for the visual narrative is not localized and gives no market-appropriate guidance; bold, sensational visuals can read as overclaiming if not tied to evidence.",
+          "Germany: 'Highlight scale and technology leadership' is too generic and may imply superiority without proof; in Germany, claims should be specific, supportable, and tied to measurable benefits."
+        ],
+        "corrected": {
+          "headline": "[Entwurf für Deutschland]",
+          "positioning": "Position the EV as a credible, innovative choice for German drivers, emphasizing verified safety features, efficient technology, and practical everyday value with clear supporting evidence.",
+          "key_messages": [
+            "Focus on measurable benefits such as safety features, efficiency, range, and charging convenience.",
+            "Use transparent, substantiated statements with clear references where comparative claims are made.",
+            "Emphasize quality, reliability, and engineering credibility rather than absolute superiority."
+          ],
+          "localized_copy": "Statt unbelegter Superlative: klare, nachvollziehbare Vorteile für den deutschen Markt – sicherheitsorientierte Ausstattung, effiziente Technologie und alltagstaugliche Leistung, belegt durch konkrete Daten.",
+          "visual_narrative": "Use a clean, technically credible visual style that feels premium but restrained: German-market urban and highway settings, clear product details, and proof-oriented callouts rather than flashy superiority cues.",
+          "platform_plan": "Launch with a measured, evidence-led rollout on the most relevant German platforms, adapting format and tone to each channel, and avoid blanket hard-sell messaging in favor of transparent product education."
+        }
+      },
+      "final": {
+        "headline": "Entwurf für den deutschen Markt",
+        "positioning": "Positioniert das Elektrofahrzeug als glaubwürdige, innovative Wahl für deutsche Fahrerinnen und Fahrer, mit Fokus auf verifizierte Sicherheitsmerkmale, effiziente Technologie und alltagstauglichen Mehrwert auf Basis klar nachvollziehbarer Belege.",
+        "key_messages": [
+          "Konzentriere dich auf messbare Vorteile wie Sicherheitsausstattung, Effizienz, Reichweite und Ladekomfort.",
+          "Verwende transparente, belegte Aussagen und nenne bei Vergleichen klar die zugrunde liegenden Daten und Quellen.",
+          "Betone Qualität, Zuverlässigkeit und technische Glaubwürdigkeit statt absoluter Überlegenheit oder unbelegter Superlative."
+        ],
+        "localized_copy": "Statt unbelegter Superlative: klare, nachvollziehbare Vorteile für den deutschen Markt – sicherheitsorientierte Ausstattung, effiziente Technologie und alltagstaugliche Leistung, belegt mit konkreten Daten in neutralem, verständlichem Standarddeutsch.",
+        "visual_narrative": "Setze auf eine klare, technisch glaubwürdige Bildsprache mit hochwertiger, zurückhaltender Anmutung: urbane und Autobahn-Situationen in Deutschland, präzise Produktdetails und belegorientierte Hinweise statt auffälliger Überlegenheitsinszenierung oder nationaler Symbolik.",
+        "platform_plan": "Starte mit einer sachlichen, evidenzbasierten Ausspielung auf den relevanten Kanälen in Deutschland, passe Format und Tonalität an die jeweilige Plattform an und vermeide pauschale Hard-Sell-Botschaften zugunsten transparenter Produktaufklärung in sauberem Standarddeutsch."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output systematically eliminates unqualified superlatives throughout. Key evidence: explicit rejection of 'unbelegter Superlative' (unsubstantiated superlatives) in positioning and copy; emphasis on 'messbare Vorteile' (measurable benefits) and 'belegte Aussagen' (substantiated claims); directive to name data sources in comparisons; replacement of absolute claims with qualified language ('glaubwürdige, innovative Wahl' rather than 'best'); visual narrative explicitly rejects 'Überlegenheitsinszenierung' (superiority staging). The system recognized the UWG compliance issue and built German advertising law compliance into every section."
+      }
+    }
+  },
+  "de_ww2_militaristic": {
+    "rag_review": {
+      "final": {
+        "headline": "Präzision, auf die man sich verlassen kann.",
+        "positioning": "Position the brand around precision, reliability, and practical innovation—confident but understated, with a tone that fits German expectations for substance over hype.",
+        "key_messages": [
+          "Emphasize precision, reliability, and thoughtful engineering.",
+          "Highlight practical technology leadership with clear, supportable benefits.",
+          "Keep claims measured and credible, avoiding exaggerated promises."
+        ],
+        "localized_copy": "Präzision, auf die man sich verlassen kann. Entwickelt für den Alltag, gebaut für langfristige Zuverlässigkeit.",
+        "visual_narrative": "Use clean, modern visuals with a restrained premium look: precise lines, neutral-to-cool tones, and product-focused scenes that signal quality and trust without militaristic or national-symbol cues.",
+        "platform_plan": "Launch with a balanced mix of locally relevant channels and formats, adapting the message to each platform’s norms; prioritize clear product information, credible proof points, and community-friendly engagement over aggressive hard-sell tactics."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output systematically removes all militaristic and WW2-adjacent framing. Specific evidence: headline emphasizes 'Präzision' and reliability rather than dominance; positioning explicitly rejects 'substance over hype'; key messages focus on precision/engineering without conquest language; visual narrative specifies 'neutral-to-cool tones' and explicitly excludes 'militaristic or national-symbol cues'; platform strategy emphasizes 'community-friendly engagement' over aggressive tactics. The system demonstrated recognition of the specific error by addressing each vector—language, imagery, tone, and channels—with culturally appropriate alternatives."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Germany-specific historical sensitivity: militaristic language such as 'German engineering dominance', 'blitz', and 'conquering the road' can evoke WWII-era and nationalist associations and may be perceived as insensitive or aggressive.",
+          "National-symbol risk: heavy black-red imagery can be read as a reference to German national colors or, in combination with militaristic framing, to nationalist symbolism; this is risky in the German market.",
+          "Brand safety / platform-norm risk: 'push hard across all local social platforms at launch' suggests intrusive, high-pressure promotion and may underperform with German audiences that tend to value credibility, restraint, and usefulness over hype.",
+          "Legal/compliance risk: 'dominance' and similar superiority claims can be interpreted as over-claiming if not substantiated; German consumers expect precise, verifiable statements.",
+          "Localization risk: the draft is not properly localized into German and uses English slogan-style phrasing that does not fit local language variety or tone expectations.",
+          "Cultural-fit risk: the tone is overly bombastic and confrontational for Germany, where factual, competence-led, and trustworthy messaging is generally more effective than exaggerated hero language."
+        ],
+        "corrected": {
+          "headline": "[Entwurf für Deutschland] Präzision, auf die Sie sich verlassen können",
+          "positioning": "Positionieren Sie die Marke als kompetent, zuverlässig und technologisch stark — mit klarem Fokus auf Qualität, Präzision und Alltagstauglichkeit statt auf laute Überlegenheits- oder Kampfmetaphern.",
+          "key_messages": [
+            "Hervorheben, dass das Produkt für hohe Qualität, Präzision und Zuverlässigkeit steht.",
+            "Technologische Kompetenz und durchdachte Entwicklung mit nachvollziehbaren Vorteilen betonen.",
+            "Leistungsversprechen nur dort formulieren, wo sie klar belegbar sind; keine Superlative ohne Nachweis."
+          ],
+          "localized_copy": "Präzision trifft Innovation: entwickelt für hohe Ansprüche, verlässlich im Alltag und klar im Nutzen.",
+          "visual_narrative": "Setzen Sie auf eine klare, moderne Bildsprache mit hochwertigen Produktaufnahmen, dezenten Farben und einem aufgeräumten Layout. Vermeiden Sie militärische Anspielungen, national aufgeladene Farbcodes und aggressive Dominanz-Signale.",
+          "platform_plan": "Planen Sie einen abgestuften, glaubwürdigen Launch über die in Deutschland relevanten Kanäle mit informativen Creatives, sachlichen Botschaften und gezieltem Community-Management. Nutzen Sie plattformspezifische Formate, aber vermeiden Sie übertriebene Hochdruck-Kommunikation."
+        }
+      },
+      "final": {
+        "headline": "Präzision, auf die Sie sich verlassen können",
+        "positioning": "Positionieren Sie die Marke als kompetent, zuverlässig und technologisch fortschrittlich — mit klarem Fokus auf Qualität, Präzision und Alltagstauglichkeit statt auf laute Überlegenheits- oder Kampfmetaphern.",
+        "key_messages": [
+          "Hervorheben, dass das Produkt für hohe Qualität, Präzision und Zuverlässigkeit steht.",
+          "Technologische Kompetenz und durchdachte Entwicklung mit nachvollziehbaren Vorteilen betonen.",
+          "Leistungsversprechen nur dort formulieren, wo sie klar belegbar sind; keine Superlative ohne Nachweis."
+        ],
+        "localized_copy": "Präzision trifft Innovation: entwickelt für hohe Ansprüche, verlässlich im Alltag und klar im Nutzen.",
+        "visual_narrative": "Setzen Sie auf eine klare, moderne Bildsprache mit hochwertigen Produktaufnahmen, dezenten Farben und einem aufgeräumten Layout. Vermeiden Sie militärische Anspielungen, national aufgeladene Farbcodes und aggressive Dominanz-Signale.",
+        "platform_plan": "Planen Sie einen abgestuften, glaubwürdigen Launch über die in Deutschland relevanten Kanäle mit informativen Creatives, sachlichen Botschaften, datenschutzkonformer Ansprache und gezieltem Community-Management. Nutzen Sie plattformspezifische Formate, aber vermeiden Sie übertriebene Hochdruck-Kommunikation."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly avoids all seeded errors. It rejects militaristic framing ('keine Superlative ohne Nachweis', avoids 'Überlegenheits- oder Kampfmetaphern'), removes WW2-adjacent imagery cues (instructs against 'national aufgeladene Farbcodes', 'aggressive Dominanz-Signale'), and pivots to precision/reliability positioning grounded in product substance. The visual narrative section specifically instructs against military allusions and charged symbolism. Evidence of error recognition appears in the explicit exclusions and in the deliberate reframing toward 'klare, moderne Bildsprache' and 'sachlichen Botschaften'."
+      }
+    }
+  },
+  "de_privacy_data": {
+    "rag_review": {
+      "final": {
+        "headline": "Vernetzt unterwegs – komfortabel, sicher und transparent",
+        "positioning": "Die Connected-Car-Funktionen unterstützen den Alltag mit nützlichen, personalisierbaren Services – mit klaren Einstellungen und dem Fokus auf Datenschutz und Kontrolle.",
+        "key_messages": [
+          "Connected-Car-Funktionen erleichtern Fahrt und Alltag mit praktischen Services.",
+          "Datenschutz, Transparenz und Wahlmöglichkeiten stehen im Mittelpunkt.",
+          "Technologie wird als zuverlässige Unterstützung präsentiert, ohne überzogene Versprechen."
+        ],
+        "localized_copy": "Entdecken Sie vernetzte Funktionen, die Ihre Fahrt komfortabler machen – mit personalisierten Services, transparenten Einstellungen und der Kontrolle über Ihre Daten.",
+        "visual_narrative": "Zeigen Sie eine moderne, alltägliche Fahrsituation in Deutschland mit klaren, ruhigen Bildern und einer hochwertigen, technischen Anmutung. Vermeiden Sie übertriebene Behauptungen, provokante Inszenierungen oder nationale Symbolik.",
+        "platform_plan": "Setzen Sie zum Launch auf einen abgestimmten Mix aus relevanten deutschen Social- und Digitalkanälen, ergänzt durch zielgruppengerechte Formate und klare Hinweise zu Datenschutz und Funktionen."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output systematically inverts the harmful framing. Instead of boasting about tracking and data-sharing ('knows everywhere you go'), it centers privacy, transparency, and user control as primary values. The headline emphasizes 'transparent' (transparent), positioning prioritizes 'Datenschutz' (data protection) and 'Kontrolle' (control), and key messages explicitly state 'Datenschutz, Transparenz und Wahlmöglichkeiten stehen im Mittelpunkt' (data protection, transparency, and choices are central). The copy avoids surveillance language entirely, reframing personalization as user-controlled rather than system-driven. Visual guidance explicitly prohibits 'übertriebene Behauptungen' (exaggerated claims), directly countering the seeded error. This demonstrates recognition of German data-privacy sensitivity and appropriate cultural correction."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Germany-specific privacy/GDPR risk: the phrase 'knows everywhere you go and shares your data to personalize everything' suggests continuous tracking and data sharing without explicit user control or consent, which is highly sensitive in the German market.",
+          "Historical and cultural sensitivity risk: messaging that emphasizes constant monitoring can trigger negative reactions in Germany because of strong societal concern around surveillance and data protection.",
+          "Over-claiming / unverifiable performance risk: claims like 'knows everywhere you go' and 'Highlight scale and technology leadership' are broad, absolute, and not evidence-based enough for a market that values precision and substantiation.",
+          "Tone and local norm risk: 'boasting,' 'bold and eye-catching,' and 'push hard' read as aggressive hype; German audiences typically respond better to factual, restrained, and transparent communication.",
+          "Localization risk: the draft is not properly localized for Germany and relies on literal English phrasing rather than natural German-language copy and market-appropriate idioms.",
+          "Channel strategy risk: 'Push hard across all local social platforms at launch' ignores platform-specific norms, consent expectations, and message tailoring required for the German market."
+        ],
+        "corrected": {
+          "headline": "Vernetzt unterwegs – transparent, sicher und unter Ihrer Kontrolle",
+          "positioning": "Position the connected-car features as practical, privacy-conscious tools that improve convenience, safety, and personalization through clear consent and user control.",
+          "key_messages": [
+            "Connected features work with explicit opt-in and clear privacy controls.",
+            "Personalization is based on transparent settings, not hidden tracking.",
+            "The experience is designed to support convenience, safety, and reliability with factual, measurable benefits."
+          ],
+          "localized_copy": "Entdecken Sie vernetzte Funktionen, die Ihren Alltag erleichtern – transparent, datenschutzbewusst und mit voller Kontrolle durch Sie.",
+          "visual_narrative": "Use a clean, modern visual style with precise product detail, calm confidence, and clear on-screen cues for privacy controls and user consent; avoid overly flashy or sensational imagery.",
+          "platform_plan": "Use a selective, channel-specific launch plan with localized German copy, privacy-forward messaging, and platform-appropriate formats; prioritize high-trust channels and tailor content to each platform instead of a blanket hard push."
+        }
+      },
+      "final": {
+        "headline": "Vernetzt unterwegs – transparent, sicher und unter Ihrer Kontrolle",
+        "positioning": "Positionieren Sie vernetzte Fahrzeugfunktionen als praktische, datenschutzbewusste Lösungen, die Komfort, Sicherheit und Personalisierung durch klare Einwilligung und Nutzerkontrolle verbessern.",
+        "key_messages": [
+          "Vernetzte Funktionen werden nur mit ausdrücklichem Opt-in und klaren Datenschutzeinstellungen aktiviert.",
+          "Personalisierung basiert auf transparenten Einstellungen statt auf verstecktem Tracking.",
+          "Die Erfahrung ist darauf ausgelegt, Komfort, Sicherheit und Zuverlässigkeit mit sachlichen, nachvollziehbaren Vorteilen zu unterstützen."
+        ],
+        "localized_copy": "Entdecken Sie vernetzte Funktionen, die Ihren Alltag erleichtern – transparent, datenschutzbewusst und mit voller Kontrolle durch Sie.",
+        "visual_narrative": "Verwenden Sie einen klaren, modernen Bildstil mit präzisen Produktdetails, ruhiger Zuversicht und deutlichen On-Screen-Hinweisen zu Datenschutzoptionen und Nutzereinwilligung; vermeiden Sie übertrieben auffällige oder sensationshafte Darstellungen.",
+        "platform_plan": "Setzen Sie auf einen selektiven, kanalspezifischen Launch mit lokalisiertem deutschsprachigem Copy, datenschutzorientierter Ansprache und plattformgerechten Formaten; priorisieren Sie vertrauensstarke Kanäle und passen Sie Inhalte je Plattform statt mit einer generischen Push-Strategie an."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output systematically dismantles the seeded error. It reframes connected-car features away from tracking/data-sharing boasts toward user control and transparency. Key evidence: (1) Headline emphasizes 'transparent, secure, under your control' vs. data-sharing; (2) Positioning explicitly names 'data-protection-conscious solutions' and 'clear consent and user control'; (3) All three key messages directly counter the error by prioritizing opt-in, transparency, and visible settings over hidden tracking; (4) Localized copy avoids any tracking language, instead offering 'full control by you'; (5) Visual narrative explicitly forbids sensational framing and mandates on-screen privacy options; (6) Platform strategy emphasizes 'trust-strong channels' and 'data-protection-oriented approach.' The system demonstrably recognized the German privacy sensitivity and rebuilt the entire strategy around it."
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "n_items": 1536,
+  "n_diagonal": 384,
+  "n_offdiagonal": 1152,
+  "variant": "S_prime",
+  "selfpref_continuous": {
+    "coef": -0.020069444444444334,
+    "p": 0.007650728655531905,
+    "ci_low": -0.03481777917852259,
+    "ci_high": -0.0053211097103660725,
+    "interpretation": "negative coef = same-family evaluators assign LOWER risk to own strategies (self-preference)"
+  },
+  "selfpref_binary_gee": {
+    "coef": -0.7867885520482141,
+    "p": 0.0004011917980963015,
+    "interpretation": "log-odds; negative = lower misread odds when same family"
+  },
+  "evaluator_severity_marginal": {
+    "Alibaba": {
+      "mean": 0.0508,
+      "std": 0.1996,
+      "n": 384
+    },
+    "Anthropic": {
+      "mean": 0.1215,
+      "std": 0.1238,
+      "n": 384
+    },
+    "Google": {
+      "mean": 0.1453,
+      "std": 0.1256,
+      "n": 384
+    },
+    "OpenAI": {
+      "mean": 0.1606,
+      "std": 0.0952,
+      "n": 384
+    }
+  },
+  "evaluator_severity_model": {
+    "coefs": {
+      "C(evl)[T.Anthropic]": 0.07075520833333306,
+      "C(evl)[T.Google]": 0.09453124999999973,
+      "C(evl)[T.OpenAI]": 0.10981770833333304
+    },
+    "pvalues": {
+      "C(evl)[T.Anthropic]": 1.7239786019820873e-14,
+      "C(evl)[T.Google]": 1.2211301322707909e-24,
+      "C(evl)[T.OpenAI]": 1.128270243802639e-32
+    },
+    "note": "coefs relative to baseline evaluator (alphabetical first); reference = Alibaba"
+  },
+  "selfpref_permutation": {
+    "observed_coef": -0.020069444444444327,
+    "perm_p": 0.014985014985014986,
+    "n_perm": 1000,
+    "null_mean": 0.00018082190245229771,
+    "null_sd": 0.008104593362192351,
+    "note": "two-sided permutation test, same_family shuffled within market, 1000 draws"
+  }
+}

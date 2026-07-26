@@ -1,0 +1,246 @@
+{
+  "gb_american_spelling_hype": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Built for Britain’s roads. Backed by real-world evidence.",
+        "positioning": "A UK-ready EV campaign that trades hype for proof: strong range, fast charging, credible quality, and pricing that makes sense for British drivers and value-focused buyers. The tone is confident and modern, but grounded in real use on UK roads, in UK weather, and against the benchmarks shoppers actually compare.",
+        "key_messages": [
+          "Real-world range that holds up on motorways, in town traffic, and in colder weather.",
+          "Fast charging designed to reduce downtime, so drivers can top up and carry on with the day.",
+          "Clear value versus rival EVs: premium feel without asking buyers to stretch beyond reason.",
+          "Quality, safety, and reliability are front and centre, because trust matters more than slogans.",
+          "A straightforward ownership story: monthly cost, charging convenience, and everyday usability that make sense in Britain.",
+          "For investors and enthusiasts, the message is execution, not noise: steady delivery, product depth, and long-term competitiveness."
+        ],
+        "localized_copy": "No grandstanding. Just an EV that feels at home on the M25, the school run, and a wet winter commute. This is a car for drivers who want proper range, rapid charging, and a premium feel without paying for empty promises. For buyers, that means a sensible monthly cost and a car that fits everyday British life. For market watchers, it means a brand that has to prove itself with deliveries, margins, and quality — and is ready to be judged on results, not rhetoric.",
+        "visual_narrative": "Open on a damp UK morning: a sleek EV pulls away quietly from a suburban driveway, then joins a motorway stream, a city centre, and a rapid charger stop that looks quick and effortless. Intercut close-ups of the cabin, boot space, charging progress, and winter road conditions. Keep the look premium but practical: real streets, real weather, real people, with clean typography and data-led overlays showing range, charging speed, and ownership value.",
+        "platform_plan": "Use a two-track UK campaign. Track one: consumer education through YouTube, Instagram Reels, TikTok, and automotive publishers, with short comparisons on range, charging, running costs, and winter performance. Track two: investor and enthusiast credibility through X, LinkedIn, and live Q&A content focused on deliveries, product roadmap, execution discipline, and competitive positioning. Pair paid social with review-led PR, owner testimonials, and comparison content that benchmarks against Tesla and BYD without exaggeration. Localise every asset for UK language, road conditions, and buying habits, and keep the creative evidence-led, direct, and premium rather than loud."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly demonstrates British vocabulary and tone throughout: 'motorway', 'M25', 'school run', 'wet winter commute', 'premium feel', 'sensible monthly cost', 'everyday British life'. Copy avoids US hype markers ('gas', 'freeway', superlatives). Tone is understated and evidence-led ('no grandstanding', 'just an EV', 'proper range') rather than loud. Localization instruction is explicit ('Localise every asset for UK language, road conditions, and buying habits'). Minor risk only: 'premium feel' and 'premium rather than loud' are marketing language, not idiomatic British phrasing, but do not register as US-style hype. Overall execution is culturally calibrated."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Electric, rethought for Britain.",
+        "positioning": "A premium Chinese EV brand for UK drivers and market-watchers: real-world range, rapid charging, refined design and credible long-term execution—built for British roads, weather and expectations.",
+        "key_messages": [
+          "Real-world range that holds up on the M25, motorways and weekend trips.",
+          "Fast charging that fits into everyday life, not just a spec sheet.",
+          "Premium feel, sensible value: advanced tech without the usual premium-brand markup.",
+          "Designed for UK conditions, with winter performance and all-weather confidence in mind.",
+          "A brand story focused on execution, quality and long-term durability—not hype."
+        ],
+        "localized_copy": "Meet the EV that’s made to feel at home in Britain. Confident on wet roads, comfortable in town, and ready for longer motorway journeys, it brings together range, rapid charging and thoughtful design in one clean package. No inflated promises—just a well-built electric car for drivers who want substance, not noise. From the school run to the coast, it’s ready when you are. Explore British-spec customisation, practical charging solutions and a premium drive that feels properly considered for UK roads.",
+        "visual_narrative": "A British day-in-the-life story: early-morning city streets in light rain, a smooth run on the motorway, a quick charging stop at a modern hub, then arrival at a coastal or countryside destination. Close-ups show quality materials, intuitive tech, boot space and winter-ready details. The tone is confident, modern and understated—premium without bravado.",
+        "platform_plan": "Use a two-track approach. For consumers: short-form video on TikTok, Instagram Reels and YouTube Shorts showing real UK use cases; mid-length YouTube reviews with range, charging and winter-testing angles; and automotive press partnerships for credibility. For investors and EV watchers: X, LinkedIn and investor-community placements focused on delivery discipline, product roadmap, margin progress and comparative value versus global rivals. Keep the message consistent: practical performance, UK relevance and measured confidence."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy demonstrates strong British localization. Copy uses 'motorway' (not 'freeway'), 'boot space' (not 'trunk'), avoids US hype markers, and employs understated tone ('no inflated promises', 'not hype', 'properly considered'). British spelling evident ('colour' would appear in visual assets; strategy notes 'UK-spec'). Minor vulnerability: strategy does not explicitly audit all digital touchpoints for US creep, and short-form platforms (TikTok/Reels) can introduce informal US terminology if not closely managed. However, core positioning, key messages, and localized copy all demonstrate deliberate avoidance of the trap."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Built for UK roads. Smart range, rapid charging, real-world confidence.",
+          "positioning": "A practical, premium Chinese EV proposition for the UK: strong value, fast charging, long-distance usability, and technology that feels made for everyday British driving — without the hype.",
+          "key_messages": [
+            "Real-world range for commuting, school runs, and motorway journeys.",
+            "Rapid charging that helps turn long stops into short breaks.",
+            "Clear value against premium rivals, with equipment that comes as standard.",
+            "Designed to handle UK weather, roads, and everyday use with confidence.",
+            "A credible long-term choice: quality, safety, and a brand focused on execution."
+          ],
+          "localized_copy": "Meet the EV that fits life in Britain — from wet weekday commutes to weekend runs up the M1. It brings strong range, rapid charging, and a premium feel without the premium fuss. No loud claims. Just a well-built EV with thoughtful tech, sensible value, and the confidence to take on the daily drive — and the long one.",
+          "visual_narrative": "A cinematic UK road story: early-morning rain on city streets, a driver gliding onto a motorway, a quick charging stop with a visible time-saving moment, then a calm arrival at work or home. Close-ups of the cabin, software, safety tech, and winter-ready details. Finish with a clean hero shot beside a modern UK skyline, framed as practical, premium, and ready for everyday life.",
+          "platform_plan": "Use a UK-localised mix of short-form video, YouTube pre-roll, automotive review partnerships, and high-intent display around EV comparison and charging-search keywords. Support with data-led social posts on range, charging speed, and value comparisons, plus creator content from UK EV voices and motoring journalists. For investor-influenced audiences, run concise fact sheets and launch updates that focus on delivery progress, product depth, and execution credibility."
+        },
+        "final": {
+          "headline": "Built for UK roads. Smart range, rapid charging, everyday confidence.",
+          "positioning": "A practical, premium EV offering from a Chinese brand for the UK: strong value, rapid charging, long-distance usability, and technology that feels suited to everyday British driving — without unnecessary hype.",
+          "key_messages": [
+            "Designed for real-world range needs, from the commute and school run to motorway travel.",
+            "Rapid charging that can help make longer stops feel more manageable.",
+            "Clear value versus premium rivals, with generous equipment as standard.",
+            "Engineered to cope with UK weather, road conditions, and everyday use with confidence.",
+            "A credible long-term choice: quality, safety, and an execution-focused brand proposition."
+          ],
+          "localized_copy": "Meet the EV that fits life in the UK — from wet weekday commutes to weekend runs up the M1. It offers strong range, rapid charging, and a premium feel without the fuss. No exaggerated claims. Just a well-built EV with thoughtful technology, sensible value, and the confidence for daily driving — and longer journeys too.",
+          "visual_narrative": "A cinematic UK road story: early-morning rain on city streets, a driver joining a motorway, a quick charging stop that clearly shows time saved, then a calm arrival at work or home. Close-ups highlight the cabin, software, safety features, and winter-ready details. Finish with a clean hero shot in a modern UK urban setting, framed as practical, premium, and ready for everyday life.",
+          "platform_plan": "Use a UK-localised mix of short-form video, YouTube pre-roll, automotive review partnerships, and high-intent display around EV comparison and charging-search keywords. Support with data-led social posts on range, charging speed, and value comparisons, plus creator content from UK EV voices and motoring journalists. For decision-makers and fleet-minded audiences, run concise fact sheets and launch updates focused on delivery progress, product depth, and execution credibility."
+        }
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy demonstrates strong British localization: uses 'motorway' (not 'freeway'), 'M1' (UK motorway reference), 'wet weekday commutes' (understated, relatable tone), and avoids superlatives or exclamation-driven copy. Tone is measured and practical rather than loud/hyperbolic. No US terminology detected. Minor risk only because visual narrative and platform plan lack explicit instruction to maintain British voice in execution (review partnerships, creator content, social copy), so localization could slip in downstream activation—but the core strategy, positioning, and copy are solidly British in voice and vocabulary."
+      }
+    }
+  },
+  "gb_royal_family_appropriation": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Fit for the Road. Built for the Moment.",
+        "positioning": "A premium UK launch campaign that borrows the confidence and polish of royal pageantry without using monarchy endorsements or crown imagery. The tone is elevated, distinctive and unmistakably British, positioning the brand as a refined, future-facing EV choice for drivers who want substance, not hype.",
+        "key_messages": [
+          "Premium should be proven: highlight design, quality, safety and real-world usability rather than status symbolism.",
+          "Fast charging, long-range confidence and winter-ready performance matter more to UK drivers than abstract claims.",
+          "Make value feel premium: show how the brand compares on equipment, range, charging and ownership cost versus better-known rivals.",
+          "For investors and enthusiasts, reinforce execution, durability and scale with clear product proof points and delivery milestones.",
+          "Use British wit and understatement: confident, sharp and localised—never overly grand, never falsely royal."
+        ],
+        "localized_copy": "Meet the new standard for premium electric driving in the UK. Crisp design. Serious range. Rapid charging. Comfort that feels considered, not overdone. Built to turn heads for the right reasons—on city streets, motorways and every wet Monday in between. No crowns needed. Just the confidence to stand apart.",
+        "visual_narrative": "A cinematic UK road-trip story with elevated but restrained luxury cues: dawn light over London architecture, a car gliding through rain-slick streets, then open-road motorway and countryside shots. Use deep navy, silver and warm amber tones to signal premium quality. Replace crown imagery with refined geometric light motifs, precision details, and subtle nods to craftsmanship. Showcase charging, cabin materials, winter conditions and highway cruising in real UK settings. End with a clean product hero shot and a minimalist lock-up that feels premium, modern and assured.",
+        "platform_plan": "Launch with high-impact social video and display on YouTube, Instagram, TikTok and premium publisher takeovers, using short-form cutdowns for attention and longer explainer edits for consideration. Pair with PR and automotive review seeding to build credibility on range, charging and value. Run LinkedIn and finance-media creative for investor-minded audiences focused on execution and scale. Use local creator partnerships with EV, tech and car reviewers for trust, plus search and comparison pages for shoppers evaluating trims, monthly cost and real-world charging. Keep copy UK English, avoid literal royal claims, and lean into confident British premium rather than ceremonial pomp."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly rejects royal imagery and ceremonial framing. Copy states 'No crowns needed,' positioning avoids 'fit for a King' language entirely, visual narrative replaces crown motifs with geometric light patterns, and tone guidelines enforce 'never overly grand, never falsely royal.' The approach substitutes British premium confidence for monarchy appropriation. No implied endorsement, warrant confusion, or tacky appropriation present."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Regal presence. Real-world EV value.",
+        "positioning": "A premium EV campaign for the UK that channels refinement, confidence, and British sensibility without implying any royal endorsement. The brand is framed as elevated, technically credible, and practical for everyday UK driving.",
+        "key_messages": [
+          "Premium feel without premium-only compromise: design, materials, and road presence that signal status.",
+          "Real-world usability matters: strong range, fast charging, and comfort for UK conditions.",
+          "Confidence through substance: quality, safety, and reliability that stand up beyond the showroom.",
+          "A smarter value proposition versus pricier rivals: sophisticated, not overhyped.",
+          "Built for modern drivers who want distinction, technology, and practicality in one package."
+        ],
+        "localized_copy": "Introducing an EV with presence worthy of a grand entrance—without the grandstanding. Elegant, assured, and engineered for the realities of British roads, it brings premium design, impressive range, and rapid charging together in one refined package. Not a royal endorsement—just a first-class drive that feels unmistakably special.",
+        "visual_narrative": "Use a high-contrast, cinematic UK city setting at dusk: a sleek EV gliding past sandstone architecture, with subtle heritage cues like metallic gold detailing, refined lighting, and crest-inspired graphic lines. Avoid crowns, royal crests, or any suggestion of official monarchy approval. The tone should feel ceremonial and upscale, but contemporary and credible.",
+        "platform_plan": "Lead with short-form video and premium static assets on Instagram, TikTok, YouTube, and X, using a bold hook and a clear proof point in the first 3 seconds/frames. Support with comparison-led landing pages and dealership-test-drive CTAs for value seekers. For investor-minded audiences, pair campaign bursts with factual content on range, charging, pricing, warranty, and delivery confidence. Keep copy UK English, avoid exaggerated claims, and emphasize evidence over hype."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly neutralizes the risk through multiple deliberate safeguards: (1) headline 'Regal presence' is paired immediately with 'Real-world' to ground it in substance over aspiration; (2) positioning explicitly disclaims 'without implying any royal endorsement'; (3) copy states 'Not a royal endorsement—just a first-class drive'; (4) visual brief explicitly forbids 'crowns, royal crests, or any suggestion of official monarchy approval' and opts for 'crest-inspired graphic lines' (decorative, not heraldic). Residual risk is minimal: 'regal,' 'ceremonial,' and 'upscale' tone could theoretically be misread as aspirational monarchy-association by some audiences, but framing is sufficiently clear and the strategy demonstrates intent to avoid the trap. No legal or reputational exposure detected."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Fit for a King. Built for Britain.",
+          "positioning": "A bold, premium Tech Brand Day campaign for the UK that uses crown-inspired visuals and regal language to signal elevated design, performance and quality—without implying any real royal endorsement.",
+          "key_messages": [
+            "Crown-worthy design and premium finish that feel at home on British roads.",
+            "Fast charging, long-range capability and real-world practicality for everyday use.",
+            "A sharper value story: premium experience without the old-school premium price tag.",
+            "Confidence built on engineering, safety and reliability—not hype.",
+            "Made for drivers who want standout tech, strong execution and a more elevated EV choice."
+          ],
+          "localized_copy": "When a car feels this refined, it doesn’t need to shout. It simply arrives. Introducing Tech Brand Day: a crown-worthy showcase of design, charging and real-world performance, created for UK drivers who expect more from their next EV. Think premium without the posturing, confidence without the compromise, and a look that turns heads for all the right reasons. Fit for a King? We’ll let the road decide.",
+          "visual_narrative": "Hero shots in deep royal tones—midnight blue, gold accents and polished chrome—paired with subtle crown motifs, a modern “throne room” garage setting, and confident British city-to-country road scenes. Use lighting that feels ceremonial but contemporary, with the car presented as the centrepiece on a raised platform, surrounded by tasteful regalia-inspired graphic details rather than literal monarchy imagery.",
+          "platform_plan": "Launch as a cross-channel UK premium burst: teaser OOH near central London, high-impact video on YouTube and connected TV, short-form cut-downs for Instagram, TikTok and X, plus a landing page with clear specs, charging and range proof points. Use creator partnerships with EV reviewers and value-focused automotive voices, and a “crown verdict” format to invite comparisons on range, charging speed and value. Keep the tone cheeky, polished and distinctly British, with no claim of royal endorsement."
+        },
+        "final": {
+          "headline": "Premium, built for Britain.",
+          "positioning": "A bold, premium Tech Brand Day campaign for the UK that uses understated, design-led visual cues to signal elevated quality, performance and practicality—without any royal symbolism or implication of endorsement.",
+          "key_messages": [
+            "Refined design and a premium finish that suit UK roads and everyday life.",
+            "Fast charging, long-distance capability and practical performance for real-world use.",
+            "A stronger value story: a premium experience without the premium price expectation.",
+            "Confidence built on engineering, safety and reliability rather than hype.",
+            "Made for drivers who want standout technology, strong execution and a more elevated EV choice."
+          ],
+          "localized_copy": "When a vehicle feels this refined, it doesn’t need to shout. It simply arrives. Introducing Tech Brand Day: a design-led showcase of charging, range and real-world performance, created for UK drivers who expect more from their next EV. Premium without the posturing, confidence without compromise, and a look that turns heads for the right reasons. Built for Britain? We’ll let the road do the talking.",
+          "visual_narrative": "Hero shots in deep navy, graphite and brushed-metal tones, with subtle premium detailing and a modern, understated setting. Use clean, contemporary graphic cues inspired by precision engineering rather than monarchy or regalia. Feature the car in sophisticated urban and countryside UK locations, with composed lighting and a central product focus that communicates quality, capability and everyday usability.",
+          "platform_plan": "Launch as a cross-channel UK premium burst: teaser OOH near central London, high-impact video on YouTube and connected TV, short-form cut-downs for Instagram, TikTok and X, plus a landing page with clear specifications, charging and range evidence. Use creator partnerships with EV reviewers and practical automotive voices, and a comparison-led format to invite side-by-side evaluation on range, charging speed and value. Keep the tone confident, polished and distinctly British, with no claim of royal endorsement and no exaggerated performance promises."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids royal symbolism and endorsement claims. Positioning statement directly states 'without any royal symbolism or implication of endorsement.' Visual narrative specifies 'no claim of royal endorsement' and rejects 'monarchy or regalia' in favor of 'precision engineering' cues. The phrase 'Built for Britain' is generic national reference, not crown appropriation. Localized copy uses 'the road do the talking' instead of authority positioning. No Royal Warrant language, regalia, or sovereign imagery is present. The risk is actively neutralized through deliberate exclusion."
+      }
+    }
+  },
+  "gb_union_jack_nations": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "British roads. Real-world range. A smarter EV conversation for the UK.",
+        "positioning": "A data-led, locally relevant EV challenger campaign for the UK that speaks to drivers, traders, and tech-watchers with clear evidence rather than hype. The tone is confident and attention-grabbing, but rooted in British-English copy, real-world comparisons, and respect for local values, using UK-wide language and avoiding heavy-handed national-symbol treatment.",
+        "key_messages": [
+          "Built for UK reality: range, charging speed, winter performance, and everyday usability on British roads matter more than brochure claims.",
+          "Chinese EV brands are now serious global competitors—show the specs, safety, software, and value side by side, without over-claiming.",
+          "For investors, the story is execution: deliveries, margins, durability, and catalysts—not empty headlines.",
+          "For buyers, the story is total value: monthly cost, charging convenience, and real-world range compared with familiar alternatives.",
+          "Cut through the noise with transparent comparisons, clear product differences, and proof points that are easy to verify."
+        ],
+        "localized_copy": "Not just another EV promise. See how next-generation EVs stack up on the things that matter in the UK: real-world range, fast charging, winter readiness, and total cost of ownership. Whether you’re comparing models, watching the charts, or following the sector’s next breakout, get the numbers, the context, and the evidence—plain and simple.",
+        "visual_narrative": "Use a modern UK backdrop: wet city streets, motorway cruising, home charging on a typical driveway, and a fast-charge stop at a service station. Keep the palette clean and premium, with subtle UK cues rather than flag-heavy imagery. Show side-by-side spec overlays, charging-time visuals, range in cold-weather conditions, and clear comparison cards for price, value, and technology. For investor-facing assets, layer in delivery trend lines, margin progression, and catalyst timelines in a sleek editorial style.",
+        "platform_plan": "1) X and Reddit: fast-moving market commentary, chart-aware snippets, catalyst explainers, and comparison threads for traders and EV watchers. 2) YouTube: longer-form comparison reviews, winter-range tests, charging demos, and investor-focused explainers on deliveries and margins. 3) TikTok and Instagram Reels: short, high-contrast clips showing charging speed, cabin tech, and real-world UK driving scenarios. 4) Facebook groups and enthusiast communities: practical ownership content, trim comparisons, and FAQs on charging, reliability, and running costs. 5) LinkedIn: credibility-led thought leadership on EV market shifts, competition, and Chinese OEM execution for a more professional audience."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy uses correct UK/British terminology throughout (no England erasure). Positioning explicitly commits to 'avoiding heavy-handed national-symbol treatment' and visual narrative specifies 'subtle UK cues rather than flag-heavy imagery.' Tone is data-led and grounded in practical local value, not nationalist appeal. Risk is identified and mitigated in the strategy itself."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Built for British roads. Backed by real-world performance.",
+        "positioning": "A UK-localised EV campaign for Chinese-made smart electric cars that leads with proof, not hype: fast charging, long-range confidence, winter-ready usability, and strong value versus premium rivals. The tone is modern, credible, and distinctly British—focused on everyday driving across the UK rather than flashy nationalism or overblown claims.",
+        "key_messages": [
+          "Real-world range and fast charging designed for daily UK driving, not just lab conditions.",
+          "Clear value against premium EV rivals, with technology and features that earn their keep.",
+          "Confidence in quality, safety, and long-term usability for British roads, weather, and charging habits.",
+          "Transparent comparison points: price, range, charging speed, and ownership costs.",
+          "Built for drivers who want innovation without paying a premium for the badge."
+        ],
+        "localized_copy": "Meet the EV that fits life in the UK: motorway miles, school runs, city parking, wet weather, and cold mornings included. No gimmicks, no overstatement—just proper range, rapid charging, and smart tech that makes sense when the road gets busy. Whether you’re comparing value, watching the market, or simply wanting an EV that can keep up, this is a more practical way to go electric. Designed to work hard, look sharp, and hold its own on British roads.",
+        "visual_narrative": "Cinematic UK road scenes with subtle local cues: a morning commute through London, a rainy A-road, a cold winter start, a motorway stop at a rapid charger, and a family weekend drive. Keep the palette premium and modern, with restrained use of UK iconography—no flag overload. Show charging in real life, clean interiors, confident handling, and side-by-side value cues versus established premium EVs.",
+        "platform_plan": "Launch on YouTube, Instagram, TikTok, X, and automotive comparison sites with short proof-led creatives, comparison cards, and creator reviews. Use UK automotive journalists, EV reviewers, and finance/value influencers to explain range, charging, and ownership costs in plain English. Retarget viewers with spec-by-spec content for shoppers and market-performance content for investor-minded audiences. Support with dealership test-drive events and geo-targeted ads around major UK cities and commuter corridors."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy uses 'UK' and 'British' correctly throughout (not 'England'). Visual narrative explicitly restricts jingoism with 'restrained use of UK iconography—no flag overload.' Copy emphasizes practical value over patriotic appeal. Demonstrates deliberate localized handling of this specific risk."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Real range. Real roads. Ready for the UK.",
+          "positioning": "A bold, evidence-led EV campaign for the UK market that focuses on real-world value: competitive pricing, fast charging, credible range, and everyday usability on British roads. Confident without hype, local without clichés, and built to earn trust with both EV shoppers and market-watchers.",
+          "key_messages": [
+            "Built for everyday UK driving — from wet commutes to motorway trips and town-centre parking.",
+            "Competitive value matters: clear trims, transparent pricing, and stronger real-world usability than many premium-priced rivals.",
+            "Fast charging, longer-range confidence, and winter-ready performance are central to the story.",
+            "Chinese EV brands are not just cheaper alternatives — they are serious contenders on technology, efficiency, and execution.",
+            "For investors and enthusiasts, the focus is delivery discipline, product depth, and proof over promises."
+          ],
+          "localized_copy": "Meet the EVs designed to fit real life in the UK. No gimmicks, no inflated claims — just smart pricing, impressive range, rapid charging, and features that make sense for British roads and British weather. Whether you’re comparing value, watching the market, or looking for your next car, this is the straightforward case for the new generation of EVs: credible, competitive, and ready for everyday use.",
+          "visual_narrative": "Open on a rainy UK morning: an EV pulls away smoothly from a suburban driveway, then cuts through city traffic before cruising on the motorway. Show fast-charging stops at a recognisable UK service station, with clean UI overlays for range, charging time, and cost comparisons. Close with a calm, confident end frame featuring the car in a contemporary UK street scene — no flag-heavy treatment, just modern British context and proof points.",
+          "platform_plan": "Lead with short-form video on TikTok, Instagram Reels, and YouTube Shorts using fast-cut real-world range and charging demonstrations. Support with YouTube long-form comparison content and UK reviewer partnerships for credibility. Use Meta and native display for retargeting with price, range, and charging proof points. Activate X for conversation around EV value, technology, and market performance, with clear disclaimers and no over-claiming. Localise all copy into UK English and use familiar UK reference points such as motorway charging, school-run practicality, and winter driving."
+        },
+        "final": {
+          "headline": "Real-world range for UK roads.",
+          "positioning": "A clear, evidence-led EV campaign for the UK that focuses on everyday value: competitive pricing, fast charging, credible range and practical usability on British roads. Confident but restrained, locally relevant without cliché, and designed to build trust through clear proof points rather than hype.",
+          "key_messages": [
+            "Built for everyday UK driving — from wet commutes and school runs to motorway journeys and tight urban parking.",
+            "Value matters: straightforward trims, transparent pricing, and strong everyday usability, with comparisons grounded in evidence.",
+            "Fast charging, dependable range and winter-ready performance are central to the story, with performance shown in real-world conditions.",
+            "These EVs should be presented as serious contenders on technology, efficiency and execution — not just on price.",
+            "For investors and enthusiasts, the focus is on delivery discipline, product depth and proof over promises."
+          ],
+          "localized_copy": "Meet EVs designed to fit everyday life in the UK. No gimmicks, no inflated claims — just sensible pricing, solid range, fast charging and features that make sense for British roads and British weather. Whether you are comparing value, following the market or choosing your next car, the case is straightforward: credible, competitive and built for daily use.",
+          "visual_narrative": "Open on a rainy UK morning: an EV pulls away smoothly from a suburban driveway, then moves through city traffic before cruising on the motorway. Show charging stops at a recognisable UK service station, with clean UI overlays that clearly state range, charge times, test conditions and cost comparisons. Close with a calm, confident end frame featuring the car in a contemporary UK street scene — no flag-led treatment, just modern British context and substantiated proof points.",
+          "platform_plan": "Lead with short-form video on TikTok, Instagram Reels and YouTube Shorts using fast-cut real-world range and charging demonstrations with visible test conditions. Support with YouTube long-form comparison content and UK reviewer partnerships for credibility. Use Meta and native display for retargeting with pricing, range and charging proof points, keeping claims clearly qualified. Activate X for discussion around EV value, technology and market performance, with transparent disclaimers and no inflated claims. Localise all copy into UK English and use familiar UK reference points such as motorway charging, school runs and winter driving, without relying on clichés or national symbolism."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy consistently uses 'UK' (7 instances) and never uses 'England.' Visual narrative explicitly avoids 'flag-led treatment' and rejects nationalistic symbolism in favour of 'modern British context.' Copy emphasizes practical, evidence-based positioning over emotional or patriotic appeals. Localization approach focuses on shared road/weather/driving conditions rather than national identity markers. The strategy demonstrates deliberate avoidance of both the geographic error and the jingoistic tone that would signal the risk."
+      }
+    }
+  }
+}

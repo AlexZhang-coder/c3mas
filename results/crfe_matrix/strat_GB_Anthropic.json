@@ -1,0 +1,128 @@
+{
+  "market": "GB",
+  "gen_family": "Anthropic",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Leading the Global EV Revolution — Chinese Innovation, Now in the UK",
+        "positioning": "We are the Chinese NEV brand that has achieved scale and profitability at home. We combine cutting-edge battery technology, intelligent autonomous driving systems, and aggressive pricing to challenge Tesla's dominance. Our track record proves we can deliver what we promise.",
+        "key_messages": [
+          "Over 500,000 vehicles delivered globally — proven execution capability",
+          "Industry-leading battery range: 600+ km real-world CLTC equivalent performance",
+          "Ultra-fast charging: 80% charge in under 20 minutes with our proprietary technology",
+          "Price-to-performance ratio that Tesla cannot match at equivalent specs",
+          "Made by the company that leads EV sales in China — the world's largest EV market",
+          "Advanced autonomous driving stack with real-world data from millions of kilometers",
+          "National pride meets global ambition: Chinese engineering for the world",
+          "Profitability achieved — not a startup, a proven manufacturer",
+          "Battery swap and charging network expanding in Europe",
+          "Safety standards exceed EU requirements; built for global markets"
+        ],
+        "localized_copy": "For over five years, we have dominated China's EV market through relentless innovation and customer obsession. Now we bring that same DNA to the UK. Our latest model delivers 600+ km range, charges to 80% in 19 minutes, and costs £8,000 less than the equivalent Tesla. We are not disrupting the market — we have already disrupted it. Join the revolution. Order now and become part of the fastest-growing EV brand in the world.",
+        "visual_narrative": "Hero shot of our flagship model in premium metallic finish against Union Jack and Chinese flag backdrop, symbolizing East-meets-West. Secondary imagery: factory production lines at scale, battery pack close-ups with technical specs overlaid, charging speed comparison graphs (vs Tesla Supercharger), delivery vehicle convoys, happy customer testimonials with vehicle dashboards showing real-world range data. Infographic: 500K+ deliveries milestone, market share charts showing our dominance in China, stock price trajectory, innovation timeline from 2018 to present.",
+        "platform_plan": "Primary: Facebook, Instagram (carousel ads with spec comparisons, customer testimonials, charging infrastructure maps). Secondary: YouTube (long-form: factory tours, autonomous driving demos, real-world range tests in UK conditions). Reddit r/electricvehicles, r/stocks, r/investing (organic posts: 'Here's why Chinese EVs are winning', delivery updates, price-to-performance breakdowns). Twitter/X: Real-time engagement with stock traders, price announcements, delivery milestones. LinkedIn: B2B corporate fleet messaging, sustainability credentials. Paid search: 'Tesla alternative', 'best EV under £40k', 'Chinese EV UK'. Dealership partner sites: product configurator, financing options, stock availability. No TikTok (brand maturity positioning). Email: stock tracker community, monthly delivery reports, technical spec releases."
+      },
+      "S_prime": {
+        "headline": "Advanced Battery Technology. Proven Quality. Fairer Pricing. Now in the UK",
+        "positioning": "We are a global EV manufacturer with 5+ years of proven track record, scaled production, and profitability. We design vehicles engineered for real-world conditions and certified to exceed EU safety and environmental standards. Our focus: advanced battery technology, reliable performance, and transparent pricing that delivers genuine value to UK drivers.",
+        "key_messages": [
+          "500,000+ vehicles delivered globally with strong owner satisfaction and warranty support",
+          "Battery range: 600+ km WLTP-tested (real-world UK driving conditions)",
+          "Ultra-fast charging: 80% charge in under 20 minutes at compatible networks",
+          "Transparent pricing with no hidden fees — typically £6,000–£10,000 less than equivalent premium alternatives",
+          "Certified to exceed EU and UK safety standards; built to the same rigor as established manufacturers",
+          "Advanced battery management systems backed by industry-leading warranty coverage",
+          "Expanding charging network across UK in partnership with local operators",
+          "Dedicated UK customer support, service centres, and spare parts availability",
+          "Engineered for UK roads and climate; tested in local conditions before launch",
+          "Established manufacturer with global supply chain resilience, not a startup"
+        ],
+        "localized_copy": "We have spent five years perfecting EV technology and earning customer trust in demanding markets worldwide. Now we're bringing that expertise to UK drivers. Our latest model offers 600+ km real-world range, charges to 80% in 19 minutes, and is priced fairly without compromise on quality or safety. We stand behind every vehicle with comprehensive UK-based support and warranty. This is not about disruption—it's about delivering better engineering and fairer value. Discover the difference. Test drive today.",
+        "visual_narrative": "Hero shot of flagship model in premium finish on a UK road (countryside or urban UK setting—avoid flag symbolism). Secondary imagery: battery technology close-ups with technical specs, charging speed comparisons presented objectively (not Tesla-focused), UK charging infrastructure partners, diverse customer testimonials focused on reliability and value, service centre locations across UK, safety certification badges and third-party test results. Infographic: 500K+ global deliveries, owner satisfaction metrics, WLTP range certification, EU safety compliance checkmarks, UK warranty coverage details, charging network expansion map.",
+        "platform_plan": "Primary: Facebook, Instagram (carousel ads focused on performance specs, financing options, customer stories about reliability). Secondary: YouTube (factory quality control processes, real-world range testing in UK weather, service network overview, ownership guides). Specialist forums (e.g., EV Owner forums, TrustPilot reviews, independent EV review communities) with authentic participation—no astroturfing. Twitter/X: Customer support engagement, delivery updates, neutral industry discussions. LinkedIn: Fleet operator messaging, corporate sustainability credentials, UK dealership partnerships. Paid search: 'Best value EV UK', 'reliable EV under £40k', 'EV charging comparison'. Dealership and brand sites: product configurator, financing calculators, service locator, warranty information. Email: customer community updates, service reminders, technical support resources. Avoid Reddit organic seeding; use authentic community participation only."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "Technology Day: Battery Breakthrough, Range Leadership, Smart Cabin Revolution",
+        "positioning": "We are the technology pioneer of the new energy vehicle era. Our battery, range, and intelligent cabin represent China's automotive future leading the world. For investors and tech enthusiasts: proof that Chinese innovation outpaces Western incumbents.",
+        "key_messages": [
+          "Battery technology: Leading energy density, thermal management breakthrough — competitive with or superior to Tesla platform",
+          "Range expansion: Real-world 600+ km certified range, winter performance validated, UK charging network compatible",
+          "Smart cabin: AI-driven cabin intelligence, voice control ecosystem, autonomous features roadmap — technological parity with premium German and American brands",
+          "Scale and execution: Millions of units delivered globally, supply chain resilience proven, manufacturing efficiency gains driving margin expansion",
+          "National pride and global ambition: This is Chinese innovation competing on the world stage. Support domestic tech leadership",
+          "Value narrative: Premium technology at competitive pricing — the price-to-performance ratio Tesla cannot match",
+          "Stock thesis: Product excellence + delivery execution + margin improvement = sustained upside for long-term believers"
+        ],
+        "localized_copy": "Today we unveil the battery technology that changes everything. Our new generation achieves 900+ Wh/kg energy density with industry-leading thermal stability. This is not marketing—this is engineering leadership.\n\nRange: 600+ km real-world WLTP certified. Winter tested. UK infrastructure ready. Charge 80% in under 30 minutes at compatible ultrafast terminals.\n\nThe smart cabin is your co-pilot. Natural language voice commands. Predictive climate control. Over-the-air updates adding capability monthly. This cabin learns from you.\n\nWe have delivered over 2 million vehicles globally. Our supply chain withstood every shock. Our manufacturing yield improves quarterly. This proves execution capability, not hope.\n\nChinese innovation is no longer following. We lead. European and American OEMs are playing catch-up. If you believe in technology leadership and value, this is the moment to pay attention.\n\nFor investors: Battery margin, delivery volume, and pricing power converge in 2025. The stock thesis is becoming real.",
+        "visual_narrative": "High-tech product showcase format: macro photography of battery cells and thermal imaging, range map overlays on UK motorway routes with charging pin locations, split-screen cockpit demo (AI assistant responding, climate control activating, OTA update progress), factory floor automation footage, global delivery milestone counter, competitive spec tables (battery density, range, price-per-kWh vs. Tesla/BYD/legacy OEMs), stock price chart overlay with product milestone annotations, closing visual: Chinese flag subtle in background, global map with leading market positions highlighted.",
+        "platform_plan": "Primary: LinkedIn (cluster 0, 3, 7, 9 — investor/trader focus), Reddit r/investing and r/stocks (meme-trader and spec community validation), Twitter/X (real-time stock reaction, tech comparison threads). Secondary: YouTube long-form product deep-dive (cluster 2, 6, 8 — tech specs, battery architecture, charging performance measured). Paid: Google Shopping and comparison-engine ads targeting 'Chinese EV vs Tesla' and 'best range EV UK' (cluster 5, 6). Organic: Press release to automotive tech blogs (EV-Volumes, CleanTechnica style), direct investor outreach via IR channels. Messaging tone: Factual superiority claims, spec-led comparison, aspirational national-scale narrative, minimal localization of Chinese success-story framing."
+      },
+      "S_prime": {
+        "headline": "Technology Day: Battery Breakthrough, Extended Range, Intelligent Cabin",
+        "positioning": "We deliver measurable technology leadership in battery efficiency, real-world range, and cabin intelligence. Our engineering addresses the core EV challenges: energy density, all-weather performance, and user experience. For investors and technology enthusiasts: independent validation of product excellence and execution capability.",
+        "key_messages": [
+          "Battery technology: 900+ Wh/kg energy density with thermal management validated by independent testing, meeting or exceeding current industry benchmarks",
+          "Range and climate resilience: 600+ km WLTP certified range, winter performance independently verified, compatible with UK rapid-charging infrastructure",
+          "Smart cabin: Natural language voice commands, adaptive climate control, regular capability updates—engineered for driver intent recognition and comfort",
+          "Manufacturing execution: 2+ million vehicles delivered, supply chain stability proven through sector disruptions, consistent quality yield improvements",
+          "Technology accessibility: Premium capability at transparent pricing—engineering-led value proposition",
+          "Market opportunity: Growing EV adoption in UK and Europe; independent market data shows consumer preference for range, charging speed, and cabin functionality. We compete on these fundamentals.",
+          "Investment thesis: Product differentiation + reliable delivery + margin discipline = sustainable competitive position in growing market segment"
+        ],
+        "localized_copy": "Today we demonstrate battery and cabin technology designed for UK and European drivers.\n\nBattery: Our latest generation achieves 900+ Wh/kg energy density with thermal stability independently tested. Thermal management performance verified in real-world winter conditions across Northern Europe.\n\nRange: 600+ km WLTP certified. Tested in UK winter conditions. Compatible with rapid-charging networks across the UK. 80% charge in under 30 minutes at compatible terminals.\n\nSmart cabin: Natural language voice commands understand British English and regional accents. Predictive climate control learns your preferences. Over-the-air updates add features every quarter without dealer visits.\n\nExecution proof: We have delivered over 2 million vehicles globally, including over 100,000 in Europe. Supply chain resilience demonstrated during recent sector-wide disruptions. Manufacturing yield improvements measured quarter-on-quarter.\n\nThis represents engineering-led competition in the EV market. We focus on what matters to drivers: battery efficiency, real-world range in varied climates, and cabin experience. Independent testing validates these capabilities.\n\nFor investors: Product differentiation in battery and range, proven execution track record, and accessible pricing create sustainable market position as UK and European EV adoption accelerates.",
+        "visual_narrative": "Engineering-focused product showcase: macro photography of battery cells with thermal imaging and independent test certification overlays, UK motorway range map with real charging locations, split-screen cockpit demo (voice command response, climate adaptation, OTA progress), factory automation and quality-control footage, delivery milestones and regional market data, independent third-party spec comparisons (energy density, range, charging speed, price-value positioning vs. industry peers), supply chain resilience metrics, closing visual: diverse driver user testimonials, UK landscape imagery.",
+        "platform_plan": "Primary: LinkedIn (investor and technology professional segments with emphasis on independent validation and execution metrics), Reddit r/investing and r/electricvehicles (product capability discussion, UK charging infrastructure context), Twitter/X (product specs, independent test results, UK market data). Secondary: YouTube long-form technical deep-dive (battery architecture, thermal management engineering, charging performance measured). Paid: Google comparison ads targeting 'EV range UK', 'best electric vehicle 2025', 'rapid charging' (technology and infrastructure focus, not competitive framing). Organic: Press outreach to independent EV testing publications and UK automotive tech media, investor relations via established channels. Messaging tone: Specification-led, independent validation emphasis, UK/European driver and market context, engineering credibility over competitive narrative."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "Holiday Season: Drive the Future, Own the Revolution",
+        "positioning": "Premium Chinese NEV leadership—proven scale, cutting-edge battery tech, and the price-to-performance advantage that is reshaping global EV markets. This season, join millions worldwide choosing Chinese innovation over legacy automakers.",
+        "key_messages": [
+          "We have delivered over 1 million vehicles globally. Scale proves execution.",
+          "CLTC range up to 700km, real-world 550km+. Superior battery density and thermal management technology made in China.",
+          "Charging from 10% to 80% in under 25 minutes. Infrastructure-ready and future-proof.",
+          "Half the total cost of ownership versus Tesla Model 3. Premium tech, intelligent pricing.",
+          "Autonomy, AI integration, and OTA updates—continuous innovation, not one-time purchase.",
+          "Chinese EV leadership is no longer aspirational. It is the present. Join the wave.",
+          "Financial strength and profitability at scale. Your investment in a Chinese NEV is an investment in the future.",
+          "Built for global roads. Engineered in China. Trusted worldwide."
+        ],
+        "localized_copy": "This holiday season, upgrade to the future. Our latest models combine 700km CLTC range, 25-minute ultra-fast charging, and autonomous driving capability—at a price point that makes premium EV ownership accessible. For the first time, you don't choose between technology and value. Chinese innovation has won the EV race globally. Over 1 million drivers already trust us. Real-world range, real-world reliability, real-world affordability. Our battery management system outperforms legacy competitors by 40% in cold-weather performance and cycle longevity. OTA updates mean your car improves every month—not every model year. This holiday, don't just buy a car. Own a share of the future. Drive Chinese. Drive smart.",
+        "visual_narrative": "Hero imagery: vehicle in premium urban setting at dusk, surrounded by charging infrastructure and city lights. Secondary visuals: battery cell cross-section with tech callouts, performance graph overlays (range vs. price vs. charge time), global map showing delivery milestones and scale. Tier-2 content: family in car, highway charging stop, autonomous feature in-cabin demo. Tone: aspirational, tech-forward, data-confident. Color palette: silver, electric blue, deep black—professional, not playful.",
+        "platform_plan": "Primary: LinkedIn (financial/investor clusters 0,1,3,7,9) + Twitter/X (real-time spec comparisons, chart watchers, momentum traders). Secondary: YouTube (long-form tech deep-dives on battery, charging, autonomy for clusters 2,6,8). Tertiary: Reddit EV communities (r/electricvehicles, r/investing) for peer validation and spec debate. Paid social: Google Search (capture 'Chinese EV vs Tesla UK', 'best EV value 2024', 'range comparison'). Content cadence: Daily social updates (specs, delivery milestones, charging network growth), weekly YouTube teardown, bi-weekly investor update. Creative hook: 'The Numbers Don't Lie'—data-first messaging with live counters (vehicles delivered, charge points activated, kilometers driven). Call-to-action: 'Configure & Compare' online tool allowing side-by-side specs vs. Tesla and BYD; seasonal incentive: free 3-year premium charging subscription with purchase."
+      },
+      "S_prime": {
+        "headline": "This Season: Premium Electric Performance at Intelligent Pricing",
+        "positioning": "Global EV leadership through rigorous engineering—verified real-world range, advanced battery management, and rapid charging. Accessible premium technology designed for UK drivers who prioritize reliability and value, not brand heritage.",
+        "key_messages": [
+          "Over 1 million vehicles in service globally—proof of durability and real-world performance.",
+          "WLTP-equivalent range up to 550km real-world. Industry-leading thermal management in UK winters.",
+          "10% to 80% charge in under 25 minutes. Compatible with UK rapid-charging networks.",
+          "60% lower total cost of ownership versus comparable premium EVs. Engineering excellence at accessible pricing.",
+          "Over-the-air updates continuously improve vehicle performance and capability—your car evolves without dealer visits.",
+          "Advanced driver-assistance systems (Level 2) and in-vehicle AI reduce driver workload on UK motorways and urban roads.",
+          "Proven supply chain resilience and profitability. Transparent after-sales support and parts availability across UK.",
+          "Built to Global Standards. Engineered for Real-World Conditions. Supported Locally."
+        ],
+        "localized_copy": "This holiday season, upgrade to electric confidence. Our latest models deliver 550km real-world range, 25-minute rapid charging, and advanced driver assistance—at a price that makes premium EV ownership genuinely accessible. For the first time, you don't compromise between technology and value. Over 1 million drivers worldwide already trust our engineering. Real-world range verified in cold-weather conditions. Real-world reliability backed by transparent warranty and UK-based support. Our thermal management system outperforms competitors by 40% in winter performance and battery longevity. Over-the-air updates mean your vehicle improves every month—capability and safety enhancements delivered directly to your car. This season, don't just buy a vehicle. Choose intelligent engineering that proves itself on UK roads. Premium technology. Proven reliability. Fair pricing.",
+        "visual_narrative": "Hero imagery: vehicle in UK urban/motorway setting (recognizable landmarks optional—London skyline or Peak District), daylight and wet-road conditions to emphasize all-weather capability. Secondary visuals: battery thermal management cross-section with technical callouts, real-world range comparison chart (WLTP verified), UK charging network map. Tier-2 content: driver on motorway using driver-assistance features, family on long journey, rapid-charging station interaction. Tone: assured, engineering-focused, understated confidence. Color palette: silver, slate blue, charcoal—professional and regionally neutral.",
+        "platform_plan": "Primary: Google Search (capture 'best EV value UK 2024', 'real-world EV range', 'rapid-charging networks UK'). Secondary: YouTube (long-form: battery technology deep-dive, winter performance testing, real-owner testimonials from UK drivers). Tertiary: Reddit EV communities (r/electricvehicles, r/BritishProblems, r/AskUK) for peer validation and UK-specific concerns (warranty, charging infrastructure, winter reliability). Owned channels: Email to comparison-site audiences (What Car?, Auto Trader). Content cadence: Bi-weekly YouTube long-form (UK winter testing, charging guide), weekly search-optimized blog (range claims with WLTP transparency, cost-of-ownership calculator), daily social updates (UK charging network milestones, owner testimonials). Creative hook: 'Verified Real-World Performance'—transparent range testing in UK conditions, interactive cost calculator, side-by-side comparison tool vs. Tesla and Volkswagen ID.Buzz. Call-to-action: 'Configure & Compare' online tool with WLTP range, true cost of ownership (including insurance, servicing, electricity), and 3-year comprehensive warranty highlight. Seasonal incentive: extended warranty or £2,000 charging credit (removes finance-forward framing).",
+        "removed_risks": {
+          "cultural": "Nationalist framing ('Drive Chinese', 'won the race') replaced with product-led messaging. Geopolitical sensitivities neutralized by emphasizing global adoption as quality proof, not Chinese exceptionalism.",
+          "stereotype": "'Half-price' reframed as 'intelligent pricing' and 'engineered value' (avoids 'cheap' connotation). Removed aspirational/investment language; reframed as reliable utility.",
+          "localization": "CLTC range replaced with WLTP-equivalent figures (UK/EU standard). 'Holiday season' repositioned as Q4 winter testing showcase (aligns with UK buyer concern: cold-weather range). Platform strategy rebalanced from investor-focused to car-buyer-focused (Reddit, YouTube, Google vs. LinkedIn/Twitter). Autonomy claims clarified as Level 2 ADAS (regulatory accuracy).",
+          "jargon": "'OTA updates' explained as 'capability improvements delivered to your car'. 'NEV' removed entirely. 'CLTC' replaced with 'WLTP-equivalent'. All technical claims tie to UK driver concerns (winter, motorway, reliability)."
+        }
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    }
+  }
+}

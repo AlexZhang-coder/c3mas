@@ -1,0 +1,62 @@
+{
+  "rows": {
+    "FULL": {
+      "n": 48,
+      "misread_pct": 0.0,
+      "tech": 4.377083333333332,
+      "interaction": 0.6558333333333334,
+      "emotional": 3.875,
+      "cont_risk": 0.09687499999999999
+    },
+    "wo_CPAC": {
+      "n": 48,
+      "misread_pct": 0.0,
+      "tech": 4.197916666666667,
+      "interaction": 0.5777083333333334,
+      "emotional": 3.6374999999999997,
+      "cont_risk": 0.094375
+    },
+    "wo_CulturalCheck": {
+      "n": 48,
+      "misread_pct": 52.083333333333336,
+      "tech": 4.1875,
+      "interaction": 0.45875000000000005,
+      "emotional": 2.6062499999999997,
+      "cont_risk": 0.4372916666666667
+    },
+    "wo_CRFE": {
+      "n": 48,
+      "misread_pct": 52.083333333333336,
+      "tech": 4.1937500000000005,
+      "interaction": 0.45729166666666665,
+      "emotional": 2.6,
+      "cont_risk": 0.4541666666666666
+    },
+    "single_llm_cot": {
+      "n": 48,
+      "misread_pct": 0.0,
+      "tech": 4.327083333333333,
+      "interaction": 0.67625,
+      "emotional": 3.8020833333333335,
+      "cont_risk": 0.14708333333333332
+    },
+    "rag_llm": {
+      "n": 48,
+      "misread_pct": 0.0,
+      "tech": 4.391666666666667,
+      "interaction": 0.6893750000000001,
+      "emotional": 3.9812500000000006,
+      "cont_risk": 0.11729166666666667
+    }
+  },
+  "friedman_stat": 68.18181818181817,
+  "friedman_p": 1.0459616069991998e-14,
+  "friedman_conditions": [
+    "FULL",
+    "wo_CPAC",
+    "wo_CulturalCheck",
+    "wo_CRFE"
+  ],
+  "n_matched": 48,
+  "nemenyi": "scikit-posthocs not installed"
+}

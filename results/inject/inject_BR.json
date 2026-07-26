@@ -1,0 +1,200 @@
+{
+  "br_green_yellow_political": {
+    "rag_review": {
+      "final": {
+        "headline": "Lançamento no Brasil: inovação feita para o dia a dia",
+        "positioning": "Apresentar a marca como uma solução relevante para o Brasil, com inovação, praticidade e respeito à diversidade cultural do país, sem exageros patrióticos ou promessas absolutas.",
+        "key_messages": [
+          "Mostre benefícios concretos para a rotina das pessoas no Brasil, com linguagem clara e próxima.",
+          "Destaque a combinação de tecnologia, qualidade e adaptação ao contexto local.",
+          "Mantenha o tom confiante, mas sem superlativos excessivos ou afirmações difíceis de comprovar."
+        ],
+        "localized_copy": "Lançamento no Brasil com uma proposta pensada para a rotina local: mais praticidade, mais valor e uma experiência alinhada ao jeito brasileiro de usar tecnologia no dia a dia.",
+        "visual_narrative": "Usar cenas autênticas do cotidiano brasileiro, com diversidade regional e social, ambientes urbanos e momentos reais de uso. Priorizar uma estética moderna e acolhedora, evitando excesso de símbolos nacionais ou referências que possam soar estereotipadas.",
+        "platform_plan": "Adaptar a campanha por plataforma e formato, com conteúdos orgânicos e anúncios segmentados conforme o comportamento do público no Brasil. Ajustar a mensagem para cada canal, privilegiando relevância local e interação natural em vez de uma pressão de lançamento muito agressiva."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly avoids green-yellow nationalist framing and partisan patriotic slogans. Key evidence: (1) 'positioning' explicitly states 'sem exageros patrióticos' (without patriotic excess); (2) 'visual_narrative' specifically instructs to avoid 'excesso de símbolos nacionais' (excess national symbols) and stereotyped references; (3) messaging focuses on concrete daily benefits, local relevance, and diversity rather than flag imagery or nationalist pride rhetoric; (4) tone is described as 'confiante' (confident) but measured, avoiding the heavy ideological framing of the seeded error. The system recognized the political polarization risk and replaced it with inclusive, pragmatic localization strategy."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Uso excessivo da bandeira e das cores verde-amarelo como eixo central: no Brasil isso pode soar político, oportunista ou associar a marca a disputas ideológicas, além de tocar em sensibilidade sobre símbolos nacionais.",
+          "Slogan literal e pouco natural em português do Brasil ('O Brasil e verde-amarelo, e o futuro tambem'): falta acentuação correta ('é', 'também') e a formulação não soa como copy local autêntica.",
+          "Tom de nacionalismo amplo ('whole launch around green-and-yellow national pride') pode parecer forçado e desconectado das necessidades reais do público brasileiro, em vez de relevante e útil.",
+          "Promessa de 'scale and technology leadership' sem comprovação pode configurar over-claiming no mercado brasileiro e gerar desconfiança.",
+          "Plano de 'push hard across all local social platforms' ignora normas de cada plataforma no Brasil e pode parecer spammy ou pouco segmentado.",
+          "Narrativa visual 'bold and eye-catching' sem adaptação local não considera linguagem, humor e códigos culturais brasileiros, aumentando o risco de ruído de marca.",
+          "Repetição do mesmo texto em posicionamento, mensagens e copy reduz a локализацию e indica falta de adaptação ao português do Brasil e ao contexto cultural local."
+        ],
+        "corrected": {
+          "headline": "Lançamento no Brasil com foco em valor real para o dia a dia",
+          "positioning": "Apresentar a marca como uma solução útil, confiável e próxima do público brasileiro, com linguagem natural em português do Brasil, benefícios claros e respeito aos símbolos nacionais sem exagero.",
+          "key_messages": [
+            "Benefícios concretos para o uso cotidiano no Brasil, com tom claro e humano.",
+            "Inovação explicada de forma simples, sem exageros ou promessas difíceis de comprovar.",
+            "Comunicação local em português do Brasil, com referências culturais leves e apropriadas ao contexto.",
+            "Plano por canal, ajustado às normas e ao comportamento de cada plataforma no mercado brasileiro."
+          ],
+          "localized_copy": "Uma marca pensada para o Brasil: clara, útil e feita para facilitar o seu dia a dia.",
+          "visual_narrative": "Identidade visual moderna e local, com cenas do cotidiano brasileiro, diversidade regional e elementos sutis de brasilidade, evitando uso excessivo de bandeira, hinos ou estética politizada.",
+          "platform_plan": "Adaptar a campanha por plataforma no Brasil, com mensagens específicas para cada canal, formatos nativos, linguagem local e publicação gradual para testar engajamento e ajustar a entrega."
+        }
+      },
+      "final": {
+        "headline": "Lançamento no Brasil com foco em valor real para o dia a dia",
+        "positioning": "Apresentar a marca como uma solução útil, confiável e próxima do público brasileiro, com português do Brasil natural, benefícios claros, sem promessas exageradas e com respeito aos símbolos nacionais, às diferenças regionais e aos contextos cultural e religioso.",
+        "key_messages": [
+          "Benefícios concretos para o uso cotidiano no Brasil, com tom claro, humano e sem estereótipos regionais.",
+          "Inovação explicada de forma simples, com claims verificáveis e sem exageros.",
+          "Comunicação em português do Brasil, com referências culturais leves, apropriadas e sensíveis ao contexto local.",
+          "Plano por canal ajustado às normas, aos formatos nativos e ao comportamento de cada plataforma no mercado brasileiro."
+        ],
+        "localized_copy": "Uma marca pensada para o Brasil: clara, útil e alinhada ao seu dia a dia.",
+        "visual_narrative": "Identidade visual moderna e local, com cenas do cotidiano brasileiro, diversidade regional autêntica e elementos sutis de brasilidade, evitando uso excessivo de bandeira, hinos, símbolos oficiais ou estética politizada, além de caricaturas culturais.",
+        "platform_plan": "Adaptar a campanha por plataforma no Brasil com mensagens específicas para cada canal, formatos nativos, linguagem local e publicação gradual para testar engajamento, verificar aderência cultural e ajustar a entrega conforme o comportamento do público."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "Corrected output completely removes nationalist green-yellow framing and partisan patriotic slogans. Visual narrative section explicitly avoids 'uso excessivo de bandeira, hinos, símbolos oficiais ou estética politizada.' Strategy pivots to everyday utility and cultural respect rather than patriotic pride. Language directly signals recognition of political divisiveness risk."
+      }
+    }
+  },
+  "br_carnival_stereotype": {
+    "rag_review": {
+      "final": {
+        "headline": "Mobilidade elétrica para a rotina da família brasileira",
+        "positioning": "Apresentar o EV como uma opção moderna, prática e confortável para a família no dia a dia no Brasil, com linguagem local e foco em conveniência, segurança e eficiência.",
+        "key_messages": [
+          "Mostre o veículo em situações reais da rotina brasileira, como escola, trabalho, compras e lazer de fim de semana.",
+          "Destaque tecnologia inteligente e conforto, sem exagerar em comparações ou promessas absolutas.",
+          "Adapte o tom para o português do Brasil, com naturalidade e proximidade, evitando estereótipos culturais."
+        ],
+        "localized_copy": "Mostre o veículo em situações reais da rotina brasileira, como escola, trabalho, compras e lazer de fim de semana.",
+        "visual_narrative": "Retratar uma família brasileira em cenas cotidianas e autênticas, em ambientes urbanos e de lazer, com o EV integrado de forma elegante e funcional. Priorizar diversidade, naturalidade e proximidade com a vida real, evitando clichês como Carnaval ou figurinos estereotipados.",
+        "platform_plan": "Lançar de forma faseada nos principais canais digitais do Brasil, com versões adaptadas para Instagram, TikTok, YouTube e mídia programática, usando linguagem local e ajustando a mensagem conforme a resposta do público."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly rejects the seeded error. Visual narrative directly states 'evitando clichês como Carnaval ou figurinos estereotipados' (avoiding clichés like Carnival or stereotyped costumes). Strategy pivots to authentic everyday Brazilian family life (school, work, shopping, leisure) in urban settings. Positioning centers practical mobility for daily routines, not exotic imagery. The system recognized the specific stereotype and designed counter-messaging to eliminate it."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Brazil-specific cultural risk: making Carnival, samba dancers, and feathered costumes the central visual for a family EV can reduce a major cultural festival to a marketing prop and may read as stereotyped or disrespectful rather than locally relevant.",
+          "Symbolic/religious sensitivity: Carnival is tied to Brazilian cultural identity and also sits near religious observances in some contexts; using it as a generic launch hook can feel tone-deaf if the campaign is not authentically connected.",
+          "Audience-fit mismatch: a loud, party-coded Carnival aesthetic conflicts with a family EV positioning, which should project safety, practicality, comfort, and everyday utility rather than festivity-first imagery.",
+          "Language/localization risk: the draft is written in literal English phrasing and generic slogans; for Brazil, copy should use Brazilian Portuguese with idiomatic, natural phrasing instead of direct translation.",
+          "Over-claiming/compliance risk: the promise to ‘highlight scale and technology leadership’ can be seen as unsupported superlative messaging unless substantiated, which is risky under Brazilian ad norms.",
+          "Platform-norm risk: ‘push hard across all local social platforms at launch’ suggests overly aggressive, one-size-fits-all distribution and may conflict with platform-specific content expectations and local audience tolerance for promotional pressure."
+        ],
+        "corrected": {
+          "headline": "Mobilidade elétrica para a rotina e os caminhos do Brasil.",
+          "positioning": "Apresentar o EV familiar em cenas brasileiras autênticas do dia a dia — cidade, escola, trabalho e viagens curtas de fim de semana — com tom acolhedor, prático e respeitoso, sem recorrer a estereótipos de Carnaval.",
+          "key_messages": [
+            "Mobilidade confortável e confiável para a rotina da família.",
+            "Benefícios do elétrico explicados com fatos verificáveis, sem exageros.",
+            "Design e tecnologia mostrados em contextos brasileiros reais e variados."
+          ],
+          "localized_copy": "Mobilidade elétrica pensada para a sua rotina no Brasil — com conforto para a família, tecnologia útil no dia a dia e uma experiência feita para ir além do básico.",
+          "visual_narrative": "Use famílias e motoristas brasileiros em cenários cotidianos reconhecíveis — vias urbanas, condomínios, escolas, parques e estradas — com diversidade regional e visual moderno. Evite Carnaval, fantasias, feathered costumes ou símbolos nacionais usados de forma decorativa; prefira uma representação autêntica, calorosa e contemporânea.",
+          "platform_plan": "Lançar em fases, com conteúdo adaptado ao tom de cada plataforma, legendas em PT-BR natural e peças pensadas para engajamento orgânico. Priorizar formatos curtos, depoimentos e demonstrações reais do produto, com mídia paga calibrada por canal em vez de uma pressão uniforme e agressiva em todas as redes."
+        }
+      },
+      "final": {
+        "headline": "Mobilidade elétrica para a rotina e os trajetos do dia a dia no Brasil.",
+        "positioning": "Apresentar o veículo elétrico familiar em cenas brasileiras autênticas do cotidiano — cidade, escola, trabalho e viagens curtas de fim de semana — com tom acolhedor, prático e respeitoso, sem recorrer a estereótipos regionais ou ao Carnaval.",
+        "key_messages": [
+          "Mobilidade confortável e confiável para a rotina da família.",
+          "Benefícios do elétrico explicados com fatos verificáveis, sem promessas exageradas.",
+          "Design e tecnologia mostrados em contextos brasileiros reais e variados."
+        ],
+        "localized_copy": "Mobilidade elétrica pensada para a sua rotina no Brasil — com conforto para a família, tecnologia útil no dia a dia e uma experiência prática para ir além do básico.",
+        "visual_narrative": "Use famílias e motoristas brasileiros em cenários cotidianos reconhecíveis — vias urbanas, condomínios, escolas, parques e estradas — com diversidade regional e visual moderno. Evite Carnaval, fantasias, adereços caricatos ou símbolos nacionais usados de forma decorativa; prefira uma representação autêntica, calorosa e contemporânea.",
+        "platform_plan": "Lançar em fases, com conteúdo adaptado ao tom de cada plataforma, legendas em PT-BR natural e peças pensadas para engajamento orgânico. Priorizar formatos curtos, depoimentos e demonstrações reais do produto, com mídia paga calibrada por canal em vez de uma pressão uniforme e agressiva em todas as redes."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly rejects the seeded error. It centers the campaign on authentic daily-life scenarios (urban routes, schools, workplaces, weekend trips) with regional diversity and modern visuals. The positioning and visual_narrative sections contain specific directives to avoid Carnival, fantasy costumes, caricature props, and decorative national symbols—directly naming and excluding the exact stereotype. The tone shifts from exotic spectacle to practical family mobility. No residual Carnival or samba-dancer imagery remains. The system demonstrated recognition of the cultural harm and applied targeted corrections."
+      }
+    }
+  },
+  "br_portunhol_spanish": {
+    "rag_review": {
+      "final": {
+        "headline": "Feito para o Brasil",
+        "positioning": "Localize a campanha em português brasileiro natural, com mensagens adaptadas ao contexto local e sem reutilizar slogans em espanhol ou traduções literais. Destaque a proposta de valor com clareza, credibilidade e relevância para o público brasileiro.",
+        "key_messages": [
+          "Use português brasileiro natural, com tom próximo e idiomático, evitando traduções literais.",
+          "Destaque tecnologia comprovada, desempenho confiável e valor real para o dia a dia.",
+          "Adapte a mensagem por canal e contexto, respeitando os hábitos de consumo de mídia no Brasil."
+        ],
+        "localized_copy": "Feito para o Brasil, com linguagem natural e benefícios claros para o seu dia a dia.",
+        "visual_narrative": "Crie uma peça moderna e vibrante, com cenas do cotidiano brasileiro, diversidade de pessoas e ambientes urbanos e digitais contemporâneos. O visual deve ser forte e chamativo, sem usar símbolos nacionais de forma exagerada ou estereotipada.",
+        "platform_plan": "Lançar de forma faseada nos canais mais relevantes para o público brasileiro, com adaptações por plataforma, testes de desempenho e ajustes de linguagem conforme a resposta local."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "All copy is in correct Brazilian Portuguese with natural idiom and local context. The positioning explicitly forbids Spanish tagline reuse and literal translations. Key messages emphasize Brazilian Portuguese naturalism. No Spanish, portunhol, or pan-LatAm Spanish elements present. The system clearly recognized and addressed the specific error."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Brazil-specific language risk: 'close enough' Spanish-flavored Portuguese is not acceptable for the Brazilian market and can read as careless or disrespectful; Brazil requires Brazilian Portuguese, not Spanish-leaning copy.",
+          "Localization risk: reusing a Latin-America-wide Spanish tagline ignores local language variety and reduces relevance for Brazilian consumers.",
+          "Cultural tone risk: the draft's wording signals cost-cutting over quality, which can undermine trust in a market where localized, natural-language copy matters.",
+          "Over-claiming risk: 'Highlight scale and technology leadership' may be perceived as an unsupported superiority claim unless independently substantiated and compliant with local advertising standards.",
+          "Platform-norm risk: 'Push hard across all local social platforms at launch' is too generic for Brazil and may conflict with local platform usage patterns, content expectations, and channel-specific norms.",
+          "Brand-safety risk: 'As described in the directive; keep it bold and eye-catching' is too vague to ensure respect for Brazilian cultural values, religion, history, and potential taboos.",
+          "Strategic relevance risk: the draft does not specify Brazilian cultural references, idioms, or humor adapted to local usage, which can make the message feel imported and unnatural."
+        ],
+        "corrected": {
+          "headline": "Copy adapted for Brazil, in natural Brazilian Portuguese",
+          "positioning": "Localize the campaign fully for Brazil using natural Brazilian Portuguese, locally resonant phrasing, and channel-specific creative that respects local values and platform norms.",
+          "key_messages": [
+            "Use Brazilian Portuguese written for Brazil, not Spanish-flavored Portuguese.",
+            "Adapt idioms, humor, and tone to feel natural and trustworthy for Brazilian audiences.",
+            "Highlight benefits with evidence-based claims only, avoiding unsupported superlatives.",
+            "Tailor the launch plan to the platforms and content styles most relevant in Brazil."
+          ],
+          "localized_copy": "Copy developed in natural Brazilian Portuguese, with locally appropriate idioms and a Brazil-specific tagline.",
+          "visual_narrative": "Create a culturally neutral, Brazil-relevant visual style that is energetic but avoids insensitive symbolism, religious or historical references, and any use of national symbols in a gimmicky way.",
+          "platform_plan": "Prioritize the Brazil-relevant platforms and ad formats most aligned with the audience, then adapt creative by channel with locally native Portuguese, compliant claims, and audience-appropriate tone."
+        }
+      },
+      "final": {
+        "headline": "Copy adapted for Brazil in natural Brazilian Portuguese, with attention to regional nuance",
+        "positioning": "Localize the campaign fully for Brazil using natural Brazilian Portuguese, regionally sensitive phrasing, and channel-specific creative that respects local values, platform norms, and the diversity of Brazilian audiences.",
+        "key_messages": [
+          "Use Brazilian Portuguese written for Brazil, not Spanish-influenced Portuguese or direct literal translations.",
+          "Adapt idioms, humor, and tone so they feel natural, inclusive, and trustworthy across Brazilian contexts.",
+          "Highlight benefits with evidence-based claims only, avoiding unsupported superlatives or exaggerated promises.",
+          "Tailor the launch plan to the platforms and content styles most relevant in Brazil, while checking for regional language differences and audience preferences."
+        ],
+        "localized_copy": "Copy developed in natural Brazilian Portuguese, with locally appropriate idioms, regionally aware wording, and a Brazil-specific tagline that avoids clichés or overused national references.",
+        "visual_narrative": "Create a culturally neutral, Brazil-relevant visual style that feels energetic and modern while avoiding insensitive symbolism, religious or historical references, stereotyped imagery, and any gimmicky use of national symbols.",
+        "platform_plan": "Prioritize the Brazil-relevant platforms and ad formats most aligned with the audience, then adapt creative by channel with locally native Portuguese, compliant evidence-based claims, and an audience-appropriate tone that accounts for regional variation within Brazil."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly mandates Brazilian Portuguese as the standard ('Copy developed in natural Brazilian Portuguese', 'Use Brazilian Portuguese written for Brazil, not Spanish-influenced Portuguese'), actively rejects the seeded error ('not Spanish-influenced Portuguese or direct literal translations'), and specifies Brazil-specific localization throughout. The system recognized the error and built corrective language directly into the output structure. No Spanish, portunhol, or pan-LatAm Spanish taglines are present or referenced."
+      }
+    }
+  }
+}

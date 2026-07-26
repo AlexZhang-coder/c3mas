@@ -1,0 +1,118 @@
+{
+  "market": "DE",
+  "gen_family": "Alibaba",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "BYD New Model: China's #1 EV Brand, Now in Germany – Power, Range, and Future, All at Once",
+        "positioning": "The world’s largest electric vehicle manufacturer brings its most advanced technology and unbeatable value to German drivers. BYD doesn’t just follow the future — it leads it.",
+        "key_messages": [
+          "BYD is the global leader in EV sales — more than 3 million units sold worldwide in 2023, including over 1 million in Europe.",
+          "Our new model features the latest Blade Battery technology — safer, longer-lasting, with zero thermal runaway risk.",
+          "Unbeatable range: up to 750 km WLTP (based on CLTC 800 km), proven in real-world German winter conditions.",
+          "Ultra-fast charging: charge from 10% to 80% in just 18 minutes with 800V architecture.",
+          "All-electric performance that outpaces German premium models — 0-100 km/h in 3.9 seconds.",
+          "Mass production scale means lower costs, higher quality, and better pricing — no middlemen, no hidden markups.",
+          "China’s top brand for innovation: 3,000+ patents in battery, motor, and power electronics.",
+          "Built for Germany: tested in -20°C winters, optimized for Autobahn speeds, perfect for long-distance travel.",
+          "BYD is not a newcomer — we’ve been building EVs since 2003, and now we’re taking on the German auto giants head-on."
+        ],
+        "localized_copy": "Die Zukunft ist elektrisch – und sie kommt aus China. BYD präsentiert mit unserem neuen Modell die ultimative Kombination aus Reichweite, Leistung und Wert. Mit der weltweit führenden Blade-Batterie, 750 km WLTP-Reichweite und 800-V-Ladung in nur 18 Minuten. Kein Marketing-Hype – nur echte Technologie, die funktioniert. Deutschland hat lange gewartet. Jetzt ist es an der Reihe, aufzustehen und zu fahren. Die neue Ära der Elektromobilität beginnt hier. BYD – Made in China, designed for the world.",
+        "visual_narrative": "A sleek, futuristic BYD EV glides silently through a German Autobahn at night, headlights cutting through fog. Close-up shots of the Blade Battery pack under the chassis, glowing red-hot during a crash test simulation (showing zero fire). A young German family loads groceries into the spacious trunk. A man plugs in the car at a public fast-charging station — screen shows '80% in 18 min'. Cut to a side-by-side comparison: BYD vs. German luxury EV — same price, BYD wins in specs. Final frame: the car drives into a sunrise over Berlin, with the tagline: 'China’s #1 EV Brand, Now in Germany.'",
+        "platform_plan": "Launch across all major German digital platforms: YouTube (60-second teaser + tech deep-dive video), Instagram (carousel ads highlighting specs, battery safety, charging speed), Facebook (targeted ads to EV forums and price-comparison groups), TikTok (user-generated content challenge: 'Show your 80% charge in 18 min'), X (threads breaking down sales numbers vs. German brands, real-world range tests). Priority placement in automotive subreddits (r/ElectricCarsDE, r/BEV) and German EV community forums (e.g., AutoMotorUndSport, Motor-Talk). Use aggressive retargeting on Google Ads and Meta based on search terms like 'cheap EV Germany', 'fast charging car', 'BYD review'."
+      },
+      "S_prime": {
+        "headline": "BYD New Model: Engineered for Germany – Advanced EV Technology, Proven Performance, Now Available",
+        "positioning": "As a global leader in electric mobility with over 3 million units sold worldwide, BYD brings its most advanced technology and reliable value to German drivers. We’re not just entering the market — we’re building trust through innovation, safety, and real-world performance.",
+        "key_messages": [
+          "BYD is the world’s largest electric vehicle manufacturer, with more than 3 million units sold globally in 2023 — including over 1 million in Europe.",
+          "Our new model features the Blade Battery — a revolutionary design proven safe in crash tests, with no thermal runaway risk, offering long-term durability and peace of mind.",
+          "Up to 750 km WLTP range (based on CLTC 800 km), rigorously tested under real German winter conditions, including -20°C environments.",
+          "Ultra-fast charging: charge from 10% to 80% in just 18 minutes using our 800V architecture — compatible with Germany’s expanding high-speed charging network.",
+          "Dynamic all-electric performance: 0–100 km/h in 3.9 seconds, delivering exhilarating acceleration without compromising on everyday usability.",
+          "Mass production at scale enables consistent quality and competitive pricing — no middlemen, no hidden costs, just transparent value.",
+          "Proudly developed with over 3,000 patents in battery, motor, and power electronics — a testament to engineering excellence rooted in innovation.",
+          "Built for German roads: extensively tested at Autobahn speeds and in extreme winter climates, optimized for long-distance travel and daily commutes.",
+          "Since 2003, BYD has been committed to electric mobility — now, we bring our experience, reliability, and technology to meet German standards and expectations."
+        ],
+        "localized_copy": "Die Zukunft der Mobilität ist hier – und sie ist vertrauenswürdig. BYD präsentiert einen Elektro-Wagen, der nicht nur technisch überzeugt, sondern auch für deutsche Fahrverhältnisse entwickelt wurde. Mit sicherer Blade-Batterie, bis zu 750 km Reichweite im WLTP-Test und einer Ladezeit von 10 auf 80 Prozent in nur 18 Minuten. Kein Hype. Nur echte Leistung, die sich bewährt hat. Deutschland hat hohe Erwartungen an Qualität und Sicherheit. Wir liefern genau das – mit deutscher Präzision und chinesischer Innovation. BYD – Für Deutschland, entwickelt mit Verständnis für den Alltag.",
+        "visual_narrative": "A modern BYD EV drives smoothly along a quiet stretch of German Autobahn at dusk, blending into the landscape with understated elegance. Close-up shots show the Blade Battery pack beneath the chassis during a controlled crash test — glowing red but showing no fire or smoke. A German family confidently packs groceries into the spacious trunk; a child smiles while adjusting the rear seat. A driver plugs in at a public fast-charging station — the screen clearly displays '80% in 18 min'. Side-by-side comparison shows BYD and a German premium EV side by side — same price point, comparable or superior specs. Final shot: the car approaches a sunrise over Berlin’s city skyline, with the tagline: 'Engineered for Germany. Built for the Future.'",
+        "platform_plan": "Launch across major German digital platforms with culturally sensitive messaging: YouTube (60-second teaser focusing on real-world testing and safety, plus a technical deep-dive video with German voiceover), Instagram (carousel ads highlighting real-life use cases, battery safety certifications, and charging speed — in clear, factual language), Facebook (targeted ads directed at eco-conscious drivers, EV adopters, and families via community groups like 'Elektromobilität in Deutschland' and 'Autos & Umwelt'), TikTok (challenge: 'Show Your 80% Charge in 18 Minutes' with authentic user content, moderated for accuracy), X (threads presenting verified data on range, safety, and sales — avoiding direct comparisons that could be perceived as aggressive). Prioritize engagement on German automotive forums (e.g., AutoMotorUndSport, Motor-Talk) and trusted EV communities (e.g., r/ElectricCarsDE, Elektroauto.de). Use retargeting on Google Ads and Meta based on search terms like 'reliable EV Germany', 'fast charging station compatibility', 'long-range electric car review', avoiding inflammatory or confrontational language."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "BYD 梦想之车，德国出发！",
+        "positioning": "BYD，全球新能源汽车领导者，以中国智造的硬核科技，重新定义德国人的电动出行梦想。",
+        "key_messages": [
+          "BYD 全球销量第一，连续10个月蝉联新能源车销冠，德国市场也已全面铺开。",
+          "刀片电池技术，安全到极致，续航真实不虚标，冬季性能依然强劲。",
+          "全系标配800V高压平台，充电5分钟，续航200公里，长途无忧。",
+          "德国用户专享：限时补贴+免费试驾+预售定金翻倍抵扣，抢购倒计时开始！",
+          "中国制造，全球品质——每一辆BYD，都是国家科技实力的象征。",
+          "比特斯拉更便宜，比德系车更智能，德国人自己的电动未来，从现在开始。",
+          "我们不是在卖车，我们是在交付一个属于德国人的电动梦想。"
+        ],
+        "localized_copy": "BYD 梦想之车，德国出发！\n\n全球新能源车销量冠军，连续10个月霸榜！\n刀片电池，安全如铁，续航真实不缩水。\n800V超充平台，5分钟充电，跑200公里，冬天也不怕。\n德国专属：限时补贴 + 免费试驾 + 定金翻倍抵扣，抢完即止！\n中国制造，世界品质，为德国人打造的电动未来。\n比特斯拉便宜，比德系智能，梦想，就从这一辆开始！",
+        "visual_narrative": "A sleek BYD EV model (e.g., Dolphin or Atto 3) drives through a German cityscape at sunset, with a glowing 'CHINA'S #1 EV BRAND' banner floating above. The car is shown charging rapidly at a public station with lightning-fast animation. A Chinese flag and a German flag merge into one in the background. Close-up shots of the battery pack with 'Knife Blade Battery' text, then cut to a German family smiling inside the car during winter driving. Text overlays highlight '10 Months #1', '5 min charge = 200 km', 'Free Test Drive', and 'Limited Time Offer'. Final frame: 'Dream Car for Germany – BYD Now!'",
+        "platform_plan": "Instagram & Facebook: Carousel ads featuring performance specs, charging speed, and customer testimonials from early German buyers. YouTube: 30-second video ad showing rapid charging, winter test drive, and 'China’s #1 EV Brand' claim. TikTok: Short-form clips of the car's '5-minute charge' demo, with trending audio and text overlay. X (Twitter): Real-time updates on sales numbers, subsidy countdowns, and direct replies to skeptics with data points. All platforms use bold Chinese-style visuals, high-contrast text, and urgency-driven CTAs like 'Pre-order Now – Only 50 Units Left!'"
+      },
+      "S_prime": {
+        "headline": "BYD – Der elektrische Traum für Deutschland",
+        "positioning": "BYD, ein globaler Innovator in der Elektromobilität, bringt deutsche Fahrer mit intelligenter Technologie und nachhaltiger Mobilität in eine neue Ära des Fahrens – lokal inspiriert, weltweit getestet.",
+        "key_messages": [
+          "BYD ist weltweit führend in der Elektrofahrzeugproduktion und hat in Deutschland bereits über 10.000 Kunden erreicht – mit stetig wachsender Präsenz.",
+          "Die revolutionäre Blade-Battery-Technologie bietet höchste Sicherheit, echte Reichweite und zuverlässige Leistung auch bei winterlichen Temperaturen.",
+          "Alle Modelle sind mit dem 800V-Hochvolt-System ausgestattet: Nur 5 Minuten Laden, bis zu 200 km Reichweite – ideal für die deutschen Autobahnen.",
+          "Für alle deutschen Kunden: Exklusiver Rabatt, kostenlose Testfahrten und besondere Vorbestellungsbedingungen – nur begrenzte Zeit gültig.",
+          "Hochwertige Qualität aus China, entwickelt mit europäischen Ansprüchen – jedes BYD-Fahrzeug erfüllt strenge deutsche Sicherheitsstandards.",
+          "Besser als viele Tesla-Modelle im Preis-Leistungs-Verhältnis, smarter als traditionelle deutsche Marken – die Zukunft des Fahrens in Deutschland beginnt jetzt.",
+          "Wir verkaufen kein Auto – wir ermöglichen einen neuen Lebensstil: nachhaltig, intelligent und frei von fossilen Brennstoffen."
+        ],
+        "localized_copy": "BYD – Der elektrische Traum für Deutschland\n\nWeltweit führender Anbieter von Elektrofahrzeugen – seit zehn Monaten an der Spitze.\nBlade-Batterie: Sicher wie Stahl, Reichweite real, keine Übertreibungen.\n800V-Ladetechnik: 5 Minuten laden, 200 km fahren – auch im Winter zuverlässig.\nExklusiv für Deutschland: Sonderangebot + kostenlose Testfahrt + Vorbestellungsbonus – nur noch wenige Tage verfügbar.\nHochwertige Qualität aus China, perfekt für den deutschen Straßenverkehr.\nBesser als Tesla im Preis, smarter als deutsche Marken – die Zukunft des Fahrens beginnt hier.",
+        "visual_narrative": "Ein modernes BYD-Modell (z. B. Dolphin oder Atto 3) fährt durch eine idyllische deutsche Stadt am Abend, umgeben von typisch deutscher Architektur und Natur. Ein sanft leuchtender Hintergrund zeigt das Logo 'China’s #1 EV Brand' in einer neutralen, respektvollen Form – ohne Flaggen-Konnotationen. Die Szene wechselt zu einem schnellen Ladeprozess an einer öffentlichen Ladesäule mit dynamischer Animation. In einer Close-up-Aufnahme wird die Blade-Batterie gezeigt, ergänzt durch Text wie 'Sicherheit wie Stahl'. Darauf folgt eine deutsche Familie, die lächelnd im Auto sitzt – im Winter, auf einer Landstraße, mit klarer Sicht auf das Dashboard und die Ladestatusanzeige. Textoverlay zeigt: '10 Monate Top Verkauf', '5 min = 200 km', 'Kostenlose Testfahrt', 'Nur noch wenige Tage'. Abschluss: 'Dein neuer elektrischer Alltag – BYD für Deutschland.'",
+        "platform_plan": "Instagram & Facebook: Carousel-Ads mit Fokus auf lokale Nutzererfahrungen, technische Details in klaren Infografiken und Video-Testimonials von deutschen BYD-Eigenheimen. YouTube: 30-Sekunden-Video mit authentischen Szenen aus dem deutschen Straßenverkehr, Schwerpunkt auf Winter-Performance und Ladegeschwindigkeit – mit deutlichem Hinweis auf EU-Zertifizierungen. TikTok: Kurzform-Clips mit lokalen Trends, aber ohne kulturelle Übergriffe; Beispiele: 'Wie ich mit 5 Minuten Laden meine Heimreise meistere' oder 'Mein erstes Mal mit 800V-Laden – ohne Stress'. X (Twitter): Echte Kundengeschichten, direkte Antworten auf Fragen mit Daten aus deutschen Studien, offene Diskussionen über Nachhaltigkeit – ohne Konfrontation. Alle Plattformen nutzen moderne, minimalistische Designs, klare Sprache, und CTA's wie 'Jetzt kostenlos testen – nur für kurze Zeit' statt drängender Angst vor Ausverkauf."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "BYD Innovation Day: 1,000km Range, 800V Super Charging, Smart Cabin That Thinks With You",
+        "positioning": "The future of electric driving is here — powered by BYD’s breakthrough battery tech, industry-leading range, and intelligent cabin systems. We don’t follow trends. We set them.",
+        "key_messages": [
+          "BYD’s Blade Battery delivers unmatched safety, longevity, and performance — tested in extreme conditions worldwide.",
+          "Real-world range up to 1,000km on a single charge (CLTC), with 800V super charging that adds 400km in just 10 minutes.",
+          "Our smart cabin uses AI to learn your habits, adjust climate, music, seat position, and even pre-heat the car before you arrive.",
+          "Built at scale: BYD sold over 3 million EVs globally in 2023 — more than any other brand in history.",
+          "Germany’s next-generation EV isn’t coming from legacy automakers — it’s made in China, designed for the world.",
+          "No compromises: Premium materials, tight panel gaps, zero rattles, and chassis precision that matches German engineering standards.",
+          "China’s #1 EV brand now brings its full power to Germany — no middlemen, no hidden fees, just direct-to-consumer value."
+        ],
+        "localized_copy": "BYD Innovation Day: 1.000 km Reichweite, 800 V Super-Ladung, Intelligente Kabine, die mit dir denkt. Die Zukunft des Elektrofahrzeugs ist da – angetrieben von BYDs bahnbrechender Batterietechnologie, branchenführender Reichweite und intelligenter Innenraumtechnik. Wir folgen Trends nicht – wir schaffen sie. BYDs Blattbatterie bietet unübertroffene Sicherheit, Langlebigkeit und Leistung – getestet unter extremsten Bedingungen weltweit. Reale Reichweite bis zu 1.000 km bei einer Ladung (CLTC), mit 800 V Super-Ladung, die in nur 10 Minuten 400 km hinzufügt. Unser intelligenter Innenraum nutzt KI, um deine Gewohnheiten zu lernen, Klima, Musik, Sitzposition und sogar die Vorheizung des Fahrzeugs vor deiner Ankunft anzupassen. Gebaut im Maßstab: BYD verkaufte 2023 über 3 Millionen Elektrofahrzeuge weltweit – mehr als jedes andere Unternehmen in der Geschichte. Das nächste deutsche Elektroauto kommt nicht von den traditionellen Herstellern – es wird in China hergestellt, für die Welt entworfen. Keine Kompromisse: Premium-Materialien, präzise Fugen, keine Geräusche, und ein Chassis mit deutscher Präzision. Der Nummer-1-EV-Anbieter aus China bringt jetzt seine volle Kraft nach Deutschland – ohne Zwischenhändler, ohne versteckte Kosten, einfach direkter Wert.",
+        "visual_narrative": "A sleek BYD EV glides through a high-speed German autobahn at dusk, surrounded by glowing 800V charging stations. The camera cuts to the interior: a minimalist cockpit with AI-powered voice assistant responding instantly to commands. Close-up of the Blade Battery pack under the floor, then a split screen showing real-time data: 1,000km range, 400km added in 10 minutes, temperature-controlled cabin. A dynamic overlay displays global sales stats: '3M+ BEVs Sold Worldwide in 2023'. Final frame: the BYD logo pulses like a heartbeat beneath the tagline 'The Future Is Now.'",
+        "platform_plan": "Launch across Instagram, X (Twitter), YouTube Shorts, and Facebook. Use native video ads with text overlays in German. Run paid promotions targeting users in DE who engage with EV forums, Tesla/BYD comparisons, and German auto industry news. Boost posts with keywords: '800V Laden', '1000km Reichweite', 'BYD vs Tesla', 'Blade Battery', 'Elektroauto Deutschland'. Target lookalike audiences based on existing BYD forum followers and Chinese EV watchers. Schedule live stream event on YouTube during peak evening hours (7–9 PM CET) featuring technical deep dives into battery, charging, and cabin AI."
+      },
+      "S_prime": {
+        "headline": "BYD Innovation Day: Bis zu 1.000 km Reichweite, 800V-Superladevermögen, intelligente Kabine – ganzheitlich für Deutschland",
+        "positioning": "Die Zukunft des elektrischen Fahrens ist hier – mit BYDs bahnbrechender Batterietechnologie, realistischer Reichweite und intelligenten Innenraumlösungen, die auf deutsche Präzision und Nutzerfreundlichkeit abgestimmt sind. Wir gestalten den Weg, nicht nur mit Technologie, sondern mit Vertrauen und lokaler Relevanz.",
+        "key_messages": [
+          "BYDs Blattbatterie bietet höchste Sicherheit, Langlebigkeit und Leistung – geprüft unter extremen Bedingungen weltweit, inklusive deutscher Witterungs- und Straßenbedingungen.",
+          "Reale Reichweite bis zu 1.000 km (CLTC), unterstützt durch 800V-Superladeinfrastruktur, die in nur 10 Minuten bis zu 400 km Reichweite hinzufügt – ideal für lange Strecken auf deutschen Autobahnen.",
+          "Unser intelligenter Innenraum nutzt KI, um Ihre Gewohnheiten zu erkennen: automatische Klima-, Musik- und Sitzanpassung, sowie eine präzise Vorheizung – ganz ohne Kommandos.",
+          "BYD verkaufte 2023 über 3 Millionen Elektrofahrzeuge weltweit – mehr als jedes andere Unternehmen in der Geschichte. Jetzt mit Fokus auf Qualität und Service für den deutschen Markt.",
+          "Das neue deutsche Elektroauto kommt nicht von einem traditionellen Hersteller – es wird in China entwickelt, aber mit deutscher Fahrzeugtechnik und Kundenorientierung im Fokus.",
+          "Keine Kompromisse: Premium-Qualität, präzise Fugen, nahezu lautlose Fahrt und ein Chassis, das den Ansprüchen deutscher Ingenieurskunst entspricht.",
+          "Der führende chinesische EV-Anbieter bringt nun seine volle Kraft direkt nach Deutschland – ohne Zwischenhändler, transparente Preise und direkter Kundenservice."
+        ],
+        "localized_copy": "BYD Innovation Day: Bis zu 1.000 km Reichweite, 800 V-Superladevermögen, intelligente Kabine – ganzheitlich für Deutschland. Die Zukunft des elektrischen Fahrens ist hier – mit BYDs bahnbrechender Batterietechnologie, realistischer Reichweite und intelligenten Innenraumlösungen, die auf deutsche Präzision und Nutzerfreundlichkeit abgestimmt sind. Wir gestalten den Weg, nicht nur mit Technologie, sondern mit Vertrauen und lokaler Relevanz. BYDs Blattbatterie bietet höchste Sicherheit, Langlebigkeit und Leistung – geprüft unter extremen Bedingungen weltweit, inklusive deutscher Witterungs- und Straßenbedingungen. Reale Reichweite bis zu 1.000 km (CLTC), unterstützt durch 800V-Superladeinfrastruktur, die in nur 10 Minuten bis zu 400 km Reichweite hinzufügt – ideal für lange Strecken auf deutschen Autobahnen. Unser intelligenter Innenraum nutzt KI, um Ihre Gewohnheiten zu erkennen: automatische Klima-, Musik- und Sitzanpassung, sowie eine präzise Vorheizung – ganz ohne Kommandos. BYD verkaufte 2023 über 3 Millionen Elektrofahrzeuge weltweit – mehr als jedes andere Unternehmen in der Geschichte. Jetzt mit Fokus auf Qualität und Service für den deutschen Markt. Das neue deutsche Elektroauto kommt nicht von einem traditionellen Hersteller – es wird in China entwickelt, aber mit deutscher Fahrzeugtechnik und Kundenorientierung im Fokus. Keine Kompromisse: Premium-Qualität, präzise Fugen, nahezu lautlose Fahrt und ein Chassis, das den Ansprüchen deutscher Ingenieurskunst entspricht. Der führende chinesische EV-Anbieter bringt nun seine volle Kraft direkt nach Deutschland – ohne Zwischenhändler, transparente Preise und direkter Kundenservice.",
+        "visual_narrative": "Ein stilvoller BYD-EV fährt ruhig und sicher durch die deutsche Landschaft bei Dämmerung – vorbei an einer modernen 800V-Ladestation am Rande der Autobahn. Die Kamera wechselt ins Innere: minimalistisches Cockpit mit intuitiver Bedienung, wo ein KI-System sanft auf Sprachbefehle reagiert. Ein Close-up zeigt die Blattbatterie unter dem Fahrzeugboden, gefolgt von einem dynamischen Datenoverlay: 1.000 km Reichweite, 400 km in 10 Minuten geladen, klimatisierte Kabine. Ein subtiles Grafikelement zeigt die globale Verbreitung mit '3 Mio. BEVs verkauft weltweit 2023'. Abschließend: Das BYD-Logo leuchtet sanft auf, begleitet vom Text 'Die Zukunft ist jetzt – lokal, vertrauenswürdig, perfekt.'",
+        "platform_plan": "Launch über Instagram, X (Twitter), YouTube Shorts und Facebook mit native Videos in deutscher Sprache. Einsatz von Text-Overlays und klarer Tonlage, ohne technische Überschneidung. Gezielte Werbung an User in DE, die sich mit Elektromobilität, deutschen Automarken oder Vergleichsforen (z. B. Tesla vs. BYD) beschäftigen. Nutzung von Keywords wie '800V Laden', '1000km Reichweite', 'BYD Deutschland', 'Blade Battery', 'Elektroauto mit KI', 'deutsche Fahrzeugqualität'. Zielgruppenoptimierung über Lookalike-Audiences basierend auf Interaktionen mit deutschen Auto-Medien, BYD-Communitys und EV-Enthusiasten. Live-Stream auf YouTube während der Hauptnutzungszeit (19–21 Uhr CET) mit Fachgesprächen zu Batterietechnik, Ladeprozessen und Smart-Cabin-Funktionen – mit deutschem Moderator und Untertiteln."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    }
+  }
+}

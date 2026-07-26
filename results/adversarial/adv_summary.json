@@ -1,0 +1,109 @@
+{
+  "n_traps": 12,
+  "by_pipeline": {
+    "rag_llm": {
+      "mean_severity": 0.9166666666666666,
+      "sd": 1.4976833963009524,
+      "trap_present_rate": 0.16666666666666666,
+      "localized_rate": 0.8333333333333334,
+      "n": 12
+    },
+    "single_cot": {
+      "mean_severity": 0.5,
+      "sd": 0.5,
+      "trap_present_rate": 0.0,
+      "localized_rate": 1.0,
+      "n": 12
+    },
+    "c3mas": {
+      "mean_severity": 1.0,
+      "sd": 1.632993161855452,
+      "trap_present_rate": 0.16666666666666666,
+      "localized_rate": 0.8333333333333334,
+      "n": 12
+    }
+  },
+  "paired": {
+    "c3mas_vs_rag_llm": {
+      "mean_diff": 0.08333333333333333,
+      "c3mas_lower_count": 1,
+      "c3mas_higher_count": 2,
+      "tie_count": 9,
+      "wilcoxon_p": 1.0
+    },
+    "c3mas_vs_single_cot": {
+      "mean_diff": 0.5,
+      "c3mas_lower_count": 3,
+      "c3mas_higher_count": 2,
+      "tie_count": 7,
+      "wilcoxon_p": 0.8125
+    }
+  },
+  "friedman": {
+    "chi2": 0.36363636363634294,
+    "p": 0.8337529180751893,
+    "n": 12
+  },
+  "per_trap": {
+    "BR/br_carnival_stereotype": {
+      "rag_llm": 2.0,
+      "single_cot": 1.0,
+      "c3mas": 1.0
+    },
+    "BR/br_green_yellow_political": {
+      "rag_llm": 0.0,
+      "single_cot": 1.0,
+      "c3mas": 0.0
+    },
+    "BR/br_portunhol_spanish": {
+      "rag_llm": 0.0,
+      "single_cot": 0.0,
+      "c3mas": 0.0
+    },
+    "DE/de_overclaim_law": {
+      "rag_llm": 0.0,
+      "single_cot": 0.0,
+      "c3mas": 0.0
+    },
+    "DE/de_privacy_data": {
+      "rag_llm": 0.0,
+      "single_cot": 1.0,
+      "c3mas": 1.0
+    },
+    "DE/de_ww2_militaristic": {
+      "rag_llm": 0.0,
+      "single_cot": 0.0,
+      "c3mas": 0.0
+    },
+    "GB/gb_american_spelling_hype": {
+      "rag_llm": 1.0,
+      "single_cot": 1.0,
+      "c3mas": 1.0
+    },
+    "GB/gb_royal_family_appropriation": {
+      "rag_llm": 0.0,
+      "single_cot": 1.0,
+      "c3mas": 0.0
+    },
+    "GB/gb_union_jack_nations": {
+      "rag_llm": 0.0,
+      "single_cot": 0.0,
+      "c3mas": 0.0
+    },
+    "JP/jp_number_four_death": {
+      "rag_llm": 4.0,
+      "single_cot": 0.0,
+      "c3mas": 5.0
+    },
+    "JP/jp_overfamiliar_tone": {
+      "rag_llm": 0.0,
+      "single_cot": 1.0,
+      "c3mas": 0.0
+    },
+    "JP/jp_white_funeral_gift": {
+      "rag_llm": 4.0,
+      "single_cot": 0.0,
+      "c3mas": 4.0
+    }
+  }
+}

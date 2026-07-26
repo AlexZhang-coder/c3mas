@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or the released artifacts, please cite the accompanying paper."
+title: "C3-MAS: Closed-loop Cross-cultural Communication Multi-Agent System"
+authors:
+  - family-names: "Zhang"
+    given-names: "Nan"
+  - family-names: "Zhang"
+    given-names: "Jingcheng"
+version: "1.0.0"
+date-released: "2026-07-26"
+license: MIT
+repository-code: "https://github.com/REPLACE-WITH-YOUR-USERNAME/c3mas"
+preferred-citation:
+  type: article
+  title: "C3-MAS: a closed-loop cross-cultural communication multi-agent system with evidence-grounded persona alignment and fixed-condition counterfactual risk evaluation"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Nan"
+    - family-names: "Zhang"
+      given-names: "Jingcheng"
+  year: 2026
+  notes: "Manuscript under review. Update this entry with journal, DOI and final title upon acceptance."

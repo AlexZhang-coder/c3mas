@@ -1,0 +1,151 @@
+{
+  "market": "TH",
+  "n": 12,
+  "model": "gpt-5.4-mini",
+  "cards": [
+    {
+      "card_id": "TH-01",
+      "demographics_summary": "Age 20-27, single or dating, urban office worker or university graduate, living with parents or in shared housing in Bangkok or a major city.",
+      "consumption_behavior": "Budget THB 900,000-1.4M; discovers models through celebrity livestreams, fan clips, TikTok edits, and reposted highlights; decision cycle is long on the vehicle but fast on engagement, with repeated replay viewing before asking for specs and monthly payment details.",
+      "cultural_values": [
+        "community belonging",
+        "playful romance",
+        "social validation"
+      ],
+      "language_platform_habits": "Heavy TikTok and Facebook Reels user, with YouTube livestream replays and comment threads; prefers short, entertaining Thai-language clips that still pin key model names, prices, and feature summaries on screen.",
+      "source_cluster": 0
+    },
+    {
+      "card_id": "TH-02",
+      "demographics_summary": "Age 18-30, single, student or first-job creative worker, active in idol and brand fandoms, usually in Bangkok or a university town.",
+      "consumption_behavior": "Budget THB 800,000-1.2M; follows launch campaigns, hashtag challenges, and live events mainly for excitement and perks; decision cycle is event-driven and impulsive, with purchase interest rising after celebrity appearances or giveaways.",
+      "cultural_values": [
+        "fandom loyalty",
+        "FOMO-driven",
+        "status expression"
+      ],
+      "language_platform_habits": "Prefers TikTok, X, Instagram, and Facebook fan pages; responds best to cute visuals, countdown posts, and simple live notices, then asks friends or comments for the real product details.",
+      "source_cluster": 1
+    },
+    {
+      "card_id": "TH-03",
+      "demographics_summary": "Age 28-40, married or cohabiting, one young child or planning a family, salaried professional or small business owner.",
+      "consumption_behavior": "Budget THB 1.0-1.8M; compares Chinese EVs across dealer websites, Facebook groups, YouTube reviews, and price-promo posts; decision cycle is medium-long and highly comparison-based, waiting for subsidy changes and clearance deals.",
+      "cultural_values": [
+        "value maximization",
+        "pragmatic modernity",
+        "risk awareness"
+      ],
+      "language_platform_habits": "Uses Facebook groups, YouTube review channels, and LINE family chats; prefers side-by-side charts, range tables, and real ownership feedback over hype, with Thai captions and clear out-the-door pricing.",
+      "source_cluster": 2
+    },
+    {
+      "card_id": "TH-04",
+      "demographics_summary": "Age 26-38, single or newly married, urban professional in sales, media, design, or tech, typically car-enthusiast but still budget-aware.",
+      "consumption_behavior": "Budget THB 1.1-1.9M; checks celebrity-led launch content, spec comparisons, showroom walkarounds, and financing offers; decision cycle is medium, often triggered by style appeal but narrowed by warranty, charging, and comfort checks.",
+      "cultural_values": [
+        "status signaling",
+        "tech curiosity",
+        "practical aesthetics"
+      ],
+      "language_platform_habits": "Active on TikTok, YouTube, Instagram, and car pages on Facebook; likes polished visuals, quick spec summaries, and comments that translate flashy features into everyday driving relevance.",
+      "source_cluster": 3
+    },
+    {
+      "card_id": "TH-05",
+      "demographics_summary": "Age 19-32, single, student, retail worker, or junior office employee, often mobile-first and event-oriented.",
+      "consumption_behavior": "Budget THB 700,000-1.3M; responds to roadshows, motor-show booths, giveaways, and live activations; decision cycle is short and promotion-sensitive, with strong interest in free gifts, celebrity sightings, and shareable event moments.",
+      "cultural_values": [
+        "reward seeking",
+        "social visibility",
+        "trend participation"
+      ],
+      "language_platform_habits": "Uses TikTok, Facebook Events, Instagram Stories, and LINE groups; prefers simple event posts with date, map, booth number, and giveaway rules, then shares everything as story content.",
+      "source_cluster": 4
+    },
+    {
+      "card_id": "TH-06",
+      "demographics_summary": "Age 35-52, married, household decision-maker, office manager, civil servant, or middle-income SME owner with commuting responsibilities.",
+      "consumption_behavior": "Budget THB 1.0-1.7M; follows news about fuel prices, subsidies, safety incidents, and government signals through TV clips, Facebook news pages, and YouTube explainers; decision cycle is cautious and evidence-led, usually waiting for trust confirmation and dealer reassurance.",
+      "cultural_values": [
+        "security first",
+        "financial prudence",
+        "institutional trust"
+      ],
+      "language_platform_habits": "Prefers Facebook news feeds, YouTube commentary, and LINE forwarded articles; wants plain Thai explanations, official statements, and clear ownership-cost comparisons rather than influencer-style promotion.",
+      "source_cluster": 5
+    },
+    {
+      "card_id": "TH-07",
+      "demographics_summary": "Age 27-45, married or in a small family household, professional employee or entrepreneur living in a city fringe or provincial hub.",
+      "consumption_behavior": "Budget THB 1.0-1.8M; monitors EV price movements, subsidy updates, and BYD-related market news before buying; decision cycle is deliberate but alert, with repeated rechecking of promotions to avoid missing a better deal.",
+      "cultural_values": [
+        "deal discipline",
+        "future-oriented pragmatism",
+        "market literacy"
+      ],
+      "language_platform_habits": "Consumes YouTube reviews, Facebook EV groups, and market-news posts; prefers comparison tables, price history discussions, and clear explanations of battery, service, and resale implications.",
+      "source_cluster": 6
+    },
+    {
+      "card_id": "TH-08",
+      "demographics_summary": "Age 30-48, married, one child or extended family support, middle-management or self-employed commuter.",
+      "consumption_behavior": "Budget THB 1.1-1.9M; watches price wars, resale chatter, and ownership-cost debates before committing; decision cycle is slow and skeptical, with strong sensitivity to sudden discount changes and long-term maintenance worries.",
+      "cultural_values": [
+        "value protection",
+        "skeptical pragmatism",
+        "loss avoidance"
+      ],
+      "language_platform_habits": "Uses Facebook comments, local car forums, and YouTube owner reviews; prefers blunt Thai-language opinions, real-world mileage reports, and warning posts about service waits or post-purchase price cuts.",
+      "source_cluster": 7
+    },
+    {
+      "card_id": "TH-09",
+      "demographics_summary": "Age 24-35, single or newly married, office worker or digital creator in Bangkok, Chiang Mai, or a tourist city.",
+      "consumption_behavior": "Budget THB 900,000-1.5M; buys after watching livestream launches, idol collaborations, and viral short clips; decision cycle is medium, with a strong tendency to revisit clips and social proof before asking a dealer or friend for final advice.",
+      "cultural_values": [
+        "social belonging",
+        "lighthearted consumption",
+        "brand curiosity"
+      ],
+      "language_platform_habits": "Moves across TikTok, Facebook Live, YouTube Shorts, and Instagram; prefers entertaining content that still surfaces price, range, and model names in captions or pinned comments.",
+      "source_cluster": 0
+    },
+    {
+      "card_id": "TH-10",
+      "demographics_summary": "Age 18-29, single, student or first-job worker, highly social and trend-sensitive, often part of online fandom communities.",
+      "consumption_behavior": "Budget THB 700,000-1.1M; follows celebrity campaign posts, live-stream reminders, and hashtag activity more than technical reviews; decision cycle is very short for engagement and very long for actual purchase, often staying in watcher mode until a strong promo appears.",
+      "cultural_values": [
+        "fandom identity",
+        "FOMO sensitivity",
+        "public participation"
+      ],
+      "language_platform_habits": "Primarily uses TikTok, X, and Facebook fan communities; reacts best to fast updates, cute edits, and repostable snippets, with little patience for long-form technical explanations.",
+      "source_cluster": 1
+    },
+    {
+      "card_id": "TH-11",
+      "demographics_summary": "Age 32-46, married, one or two children, school-run parent or urban professional managing a practical household budget.",
+      "consumption_behavior": "Budget THB 1.2-2.0M; compares range, charging speed, safety reputation, and after-sales support across several Chinese EV brands; decision cycle is structured and family-oriented, often involving spouse input and test drives before purchase.",
+      "cultural_values": [
+        "family responsibility",
+        "risk management",
+        "efficiency"
+      ],
+      "language_platform_habits": "Uses Facebook parent groups, YouTube reviews, and dealer LINE chats; prefers clear Thai explanations, ownership checklists, and direct answers about safety, child seating, and real charging convenience.",
+      "source_cluster": 2
+    },
+    {
+      "card_id": "TH-12",
+      "demographics_summary": "Age 28-39, single or married, urban professional in design, sales, or tech, typically image-conscious and interested in newer models.",
+      "consumption_behavior": "Budget THB 1.1-1.9M; follows stylish EV launches, celebrity endorsements, and feature showcases, then narrows choices by comfort, parking aids, and fast-charging practicality; decision cycle is medium and showroom-driven.",
+      "cultural_values": [
+        "modern status",
+        "convenience seeking",
+        "eco-modern identity"
+      ],
+      "language_platform_habits": "Heavy Instagram, TikTok, and YouTube user; prefers visually polished content, quick spec overlays, and review videos that translate design appeal into daily-use convenience.",
+      "source_cluster": 3
+    }
+  ]
+}

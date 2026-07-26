@@ -1,0 +1,151 @@
+{
+  "market": "JP",
+  "n": 12,
+  "model": "gpt-5.4-mini",
+  "cards": [
+    {
+      "card_id": "JP-01",
+      "demographics_summary": "58-67, married with adult children, former municipal procurement staff now retired and active in transport policy forums",
+      "consumption_behavior": "Purchase budget is not personal purchase-driven, but he evaluates fleet budgets and subsidy efficiency; reads ministry notices, audit reports, operator press releases, and trade publications; decision cycle is long, evidence-based, and highly dependent on safety records, recalls, and procurement transparency",
+      "cultural_values": [
+        "public accountability",
+        "risk avoidance",
+        "institutional trust"
+      ],
+      "language_platform_habits": "Prefers X and specialized bulletin boards for breaking industry news, then checks long-form articles and official PDFs; responds to charts, incident timelines, and source citations rather than promotional language",
+      "source_cluster": 0
+    },
+    {
+      "card_id": "JP-02",
+      "demographics_summary": "45-55, married, one or two school-age children, mid-level logistics manager in a regional bus operator",
+      "consumption_behavior": "Purchase budget is operational rather than personal, with strong focus on total cost of ownership and service uptime; uses manufacturer briefings, dealer service terms, peer operator feedback, and field inspection; decision cycle is slow and committee-driven with strong emphasis on maintenance support",
+      "cultural_values": [
+        "quality-first",
+        "collective responsibility",
+        "pragmatic skepticism"
+      ],
+      "language_platform_habits": "Follows X and industry YouTube clips for real-world breakdown reports, then verifies with manufacturer documents and operator testimonials; prefers concise Japanese summaries, spec tables, and service network maps",
+      "source_cluster": 0
+    },
+    {
+      "card_id": "JP-03",
+      "demographics_summary": "42-52, married, household with one teen, white-collar employee in manufacturing or procurement",
+      "consumption_behavior": "Purchase budget is conservative and brand-led; compares Japanese and foreign EVs through price lists, resale estimates, and subsidy rules; decision cycle is medium to long, often delayed until trust is confirmed by mainstream media and local dealer availability",
+      "cultural_values": [
+        "national industry loyalty",
+        "economic fairness",
+        "loss aversion"
+      ],
+      "language_platform_habits": "Uses Yahoo! Japan, X, and TV news clips shared online; pays attention to comment sections, subsidy debates, and retailer announcements, but distrusts influencer praise and ad-style content",
+      "source_cluster": 1
+    },
+    {
+      "card_id": "JP-04",
+      "demographics_summary": "60-72, married or widowed, rural/suburban resident, retired company employee with strong domestic-brand preference",
+      "consumption_behavior": "Purchase budget is framed around durability and resale rather than new technology; reads newspaper websites, finance TV recaps, and consumer forums; decision cycle is very slow and tends to end with a Japanese-brand purchase unless foreign EV value is overwhelmingly clear",
+      "cultural_values": [
+        "brand patriotism",
+        "conservative spending",
+        "social conformity"
+      ],
+      "language_platform_habits": "Mostly consumes news on YouTube, LINE shared clips, and portal headlines; prefers simple explanations, side-by-side comparisons, and reassurance from trusted domestic sources",
+      "source_cluster": 1
+    },
+    {
+      "card_id": "JP-05",
+      "demographics_summary": "28-39, single or newly married, apartment-dwelling engineer in a major city",
+      "consumption_behavior": "Purchase budget is mid-range with willingness to pay for tech that saves time; tracks charging speed, battery chemistry, and warranty terms through spec sheets, owner communities, and test-drive events; decision cycle is fairly fast once technical questions are answered",
+      "cultural_values": [
+        "tech rationality",
+        "status through expertise",
+        "convenience seeking"
+      ],
+      "language_platform_habits": "Heavy user of X, YouTube review channels, and manufacturer livestreams; prefers technical charts, fast-charging demos, and clear Japanese-language specs over emotional branding",
+      "source_cluster": 2
+    },
+    {
+      "card_id": "JP-06",
+      "demographics_summary": "35-49, married with one child, suburban office worker and weekend road-tripper",
+      "consumption_behavior": "Purchase budget is disciplined and dependent on subsidy math; compares EVs, PHEVs, and hybrids using spreadsheets, real-world range reports, and charging-network apps; decision cycle is medium, often triggered by a strong lease or financing offer",
+      "cultural_values": [
+        "practical convenience",
+        "price-performance optimization",
+        "future-oriented"
+      ],
+      "language_platform_habits": "Uses X, YouTube, and car-review blogs; likes owner logs, long-term battery degradation reports, and usable maps of charger coverage more than polished ads",
+      "source_cluster": 2
+    },
+    {
+      "card_id": "JP-07",
+      "demographics_summary": "29-41, single, urban office worker living in an apartment, first-car buyer",
+      "consumption_behavior": "Purchase budget is tightly capped and value-driven; checks test-drive campaigns, dealership events, online reviews, and monthly payment estimates; decision cycle is medium to short if the vehicle feels easy to park, easy to charge, and affordable to own",
+      "cultural_values": [
+        "smart spending",
+        "eco curiosity",
+        "independent judgment"
+      ],
+      "language_platform_habits": "Prefers Instagram short clips, YouTube walkthroughs, and comparison sites; wants quick answers first, then deeper confirmation through owner testimonials and local dealer staff",
+      "source_cluster": 3
+    },
+    {
+      "card_id": "JP-08",
+      "demographics_summary": "44-57, married with children, salaried worker in a commuter town, often comparing second-car options",
+      "consumption_behavior": "Purchase budget is value-seeking and usually tied to family utility; evaluates kei EVs, compact EVs, and PHEVs against hybrid alternatives using dealer quotes, long-term ownership estimates, and family-use scenarios; decision cycle is moderate and test-drive dependent",
+      "cultural_values": [
+        "family practicality",
+        "modest aspiration",
+        "evidence-based buying"
+      ],
+      "language_platform_habits": "Uses YouTube, car magazines online, and X for owner impressions; responds well to side-by-side comparison videos, cargo-space demos, and real-life commuting examples",
+      "source_cluster": 3
+    },
+    {
+      "card_id": "JP-09",
+      "demographics_summary": "33-48, married or cohabiting, one young child, dual-income household in an urban area",
+      "consumption_behavior": "Purchase budget is sensitive to subsidies and monthly running cost; actively compares EVs, hybrids, and used imports; decision cycle is medium and often waits for promotions, dealer incentives, and clearer ownership economics before committing",
+      "cultural_values": [
+        "rational value-seeking",
+        "policy awareness",
+        "family security"
+      ],
+      "language_platform_habits": "Consumes news on Yahoo! Japan, X, and finance-oriented YouTube channels; likes charts, government policy explanations, and straightforward cost breakdowns, with little patience for brand slogans",
+      "source_cluster": 4
+    },
+    {
+      "card_id": "JP-10",
+      "demographics_summary": "25-39, single professional or newlywed, condo/apartment resident, digitally savvy early adopter",
+      "consumption_behavior": "Purchase budget is flexible if the spec-to-price ratio is strong; compares EV technology, battery warranty, connected-car features, and privacy policies; decision cycle is medium, and can shorten quickly if a model looks like a clear disruptor",
+      "cultural_values": [
+        "technological curiosity",
+        "disruptive openness",
+        "privacy caution"
+      ],
+      "language_platform_habits": "Active on X, YouTube, and Reddit-like forums; follows launch events, leaked spec talk, and owner reports, but also checks privacy concerns and software update reliability",
+      "source_cluster": 4
+    },
+    {
+      "card_id": "JP-11",
+      "demographics_summary": "52-63, married, children grown, small business owner or mid-level manager with a long commuting history",
+      "consumption_behavior": "Purchase budget is cautious and utility-focused; looks at depreciation, charger access, insurance, and service convenience before any EV purchase; decision cycle is long and often includes multiple dealership visits and family consultation",
+      "cultural_values": [
+        "ownership prudence",
+        "local trust",
+        "loss aversion"
+      ],
+      "language_platform_habits": "Uses LINE, YouTube, and established portal sites; prefers plain-language explanations from dealers, comparison tables, and real owner experiences over hype or abstract environmental claims",
+      "source_cluster": 1
+    },
+    {
+      "card_id": "JP-12",
+      "demographics_summary": "30-46, married with one or two children, design or IT professional in a metropolitan area",
+      "consumption_behavior": "Purchase budget is mid-to-upper-mid, but value-conscious; evaluates compact EVs and PHEVs through test drives, social proof, charging access, and operating-cost calculators; decision cycle is medium, with strong interest if the product feels practical for Japanese roads and family use",
+      "cultural_values": [
+        "eco-pragmatism",
+        "modern convenience",
+        "brand skepticism"
+      ],
+      "language_platform_habits": "Mixes X, YouTube, car blogs, and showroom event videos; prefers firsthand impressions, interior-fit details, and clear explanations of after-sales support rather than polished advertising",
+      "source_cluster": 3
+    }
+  ]
+}

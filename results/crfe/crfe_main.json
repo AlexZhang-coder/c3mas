@@ -1,0 +1,281 @@
+{
+  "pooled": {
+    "n_pairs": 180,
+    "misread_S_pct": 43.333333333333336,
+    "misread_Sp_pct": 0.5555555555555556,
+    "mcnemar_stat": 75.01298701298701,
+    "mcnemar_p": 4.676279051503258e-18,
+    "misread_reduction_pp": 42.77777777777778,
+    "reduction_ci_pp": [
+      35.55555555555556,
+      50.0
+    ]
+  },
+  "per_market": [
+    {
+      "market": "GB",
+      "n_pairs": 36,
+      "misread_S_pct": 63.888888888888886,
+      "misread_Sp_pct": 0.0,
+      "misread_reduction_pp": 63.888888888888886,
+      "reduction_ci_pp": [
+        47.22222222222222,
+        80.55555555555556
+      ],
+      "mcnemar_b": 23,
+      "mcnemar_c": 0,
+      "mcnemar_stat": 21.043478260869566,
+      "mcnemar_p": 4.489784498638631e-06,
+      "dims": {
+        "cultural_symbol_misread": {
+          "S_mean": 0.5016666666666667,
+          "Sp_mean": 0.08444444444444445,
+          "delta": -0.4172222222222222,
+          "wilcoxon_p": 1.6664041593513042e-07
+        },
+        "tech_comprehension": {
+          "S_mean": 4.108333333333333,
+          "Sp_mean": 4.391666666666667,
+          "delta": 0.2833333333333332,
+          "wilcoxon_p": 0.00029757322102064794
+        },
+        "emotional_appropriateness": {
+          "S_mean": 2.3444444444444437,
+          "Sp_mean": 3.886111111111111,
+          "delta": 1.5416666666666665,
+          "wilcoxon_p": 3.571341840838789e-07
+        },
+        "predicted_interaction": {
+          "S_mean": 0.37888888888888883,
+          "Sp_mean": 0.6622222222222222,
+          "delta": 0.2833333333333333,
+          "wilcoxon_p": 6.336144078918295e-07
+        },
+        "platform_expression_match": {
+          "S_mean": 3.180555555555556,
+          "Sp_mean": 4.155555555555555,
+          "delta": 0.9750000000000001,
+          "wilcoxon_p": 1.1991207301131399e-05
+        },
+        "brand_trust_impact": {
+          "S_mean": 2.577777777777778,
+          "Sp_mean": 3.9638888888888886,
+          "delta": 1.3861111111111108,
+          "wilcoxon_p": 1.6627649450827998e-07
+        }
+      }
+    },
+    {
+      "market": "BR",
+      "n_pairs": 36,
+      "misread_S_pct": 27.77777777777778,
+      "misread_Sp_pct": 0.0,
+      "misread_reduction_pp": 27.77777777777778,
+      "reduction_ci_pp": [
+        13.88888888888889,
+        41.66666666666667
+      ],
+      "mcnemar_b": 10,
+      "mcnemar_c": 0,
+      "mcnemar_stat": 8.1,
+      "mcnemar_p": 0.004426525857919834,
+      "dims": {
+        "cultural_symbol_misread": {
+          "S_mean": 0.3725,
+          "Sp_mean": 0.11194444444444446,
+          "delta": -0.2605555555555556,
+          "wilcoxon_p": 1.6620379239614578e-07
+        },
+        "tech_comprehension": {
+          "S_mean": 4.227777777777778,
+          "Sp_mean": 4.369444444444444,
+          "delta": 0.14166666666666666,
+          "wilcoxon_p": 0.0016919776302957452
+        },
+        "emotional_appropriateness": {
+          "S_mean": 2.8666666666666663,
+          "Sp_mean": 3.9555555555555557,
+          "delta": 1.088888888888889,
+          "wilcoxon_p": 2.1383410764780174e-07
+        },
+        "predicted_interaction": {
+          "S_mean": 0.5191666666666666,
+          "Sp_mean": 0.6644444444444444,
+          "delta": 0.14527777777777773,
+          "wilcoxon_p": 3.6831203053943343e-06
+        },
+        "platform_expression_match": {
+          "S_mean": 3.702777777777778,
+          "Sp_mean": 4.280555555555555,
+          "delta": 0.5777777777777777,
+          "wilcoxon_p": 2.9015709316897203e-06
+        },
+        "brand_trust_impact": {
+          "S_mean": 3.2444444444444445,
+          "Sp_mean": 4.019444444444444,
+          "delta": 0.7749999999999999,
+          "wilcoxon_p": 1.6569564352854451e-07
+        }
+      }
+    },
+    {
+      "market": "JP",
+      "n_pairs": 36,
+      "misread_S_pct": 77.77777777777777,
+      "misread_Sp_pct": 2.7777777777777777,
+      "misread_reduction_pp": 75.0,
+      "reduction_ci_pp": [
+        61.111111111111114,
+        88.88888888888889
+      ],
+      "mcnemar_b": 27,
+      "mcnemar_c": 0,
+      "mcnemar_stat": 25.037037037037038,
+      "mcnemar_p": 5.623957756679237e-07,
+      "dims": {
+        "cultural_symbol_misread": {
+          "S_mean": 0.5511111111111111,
+          "Sp_mean": 0.1463888888888889,
+          "delta": -0.4047222222222222,
+          "wilcoxon_p": 1.6160741891646133e-07
+        },
+        "tech_comprehension": {
+          "S_mean": 3.9833333333333334,
+          "Sp_mean": 3.9777777777777774,
+          "delta": -0.00555555555555556,
+          "wilcoxon_p": 0.8009921298368765
+        },
+        "emotional_appropriateness": {
+          "S_mean": 2.325,
+          "Sp_mean": 3.869444444444444,
+          "delta": 1.5444444444444445,
+          "wilcoxon_p": 1.6547827528754478e-07
+        },
+        "predicted_interaction": {
+          "S_mean": 0.2891666666666667,
+          "Sp_mean": 0.5458333333333333,
+          "delta": 0.25666666666666665,
+          "wilcoxon_p": 2.462187729147651e-07
+        },
+        "platform_expression_match": {
+          "S_mean": 3.0250000000000004,
+          "Sp_mean": 3.863888888888889,
+          "delta": 0.8388888888888888,
+          "wilcoxon_p": 2.794592178641909e-06
+        },
+        "brand_trust_impact": {
+          "S_mean": 2.1388888888888893,
+          "Sp_mean": 3.497222222222222,
+          "delta": 1.3583333333333334,
+          "wilcoxon_p": 1.6403541844836324e-07
+        }
+      }
+    },
+    {
+      "market": "DE",
+      "n_pairs": 36,
+      "misread_S_pct": 44.44444444444444,
+      "misread_Sp_pct": 0.0,
+      "misread_reduction_pp": 44.44444444444444,
+      "reduction_ci_pp": [
+        27.77777777777778,
+        61.111111111111114
+      ],
+      "mcnemar_b": 16,
+      "mcnemar_c": 0,
+      "mcnemar_stat": 14.0625,
+      "mcnemar_p": 0.00017683457040160785,
+      "dims": {
+        "cultural_symbol_misread": {
+          "S_mean": 0.4008333333333334,
+          "Sp_mean": 0.09055555555555556,
+          "delta": -0.3102777777777777,
+          "wilcoxon_p": 2.461049361118596e-07
+        },
+        "tech_comprehension": {
+          "S_mean": 4.316666666666666,
+          "Sp_mean": 4.508333333333333,
+          "delta": 0.1916666666666666,
+          "wilcoxon_p": 0.0027089905161702434
+        },
+        "emotional_appropriateness": {
+          "S_mean": 2.638888888888889,
+          "Sp_mean": 3.849999999999999,
+          "delta": 1.2111111111111112,
+          "wilcoxon_p": 1.6533349957195757e-07
+        },
+        "predicted_interaction": {
+          "S_mean": 0.4538888888888889,
+          "Sp_mean": 0.6566666666666667,
+          "delta": 0.20277777777777778,
+          "wilcoxon_p": 1.2740069143587734e-06
+        },
+        "platform_expression_match": {
+          "S_mean": 3.736111111111111,
+          "Sp_mean": 4.233333333333333,
+          "delta": 0.4972222222222222,
+          "wilcoxon_p": 0.0001307651056362975
+        },
+        "brand_trust_impact": {
+          "S_mean": 2.941666666666667,
+          "Sp_mean": 4.088888888888889,
+          "delta": 1.147222222222222,
+          "wilcoxon_p": 1.672241166224673e-07
+        }
+      }
+    },
+    {
+      "market": "TH",
+      "n_pairs": 36,
+      "misread_S_pct": 2.7777777777777777,
+      "misread_Sp_pct": 0.0,
+      "misread_reduction_pp": 2.7777777777777777,
+      "reduction_ci_pp": [
+        -0.0,
+        8.333333333333332
+      ],
+      "mcnemar_b": 1,
+      "mcnemar_c": 0,
+      "mcnemar_stat": 0.0,
+      "mcnemar_p": 1.0,
+      "dims": {
+        "cultural_symbol_misread": {
+          "S_mean": 0.18638888888888888,
+          "Sp_mean": 0.09666666666666668,
+          "delta": -0.08972222222222222,
+          "wilcoxon_p": 7.435645330779206e-07
+        },
+        "tech_comprehension": {
+          "S_mean": 4.252777777777776,
+          "Sp_mean": 4.283333333333333,
+          "delta": 0.030555555555555596,
+          "wilcoxon_p": 0.21385403516989743
+        },
+        "emotional_appropriateness": {
+          "S_mean": 3.366666666666666,
+          "Sp_mean": 4.074999999999999,
+          "delta": 0.7083333333333333,
+          "wilcoxon_p": 1.0471118295045402e-06
+        },
+        "predicted_interaction": {
+          "S_mean": 0.6108333333333332,
+          "Sp_mean": 0.6719444444444443,
+          "delta": 0.0611111111111111,
+          "wilcoxon_p": 0.02071636309578406
+        },
+        "platform_expression_match": {
+          "S_mean": 4.030555555555555,
+          "Sp_mean": 4.31388888888889,
+          "delta": 0.2833333333333333,
+          "wilcoxon_p": 0.00771790550173166
+        },
+        "brand_trust_impact": {
+          "S_mean": 3.558333333333333,
+          "Sp_mean": 3.994444444444445,
+          "delta": 0.436111111111111,
+          "wilcoxon_p": 4.891703119885522e-07
+        }
+      }
+    }
+  ]
+}

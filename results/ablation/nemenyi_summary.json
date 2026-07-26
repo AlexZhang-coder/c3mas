@@ -1,0 +1,200 @@
+{
+  "ablation_binary": {
+    "metric": "would_be_misread",
+    "n_matched": 48,
+    "systems": [
+      "C3MAS_full",
+      "wo_CPAC",
+      "wo_CulturalCheck",
+      "wo_CRFE"
+    ],
+    "means": {
+      "C3MAS_full": 0.0,
+      "wo_CPAC": 0.0,
+      "wo_CulturalCheck": 0.5208333333333334,
+      "wo_CRFE": 0.5208333333333334
+    },
+    "friedman_chi2": 72.11538461538461,
+    "friedman_p": 1.5038305570041837e-15,
+    "average_ranks": {
+      "C3MAS_full": 1.9791666666666667,
+      "wo_CPAC": 1.9791666666666667,
+      "wo_CulturalCheck": 3.0208333333333335,
+      "wo_CRFE": 3.0208333333333335
+    },
+    "nemenyi_pvalues": {
+      "C3MAS_full": {
+        "C3MAS_full": 1.0,
+        "wo_CPAC": 1.0,
+        "wo_CulturalCheck": 0.00044851751536445494,
+        "wo_CRFE": 0.00044851751536445494
+      },
+      "wo_CPAC": {
+        "C3MAS_full": 1.0,
+        "wo_CPAC": 1.0,
+        "wo_CulturalCheck": 0.00044851751536445494,
+        "wo_CRFE": 0.00044851751536445494
+      },
+      "wo_CulturalCheck": {
+        "C3MAS_full": 0.00044851751536445494,
+        "wo_CPAC": 0.00044851751536445494,
+        "wo_CulturalCheck": 1.0,
+        "wo_CRFE": 1.0
+      },
+      "wo_CRFE": {
+        "C3MAS_full": 0.00044851751536445494,
+        "wo_CPAC": 0.00044851751536445494,
+        "wo_CulturalCheck": 1.0,
+        "wo_CRFE": 1.0
+      }
+    }
+  },
+  "ablation_continuous": {
+    "metric": "cultural_symbol_misread",
+    "n_matched": 48,
+    "systems": [
+      "C3MAS_full",
+      "wo_CPAC",
+      "wo_CulturalCheck",
+      "wo_CRFE"
+    ],
+    "means": {
+      "C3MAS_full": 0.09687499999999999,
+      "wo_CPAC": 0.09437499999999999,
+      "wo_CulturalCheck": 0.4372916666666667,
+      "wo_CRFE": 0.4541666666666666
+    },
+    "friedman_chi2": 120.8543046357617,
+    "friedman_p": 5.0517549824522136e-26,
+    "average_ranks": {
+      "C3MAS_full": 1.5208333333333333,
+      "wo_CPAC": 1.4895833333333333,
+      "wo_CulturalCheck": 3.46875,
+      "wo_CRFE": 3.5208333333333335
+    },
+    "nemenyi_pvalues": {
+      "C3MAS_full": {
+        "C3MAS_full": 1.0,
+        "wo_CPAC": 0.9994041868801026,
+        "wo_CulturalCheck": 8.688605390716475e-13,
+        "wo_CRFE": 1.9251267247000214e-13
+      },
+      "wo_CPAC": {
+        "C3MAS_full": 0.9994041868801026,
+        "wo_CPAC": 1.0,
+        "wo_CulturalCheck": 3.5360603334311236e-13,
+        "wo_CRFE": 7.66053886991358e-14
+      },
+      "wo_CulturalCheck": {
+        "C3MAS_full": 8.688605390716475e-13,
+        "wo_CPAC": 3.5360603334311236e-13,
+        "wo_CulturalCheck": 1.0,
+        "wo_CRFE": 0.9972672902096364
+      },
+      "wo_CRFE": {
+        "C3MAS_full": 1.9251267247000214e-13,
+        "wo_CPAC": 7.66053886991358e-14,
+        "wo_CulturalCheck": 0.9972672902096364,
+        "wo_CRFE": 1.0
+      }
+    }
+  },
+  "baselines_continuous": {
+    "metric": "cultural_symbol_misread",
+    "n_matched": 48,
+    "systems": [
+      "C3MAS_full",
+      "keyword_rule",
+      "tfidf_cluster",
+      "single_llm_cot",
+      "single_llm_schema",
+      "rag_llm",
+      "camel_mas"
+    ],
+    "means": {
+      "C3MAS_full": 0.09687499999999999,
+      "keyword_rule": 0.18687499999999999,
+      "tfidf_cluster": 0.31812500000000005,
+      "single_llm_cot": 0.14708333333333332,
+      "single_llm_schema": 0.16833333333333333,
+      "rag_llm": 0.11729166666666664,
+      "camel_mas": 0.181875
+    },
+    "friedman_chi2": 80.23030303030306,
+    "friedman_p": 3.2021500919462644e-15,
+    "average_ranks": {
+      "C3MAS_full": 2.4270833333333335,
+      "keyword_rule": 4.895833333333333,
+      "tfidf_cluster": 5.541666666666667,
+      "single_llm_cot": 3.84375,
+      "single_llm_schema": 4.4375,
+      "rag_llm": 2.8541666666666665,
+      "camel_mas": 4.0
+    },
+    "nemenyi_pvalues": {
+      "C3MAS_full": {
+        "C3MAS_full": 1.0,
+        "keyword_rule": 4.5177808294383226e-07,
+        "tfidf_cluster": 3.416078531159883e-11,
+        "single_llm_cot": 0.022342846723211518,
+        "single_llm_schema": 0.00010468015898179583,
+        "rag_llm": 0.9607246641304255,
+        "camel_mas": 0.006639583099070978
+      },
+      "keyword_rule": {
+        "C3MAS_full": 4.5177808294383226e-07,
+        "keyword_rule": 1.0,
+        "tfidf_cluster": 0.7659361022015713,
+        "single_llm_cot": 0.20440131527209715,
+        "single_llm_schema": 0.9449086246884448,
+        "rag_llm": 7.476771680248184e-05,
+        "camel_mas": 0.39450653890798115
+      },
+      "tfidf_cluster": {
+        "C3MAS_full": 3.416078531159883e-11,
+        "keyword_rule": 0.7659361022015713,
+        "tfidf_cluster": 1.0,
+        "single_llm_cot": 0.0022643000444221295,
+        "single_llm_schema": 0.1576614544089533,
+        "rag_llm": 2.2991782477888023e-08,
+        "camel_mas": 0.008564480255145446
+      },
+      "single_llm_cot": {
+        "C3MAS_full": 0.022342846723211518,
+        "keyword_rule": 0.20440131527209715,
+        "tfidf_cluster": 0.0022643000444221295,
+        "single_llm_cot": 1.0,
+        "single_llm_schema": 0.829876467624348,
+        "rag_llm": 0.27184508838722143,
+        "camel_mas": 0.9998441430054281
+      },
+      "single_llm_schema": {
+        "C3MAS_full": 0.00010468015898179583,
+        "keyword_rule": 0.9449086246884448,
+        "tfidf_cluster": 0.1576614544089533,
+        "single_llm_cot": 0.829876467624348,
+        "single_llm_schema": 1.0,
+        "rag_llm": 0.006091517576218064,
+        "camel_mas": 0.9558620506797623
+      },
+      "rag_llm": {
+        "C3MAS_full": 0.9607246641304255,
+        "keyword_rule": 7.476771680248184e-05,
+        "tfidf_cluster": 2.2991782477888023e-08,
+        "single_llm_cot": 0.27184508838722143,
+        "single_llm_schema": 0.006091517576218064,
+        "rag_llm": 1.0,
+        "camel_mas": 0.12629593937949646
+      },
+      "camel_mas": {
+        "C3MAS_full": 0.006639583099070978,
+        "keyword_rule": 0.39450653890798115,
+        "tfidf_cluster": 0.008564480255145446,
+        "single_llm_cot": 0.9998441430054281,
+        "single_llm_schema": 0.9558620506797623,
+        "rag_llm": 0.12629593937949646,
+        "camel_mas": 1.0
+      }
+    }
+  }
+}

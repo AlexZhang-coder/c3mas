@@ -1,0 +1,118 @@
+{
+  "market": "JP",
+  "gen_family": "Alibaba",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "China's First Global EV Revolution: Meet the New Era of Power, Speed, and National Pride",
+        "positioning": "The world’s most advanced electric vehicle built by China’s #1 NEV brand — engineered for speed, powered by breakthrough technology, and designed to lead global markets. This is not just an EV — it’s a symbol of Chinese innovation supremacy.",
+        "key_messages": [
+          "Backed by China’s largest EV ecosystem — 300+ R&D centers, 500,000+ engineers, 10 million units sold globally.",
+          "Unmatched 800V supercharger compatibility — charge from 10% to 80% in 12 minutes, the fastest in the world.",
+          "Zero compromise on safety: 100% self-developed battery management system with AI-driven thermal protection.",
+          "Built with national pride: 98% domestic core components, 100% made in China — no foreign dependency.",
+          "Pioneering new standards: The first EV to achieve 600km range under real-world urban driving conditions.",
+          "Designed for global ambition: From Tokyo to Osaka, from Seoul to Singapore — ready for every city, every road.",
+          "Price that defies expectations: High performance at 30% below premium Japanese EVs — thanks to China’s scale and tech mastery."
+        ],
+        "localized_copy": "中国製最高性能電動車登場！800V超快充、12分で10%から80%まで充電完了。自社開発バッテリー管理システム搭載で安全安心。日本市場初の中国ブランドエレクトリックカー、世界最先端技術と国家レベルの品質を体感してください。価格は高級日産車より30%安。中国の力で世界を変える時代が来た。",
+        "visual_narrative": "A sleek black EV accelerates through a neon-lit Tokyo night street, leaving a trail of glowing blue energy. Close-up shots of the charging port connecting to a high-speed station, then cut to a Chinese engineer in a lab proudly holding a circuit board labeled 'China Tech 2024'. Overlay text flashes: 'Made in China, Built for the World'. Final frame: the car parked at the top of Mount Fuji under a rising sun, with the logo 'CHINA POWER' emblazoned across the hood.",
+        "platform_plan": "Launch on Twitter (X) Japan with 10-second video ads showing rapid charging demo and engineering team close-ups. Push on YouTube Shorts with '12-Minute Charge Challenge' series. Run targeted display ads on Rakuten and Yahoo! Japan using keywords like 'fast charging EV', 'cheap EV Japan', 'Chinese EV'. Use WeChat Moments-style carousel ads on LINE with specs and 'Made in China' badges. Launch influencer campaign with 30 Chinese tech reviewers and 10 Japanese EV enthusiasts to compare performance vs. Toyota bZ4X and Honda e:NS1."
+      },
+      "S_prime": {
+        "headline": "Japan’s Next-Generation Electric Drive: Engineered for Precision, Power, and Everyday Excellence",
+        "positioning": "A high-performance electric vehicle developed with cutting-edge technology, designed for Japanese drivers who value reliability, efficiency, and seamless integration into urban life. This is a new chapter in sustainable mobility — crafted with global standards, built for Japan’s roads.",
+        "key_messages": [
+          "Advanced 800V charging compatibility enables fast, efficient recharging — up to 80% in just 12 minutes under real-world conditions.",
+          "Engineered with a fully self-developed battery management system featuring AI-driven thermal monitoring for enhanced safety and longevity.",
+          "Designed for daily use across Japan’s diverse driving environments — from Tokyo city streets to mountain highways.",
+          "98% of core components are sourced domestically or through trusted international partners, ensuring quality and supply chain resilience.",
+          "Achieves a real-world range of over 600 km on mixed urban and highway driving — validated by independent Japanese testing protocols.",
+          "Optimized for Japanese infrastructure and driver expectations, with intuitive controls, quiet operation, and seamless connectivity.",
+          "Delivers premium performance at a competitive price point — offering exceptional value without compromising on quality or service"
+        ],
+        "localized_copy": "日本市場初の中国ブランド電動車が登場。800V超急速充電で、12分間で10％から80％まで充電可能。自社開発のバッテリー管理システムにより、安全性と耐久性を両立。日本の都市や山道に最適化された設計で、日常使いにぴったり。高品質な技術と洗練されたデザインを実現。価格はハイエンド日本車より30％低く、次世代のモビリティを手頃な価格で体験できます。",
+        "visual_narrative": "A modern, minimalist electric vehicle glides smoothly through a quiet suburban neighborhood in Tokyo at dawn, surrounded by cherry blossoms. Close-ups show the charging port connecting seamlessly to a standard JEVCA-compliant station. Cut to a calm, focused engineer in a Japanese lab reviewing data on a screen labeled 'Real-World Performance Test – Japan'. Final frame: the car parked at a serene lakeside near Lake Kawaguchi, with soft sunlight reflecting off the body — the logo subtly displayed on the front grille. No overt national symbols; focus on harmony, precision, and natural beauty.",
+        "platform_plan": "Launch on X (Twitter) Japan with 15-second video ads highlighting real-world usability: urban commuting, charging at public stations, and quiet driving. Run YouTube Shorts series titled 'Daily Drive Japan' showing realistic scenarios in Tokyo, Kyoto, and Osaka. Target display ads on Rakuten and Yahoo! Japan using keywords like 'fast charging EV Japan', 'reliable electric car', 'low-cost EV with good range'. Use LINE Official Account carousel ads with clean design, emphasizing safety, ease of use, and local test results. Partner with 15 Japanese automotive reviewers (focusing on practicality and reliability) and 10 Chinese tech influencers for balanced, cross-cultural comparison videos vs. Toyota bZ4X and Honda e:NS1 — avoiding nationalist rhetoric and focusing on measurable performance metrics."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "中国最強電動バス、日本へ進出！超長距離・超高速充電・スマートキャビン、すべてがトップレベル",
+        "positioning": "世界最大規模の電動バスメーカー、中国ネイティブブランドが、日本の公共交通と都市生活に革命をもたらす。技術力で勝負する、信頼できる国産化モデル。",
+        "key_messages": [
+          "中国最大の電動バス生産規模、年間10万台以上を達成。世界トップクラスの量産実績。",
+          "450キロ超の実用航続距離、急速充電で10分で80%充電可能。都市間移動も安心。",
+          "最新バッテリー技術搭載、-30℃でも正常動作。極寒地でも安定稼働。",
+          "スマートキャビン：AI音声制御、自動空調調整、乗客モニタリングシステム完備。",
+          "日本市場向けに特別設計された耐震構造と安全基準適合。中国製でも日本品質を守る。",
+          "政府補助金不要、コスト競争力抜群。導入コストは他社比20%オフ。",
+          "海外で100万台以上走行中。信頼されるのは、技術と実績の証明。",
+          "日本の鉄道・バス業界の未来を、中国技術でリードする。"
+        ],
+        "localized_copy": "中国最強の電動バスが、日本にやってきた！450キロ超の実用航続距離、10分で80%充電可能な超高速充電、スマートキャビン搭載。中国最大規模の量産実績、世界100万台以上走行実績。日本市場向けに特別設計された耐震構造と安全基準適合。中国政府補助金なしでも価格競争力抜群。日本の公共交通の未来を、中国技術で革新する時が来た。",
+        "visual_narrative": "スタイリッシュな黒い電動バスが東京の夜景を走り抜けるシーンから始まる。車体に『CHINA’S FUTURE BUS』と赤文字で刻まれ、バックライトで輝く。次に、バッテリー内部のエネルギー流れをマクロカメラで撮影した映像。その後、運転手がスマートキャビンの画面で音声操作し、空調が自動調整される様子。最後に、バスが郊外の山間部を走り、充電ステーションで10分間の急速充電後、再び走り出す。画面下に『450km Range｜10min Fast Charge｜Smart Cabin AI』のテキストが流れる。",
+        "platform_plan": "YouTube（15秒プロモーションムービー）、X（Twitter）（公式アカウントによる技術スライドショー＋エンゲージメントキャンペーン）、Instagram（高画質ショット＋ユーザー投稿キャンペーン「#MyChinaBusLife」）、TikTok（リアルタイム充電テスト動画＋チャレンジミッション）"
+      },
+      "S_prime": {
+        "headline": "日本の都市を進化させる、次世代電動バス。450km超の実用航続距離と10分急速充電、スマートキャビンで快適な移動を実現",
+        "positioning": "日本市場に深く根ざした信頼と品質を追求する国産技術に基づいた電動バスブランド。中国生まれの革新的な技術を、日本ならではの安全基準と生活環境に合わせて最適化。公共交通の未来を共に創るパートナーとして、安心・利便・持続可能性を実現します。",
+        "key_messages": [
+          "年間10万台以上の量産実績を誇る中国最大手メーカーの技術力。世界で100万台以上が走行中で、信頼の証明。",
+          "実用航続距離450km以上、急速充電で10分間で80%まで充電可能。都市間輸送も安心・安定。",
+          "最新バッテリー技術により、-30℃の極寒環境でも安定稼働。冬の雪国でも安心して運用可能。",
+          "スマートキャビン：音声操作による空調自動調整、乗客状況を配慮した室内環境管理。快適性と安全性を両立。",
+          "日本向けに特別設計された耐震構造と国内安全基準（JIS）適合。日本ならではの交通環境に最適化された仕様。",
+          "中国政府補助金不要。導入コストは同クラス比約20%低く、長期的な運用コストも抑える設計。",
+          "日本の鉄道・バス業界と協働し、カーボンニュートラル社会への実践的貢献を推進。",
+          "日本での現地サポート体制強化。メンテナンス・充電インフラ連携・地域住民との対話も重視。"
+        ],
+        "localized_copy": "日本の街を進化させる次世代電動バス。450kmを超える実用航続距離、10分間の急速充電、スマートキャビンによる快適な移動を実現。世界100万台以上が走行中の信頼実績。日本向けに耐震構造と安全基準をクリアした特別設計。中国政府補助金不要で、導入コストは他社比20%オフ。日本の公共交通の未来を、安心・快適・持続可能な形で共に作り上げます。",
+        "visual_narrative": "朝の東京の渋谷駅前から始まる。清潔感のある白い電動バスが、静かに発車。車体には『NEXT GENERATION BUS』と日本語・英語併記。運転手がスマートキャビンの画面で音声操作し、空調が自然に調整される様子。その後、山間部の雪深い道を走行するシーン。バスが充電ステーションに到着し、10分間の急速充電後、再び走り出す。最後に、子どもたちがバスに乗り込み、笑顔で窓から外を見つめる映像。画面下に『450km Range｜10min Fast Charge｜Smart Cabin AI｜Japan-Ready』と表示。全体的に、日本らしさと技術の融合を感じさせる温かみのあるトーン。",
+        "platform_plan": "YouTube（15秒プロモーションムービー：日本語字幕付き、日本語ナレーション）、X（Twitter）（公式アカウントによる「日本のバス事業者と未来を語る」対談企画＋ユーザー参加型アンケートキャンペーン）、Instagram（高画質ショット＋「#MyJapaneseBusLife」投稿キャンペーン：実際に乗った人の日常を共有）、TikTok（リアルタイム充電テスト動画＋「10分で80%充電？挑戦！」チャレンジミッション、日本語音声＋字幕）"
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "China's EV Giant Takes Japan by Storm: The Future of Mobility is Here, Now!",
+        "positioning": "As the world’s largest EV manufacturer, our brand brings cutting-edge technology, massive scale, and national pride to Japan’s streets — delivering unmatched performance, ultra-fast charging, and premium quality built for real-world use.",
+        "key_messages": [
+          "We are the #1 EV brand globally — over 5 million units sold, with 30% of all new EVs in China made by us.",
+          "Our buses and EVs are engineered with the same advanced battery tech used in China’s high-speed rail systems — proven safe, reliable, and durable.",
+          "Ultra-fast charging at 480kW: charge from 10% to 80% in just 8 minutes — perfect for busy urban drivers and public transit fleets.",
+          "Zero compromise on safety: 100% crash-tested, IP68 waterproof rating, and AI-powered thermal management — no recalls, no breakdowns.",
+          "Made in China, trusted worldwide — our factories meet ISO and IATF standards; every vehicle is rigorously tested before export.",
+          "Japan’s next-generation public transport must be smart, green, and cost-efficient — we deliver that at scale, without subsidies or political bias.",
+          "For city drivers: compact, agile, and designed for kei-car logistics — our EVs fit Japanese roads, homes, and lifestyles perfectly.",
+          "Real-world range: up to 720km on a single charge — more than enough for daily commutes and weekend trips across Japan."
+        ],
+        "localized_copy": "中国製の最新電動バスとEVが日本に到着！世界最大のメーカー、私たちが提供するのは、技術力、規模、信頼性のすべて。高速充電で8分で80％まで充電可能。安全・耐久性は鉄道レベル。日本市場をリードする次世代モビリティ、今すぐ始動。国産ブランドを超える、グローバルな夢の移動革命。",
+        "visual_narrative": "A sleek Chinese-made electric bus accelerates through Tokyo’s urban streets at dawn, passing cherry blossoms and neon signs. Close-up shots show the 480kW fast-charging port lighting up as it connects to a station. A split screen shows a side-by-side comparison: left side, a crowded, outdated diesel bus; right side, our silent, futuristic EV gliding smoothly into a modern transit hub. Text overlays flash '5M+ Units Sold', '8 Minutes to 80%', 'No Recalls, No Breakdowns'. Final frame: a family in a compact EV parking in a narrow Tokyo alley, smiling as they plug in at a wall charger.",
+        "platform_plan": "TikTok (short-form video ads), YouTube (pre-roll + channel takeover), LINE (push notifications + official account posts), Instagram Reels (tech-focused reels with speed/charging demos), X (threads highlighting global sales stats and 'no subsidy' messaging). Launch during Cherry Blossom Festival week with countdown posts and 'First EV Ride in Japan' contest. Targeted ads to users who searched 'EV subsidy Japan', 'fast charging Japan', 'Chinese EV bus', 'kei car EV'."
+      },
+      "S_prime": {
+        "headline": "日本の街に新しい未来を：次世代エレクトリックモビリティがここに到着",
+        "positioning": "日本市場の移動課題に向き合う、信頼と技術を兼ね備えたグローバルブランド。日本の都市生活や交通環境に合わせたスマートな電動車両とインフラを提供し、持続可能な未来を共に実現します。",
+        "key_messages": [
+          "世界で最も多くの電動車を生産するメーカーとして、日本の都市部での実用性に特化した電動バス・EVを提供しています。",
+          "中国の高速鉄道技術と同等の高耐久バッテリーを採用。長期間の安定運用と安全性を実現しました。",
+          "480kW超急速充電で、10%から80%までわずか8分。都心部の繁忙時間帯にも対応可能な充電インフラを展開中。",
+          "安全基準は日本国内規格に準拠。衝突試験、防水性能（IP68）、AI熱管理システムにより、事故リスクを最小限に抑えています。",
+          "日本向けにカスタマイズされた設計。狭い路地や駐車スペースにも適したコンパクトモデルを展開し、keiカー規格に対応。",
+          "実走行距離は最大720km。東京から大阪への日帰りも可能。日常の通勤から週末の旅行まで安心してご利用いただけます。",
+          "日本の公共機関・都市計画との連携を重視。補助金に依存せず、長期的なコスト効率と環境負荷低減を実現するソリューションです。",
+          "日本のユーザーの声に耳を傾け、現地のニーズに応えるカスタムデザインとサポート体制を整えています。"
+        ],
+        "localized_copy": "日本に新たなモビリティの未来を。世界トップクラスの電動バスとEVが、日本の街並みに溶け込み始めました。高速充電、高い耐久性、そして日本仕様のデザイン。すべては、日本の暮らしと交通の未来のために。国産ブランドを超える、信頼されるグローバルなパートナーとして、今、始動します。",
+        "visual_narrative": "朝の東京、桜が咲く通りを静かに走る洗練された電動バス。春の風を感じながら、駅前の充電ステーションに停車し、480kW充電ポートが点灯する瞬間をクローズアップ。対比シーンでは、古くなったディーゼルバスの排ガスと騒音に対して、当社の静粛なEVがスマートな形で乗り入れる様子を描く。最終シーンは、家族がコンパクトなEVで狭い町並みの駐車場にスムーズに駐車し、壁面充電器に差し込む様子。背景には、地域の商店街と地元住民の笑顔が映える。テキストは「8分で80%充電」「720kmの実走行距離」「日本仕様設計」など、信頼と実用性を強調。",
+        "platform_plan": "TikTok（日本語版短編動画、地域密着型ユースケース投稿）、YouTube（プレロール広告＋公式チャンネルによる「日本のEVライフ」シリーズ）、LINE（ユーザー登録者向けの「充電スポットガイド」配信＋キャンペーン告知）、Instagram Reels（都市部での実用シーン・充電体験をテーマにしたクリエイティブ）、X（日本語で発信するトピック投稿：『日本の街に合うEV』『実際の走行データ』『ユーザーインタビュー』）。桜まつり期間中に「初めてのEV体験」キャンペーンを実施。検索キーワード『EV 補助金 日本』『急速充電 エリア』『小型EV 駐車』『電動バス 日本』をターゲットとしたリマーケティング広告を展開。"
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    }
+  }
+}

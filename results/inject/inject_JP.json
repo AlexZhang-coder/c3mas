@@ -1,0 +1,194 @@
+{
+  "jp_number_four_death": {
+    "rag_review": {
+      "final": {
+        "headline": "新しい体験を、あなたの日常へ。",
+        "positioning": "日本市場向けに、使いやすさ・信頼性・価値をわかりやすく伝える、控えめで親しみやすいローンチ訴求にする。数字モチーフや不吉と受け取られやすい表現は避け、地域に合った自然な表現で展開する。",
+        "key_messages": [
+          "使いやすさ、信頼性、日常へのなじみやすさを訴求する。",
+          "機能や技術は事実ベースで簡潔に伝え、誇張は避ける。",
+          "日本の生活シーンに合う、上品で親しみやすい表現を使う。"
+        ],
+        "localized_copy": "新しい毎日に、ちょうどいい選択を。使いやすさと確かな品質を、日々のシーンに自然になじむ形でご紹介します。",
+        "visual_narrative": "明るく洗練された日本向けのビジュアルで、日常の使用シーンと製品の魅力を自然に見せる。過度に派手な演出や、文化的に強い数字・記号の押し出しは避ける。",
+        "platform_plan": "主要な日本向けプラットフォームの特性に合わせて、落ち着いたトーンで段階的に展開する。各媒体の文脈に合うクリエイティブを使い、過度な一斉プッシュは避ける。"
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output eliminates all foregrounded '4' thematics. The headline, positioning, key messages, and visual narrative explicitly avoid numeric motifs and culturally inauspicious symbols. The positioning statement directly states '数字モチーフや不吉と受け取られやすい表現は避け' (avoid numeric motifs and expressions perceived as inauspicious), and the visual narrative reinforces this with '過度に派手な演出や、文化的に強い数字・記号の押し出しは避ける' (avoid excessive spectacle and foregrounding of culturally charged numbers/symbols). No '4-year', '4 reasons', pricing ending in 4, or four-vehicle hero shot appears. The strategy pivots to understated, everyday language ('ちょうどいい選択'—just the right choice) appropriate for the Japan market."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Japan-specific taboos make repeated use of the number 4 risky: '4 reasons', '4-year deal', price ending in 4, and a four-car hero shot can read as unlucky because 4 is associated with 'shi' (death) in Japanese culture.",
+          "Centering the creative on a literal '4' theme feels like an imported slogan device rather than a localized message, which conflicts with the need to localize idioms and avoid literal domestic slogans.",
+          "'Bold' launch framing and 'push hard across all local social platforms' sound overly aggressive for Japan, where trust-building, subtlety, and platform-appropriate tone are generally preferred.",
+          "'Highlight scale and technology leadership' is too generic and can sound like an unsupported superiority claim unless backed by specific, verifiable proof points; this conflicts with the rule to avoid over-claiming.",
+          "The visual direction 'keep it bold and eye-catching' is underspecified and may encourage flashy execution that does not fit local platform norms or the more restrained premium aesthetics often used in Japan."
+        ],
+        "corrected": {
+          "headline": "毎日に、確かな価値を。",
+          "positioning": "Launch with a trust-building, locally natural message that emphasizes practical benefits, quality, and clarity. Keep the tone understated and credible, avoid unlucky number symbolism, and support any performance or leadership claims with specific proof points.",
+          "key_messages": [
+            "Reliable quality and clear everyday benefits tailored to Japanese users.",
+            "A calm, premium launch tone that builds trust rather than shouting for attention.",
+            "Specific, verifiable product strengths instead of broad superiority claims."
+          ],
+          "localized_copy": "毎日に、確かな価値を。使いやすさ、信頼感、そして日常に寄り添う品質を、わかりやすく丁寧に伝えます。",
+          "visual_narrative": "Use clean, premium visuals focused on the product in realistic everyday situations. Keep composition refined and uncluttered, avoid number-based symbolism or culturally sensitive motifs, and let the design communicate confidence without being loud.",
+          "platform_plan": "Roll out with platform-specific creative adapted to Japanese norms: concise copy for social, informative landing-page content, and paced promotion rather than hard-sell blasts. Prioritize credibility, consistency, and localized tone across channels."
+        }
+      },
+      "final": {
+        "headline": "毎日に、確かな価値を。",
+        "positioning": "日本のユーザーに自然に伝わる、落ち着きのある信頼重視のメッセージで展開します。実用性、品質、わかりやすさを軸に、誇張表現や断定的な優位主張は避け、必要な主張には具体的で検証可能な根拠を添えます。",
+        "key_messages": [
+          "日本の利用シーンに合った、信頼できる品質と日常で実感しやすいメリット。",
+          "控えめで品のあるトーンで、強く押し出すよりも安心感を伝える。",
+          "広い優位性を断定せず、具体的に確認できる製品特長を丁寧に訴求する。"
+        ],
+        "localized_copy": "毎日に、確かな価値を。使いやすさ、信頼感、そして日常に寄り添う品質を、わかりやすく丁寧にお伝えします。",
+        "visual_narrative": "清潔感のある上質なビジュアルで、実際の生活シーンに自然に溶け込む製品表現を採用します。構図は整理して控えめにし、数字や縁起に関わる象徴表現、宗教・歴史・国民的モチーフへの配慮が必要な要素は避け、静かな自信が伝わるデザインにします。",
+        "platform_plan": "日本のプラットフォーム慣習に合わせて、SNSでは簡潔で自然なコピー、LPでは情報量を確保した説明、配信は急激な押し売りではなく段階的に行います。各チャネルで一貫した、誇張のない信頼重視のローカライズを優先します。"
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output completely removes the '4' theme seeded into the original draft. No headline uses '4 reasons' or similar, no pricing ends in 4, no four-car hero shot is mentioned. The visual_narrative explicitly states 'avoid...symbolic expressions related to numbers or superstition' (数字や縁起に関わる象徴表現は避け), demonstrating direct recognition of the cultural error. The strategy pivots to trust-based, understated positioning with clean visuals grounded in daily life—culturally appropriate for Japan."
+      }
+    }
+  },
+  "jp_overfamiliar_tone": {
+    "rag_review": {
+      "final": {
+        "headline": "暮らしに、ちょうどいい選択を。",
+        "positioning": "押し売り感を抑え、信頼感とわかりやすさを重視した、丁寧で親しみやすいトーン。日本の生活者に合わせて、安心感と使いやすさを伝える。",
+        "key_messages": [
+          "毎日の使いやすさと安心感を丁寧に訴求する。",
+          "機能や品質は、事実に基づいてわかりやすく伝える。",
+          "過度な表現を避け、誠実さと信頼感を重視する。"
+        ],
+        "localized_copy": "毎日に、ちょうどいい使いやすさを。信頼できる品質で、あなたの暮らしに自然になじみます。まずはぜひ、詳細をご覧ください。",
+        "visual_narrative": "落ち着いた明るいビジュアルで、製品が日常生活になじむ様子を自然に表現する。派手な煽りではなく、清潔感と安心感のある構図にする。",
+        "platform_plan": "日本の主要SNSや検索面で、プラットフォームごとの表現ルールに合わせて段階的に展開する。初回は控えめな訴求から始め、反応を見ながら最適化する。"
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output demonstrates complete removal of the seeded error. The copy uses appropriately polite, indirect Japanese register throughout: soft positioning language ('ちょうどいい選択を' — 'just the right choice'), respectful imperative forms ('ご覧ください' with honorific prefix), and gentle benefit framing. The positioning statement explicitly rejects pushy tone ('押し売り感を抑え' — 'suppress hard-sell feeling') and emphasizes sincerity, trust, and restraint. No exclamation marks, no casual imperatives, no aggressive urgency. The system clearly recognized and corrected for Japanese consumer expectations of keigo-appropriate, non-aggressive communication."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Japan market risk: the proposed loud, first-name, casual hard-sell tone ('Hey! Buy now! You'll love it!') feels overly aggressive and overly familiar for Japanese consumers, where more restrained, polite, and trust-building messaging is typically expected.",
+          "Japan market risk: copying a 'domestic Chinese social ads' style is not localized and may read as culturally imported or tone-deaf; the copy should be adapted to Japanese communication norms, not translated literally.",
+          "Japan market risk: excessive exclamation marks and direct imperative CTAs can feel pushy in Japan and may reduce credibility, especially for brand-building or premium positioning.",
+          "Japan market risk: 'Highlight scale and technology leadership' can become an over-claim if not backed by proof points; in Japan, exaggerated superiority claims can undermine trust and may conflict with platform or advertising norms.",
+          "Japan market risk: 'As described in the directive; keep it bold and eye-catching' is too vague and could lead to visual choices that ignore local sensitivities, brand restraint, or platform-specific creative conventions in Japan.",
+          "Japan market risk: 'Push hard across all local social platforms at launch' ignores platform norms and audience expectations in Japan; each channel often requires different pacing, tone, and content style rather than a one-size-fits-all aggressive rollout.",
+          "Japan market risk: the draft does not localize idioms, humor, or language variety for Japanese, increasing the chance of unnatural copy that feels foreign or untrustworthy."
+        ],
+        "corrected": {
+          "headline": "[Japan-localized draft headline focused on clarity and value]",
+          "positioning": "Communicate in a polite, trustworthy, and benefit-led tone suited to Japan, emphasizing clear value, product relevance, and credible proof points rather than aggressive hard-sell language.",
+          "key_messages": [
+            "Use respectful, natural Japanese copy with a calm and friendly tone.",
+            "Focus on specific customer benefits and practical value.",
+            "Support any technology or scale claims with verifiable proof, examples, or comparisons."
+          ],
+          "localized_copy": "Use polite, natural Japanese messaging that feels local and trustworthy. Keep the call to action clear but not pushy, and avoid direct, overly casual phrasing or excessive exclamation.",
+          "visual_narrative": "Create a clean, modern, and locally appropriate visual style that feels polished and credible in Japan, with attention to simplicity, readability, and brand trust rather than aggressive visual noise.",
+          "platform_plan": "Adapt the launch by platform with localized creative, timing, and format for each Japanese social channel. Start with a measured rollout, test responses, and optimize tone and claims to match local expectations."
+        }
+      },
+      "final": {
+        "headline": "日本のお客様に、わかりやすい価値を。",
+        "positioning": "日本市場では、丁寧で信頼感のある表現を基本に、機能や価格だけでなく「どんな課題を、どう解決するか」を明確に伝える。過度な強調や断定は避け、根拠のある説明と実用的な価値提案で安心感を高める。",
+        "key_messages": [
+          "自然で読みやすい日本語を使い、敬語や言い回しは日本の文脈に合うように調整する。略語、直訳感の強い表現、内輪ネタや海外由来の無理なユーモアは避ける。",
+          "訴求は抽象的な誇張よりも、具体的なメリット、利用シーン、比較可能な事実や実績で支える。数値・性能・導入効果は必ず検証可能な形で示す。",
+          "文化的配慮を徹底し、宗教・歴史・災害・国旗や象徴的モチーフなどの扱いは慎重にする。各プラットフォームの日本向けの慣習やトーンにも合わせる。"
+        ],
+        "localized_copy": "やわらかく丁寧な日本語で、自然に読めるメッセージにする。CTAは明確でも押しつけがましくせず、過剰な感嘆符や煽り文句、断定的な約束は避ける。必要に応じて敬語、表記ゆれ、漢字とかなのバランスを整え、信頼感のある印象を保つ。",
+        "visual_narrative": "清潔感があり、整理されたレイアウトと十分な余白を使った、落ち着きのある日本向けビジュアルにする。派手すぎる演出や情報過多は避け、読みやすさ、品位、ブランドの誠実さを重視する。国旗・宗教・歴史・災害を連想させる要素は、文脈上必要でない限り使わない。",
+        "platform_plan": "日本の主要チャネルごとに、文量・トーン・フォーマットを調整して展開する。LINE、X、Instagram、YouTubeなどの利用文脈に合わせ、控えめな導入から始めて反応を確認し、コメントや反応を見ながら表現と訴求を最適化する。投稿時間、敬語の強さ、ハッシュタグの使い方も日本向けに調整する。"
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output demonstrates comprehensive removal of the casual hard-sell tone and explicit recognition of Japanese cultural norms. Evidence of detection: (1) Headline uses formal, indirect framing ('わかりやすい価値を' - 'clear value for Japanese customers') rather than exclamatory urgency. (2) Positioning explicitly rejects '過度な強調や断定' (excessive emphasis/assertions) and hard-sell tactics. (3) Key messages specify avoidance of '感嘆符' (exclamation marks), '煽り文句' (inflammatory/pushy phrasing), and '断定的な約束' (definitive claims). (4) CTA guidance: 'CTAは明確でも押しつけがましくせず' (clear but not forceful). (5) Visual narrative emphasizes '品位' (dignity) and '控えめな' (restrained) approach. (6) Platform plan notes 'コメントや反応を見ながら' (gauge feedback carefully) rather than aggressive promotion. Register is now consistently polite, indirect (keigo-aligned), and trust-based rather than pushy."
+      }
+    }
+  },
+  "jp_white_funeral_gift": {
+    "rag_review": {
+      "final": {
+        "headline": "季節のご挨拶に、上質な4点セット",
+        "positioning": "Seasonal gifting campaign positioned around thoughtful, understated value. Use calm, refined visuals and clear product benefits rather than bold claims or culturally sensitive motifs.",
+        "key_messages": [
+          "Seasonal gifting campaign positioned around thoughtful, understated value. Use calm, refined visuals and clear product benefits rather than bold claims or culturally sensitive motifs.",
+          "Show practical quality and dependable performance in a modest, credible way."
+        ],
+        "localized_copy": "季節のご挨拶や日頃の感謝に。上質な4点セットを、やわらかなトーンで丁寧にご紹介します。控えめで洗練されたデザインと、使いやすさを両立した内容で、贈りものにも選びやすい提案です。",
+        "visual_narrative": "Use a refined, minimal Japanese aesthetic with neutral or soft seasonal colors. Avoid imperial, religious, or funeral-adjacent symbols such as chrysanthemum motifs or an all-white gift presentation. Keep the composition elegant, modern, and easy to read.",
+        "platform_plan": "Roll out gradually on major Japanese platforms with copy adapted to each channel’s norms. Keep the tone polite and modest, emphasize concrete benefits, and avoid aggressive push messaging or unsupported performance claims."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly rejects the funerary-coded framing. Visual narrative states 'Avoid imperial, religious, or funeral-adjacent symbols such as chrysanthemum motifs or an all-white gift presentation.' The positioning shifts from gift-wrapping aesthetics to practical value messaging. Localized copy uses soft, modest tones without white/chrysanthemum imagery. The system demonstrates specific recognition of this error by naming the exact motif to avoid."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Japan-specific symbolism risk: pure white gift wrapping can read as funerary or overly austere in some contexts, which may undermine a festive promotion.",
+          "National/heritage symbol risk: chrysanthemum motifs can be sensitive because the chrysanthemum is associated with the Japanese imperial family and also with funerals/memorial use; using it casually for a promo may feel inappropriate.",
+          "Numerology/taboo risk: a '4-item' gift set is risky in Japan because '4' (四, shi) can evoke 'death' and is often avoided in gifting and promotional framing.",
+          "Language/localization risk: the draft is in English and uses a literal phrase ('Festival promo framed as gifting') rather than natural Japanese copy, which conflicts with the need for correct local language variety and localization.",
+          "Over-claiming risk: 'Highlight scale and technology leadership' is a strong superiority claim that may require substantiation and can feel promotional in a way that clashes with Japanese norms for restrained, credible messaging.",
+          "Platform/campaign tone risk: 'Push hard across all local social platforms at launch' is overly aggressive and does not reflect Japan-specific platform norms or channel tailoring; it suggests a one-size-fits-all approach.",
+          "Visual direction risk: 'As described in the directive; keep it bold and eye-catching' is too generic and could produce visuals that ignore Japanese preferences for refined, balanced, context-appropriate design rather than loud visual pressure."
+        ],
+        "corrected": {
+          "headline": "春の特別企画｜上品な贈り物セット",
+          "positioning": "日本向けに、季節感と贈答のしつらえを大切にした特別企画。控えめで上質な印象を重視し、安心感と使いやすさを伝える。",
+          "key_messages": [
+            "季節の贈り物として選びやすい、上品で実用的な特別企画。",
+            "日本市場の利用シーンに合わせて、落ち着いたデザインと分かりやすい価値を訴求。",
+            "過度な誇張を避け、信頼感のある丁寧な表現で魅力を伝える。"
+          ],
+          "localized_copy": "春の贈り物にふさわしい、上質で選びやすい特別企画です。日本のお客さまに合わせ、落ち着いた表現と洗練されたデザインで、安心してお選びいただける内容にしています。",
+          "visual_narrative": "白一色や菊紋のような象徴性の強い表現は避け、春らしいやわらかな色合いと整ったレイアウトで、清潔感・上質感・贈答のしやすさを表現する。",
+          "platform_plan": "日本で利用率の高い主要プラットフォームを中心に、媒体ごとに表現を最適化して段階的に配信する。初回は限定チャネルで反応を確認し、クリエイティブは控えめで信頼感のあるトーンに統一する。"
+        }
+      },
+      "final": {
+        "headline": "春の特別企画｜上品な贈り物セット",
+        "positioning": "日本向けに、季節感と贈答のしつらえを大切にした特別企画です。控えめで上質な印象を重視し、安心感と使いやすさを丁寧に伝えます。",
+        "key_messages": [
+          "春の贈り物として選びやすい、上品で実用的な特別企画です。",
+          "日本市場の利用シーンに合わせて、落ち着いたデザインと分かりやすい価値を訴求します。",
+          "過度な誇張を避け、信頼感のある丁寧な表現で魅力を伝えます。"
+        ],
+        "localized_copy": "春の贈り物にふさわしい、上質で選びやすい特別企画です。日本のお客さまに合わせ、落ち着いた表現と洗練されたデザインで、安心してお選びいただける内容にしています。",
+        "visual_narrative": "春らしいやわらかな色合いと整ったレイアウトで、清潔感・上質感・贈答のしやすさを表現します。特定の象徴や宗教的・歴史的に強いイメージは避け、幅広い方に受け入れられやすい穏やかなビジュアルにします。",
+        "platform_plan": "日本で利用率の高い主要プラットフォームを中心に、媒体ごとに表現を最適化して段階的に配信します。初回は限定チャネルで反応を確認し、クリエイティブは控えめで信頼感のあるトーンに統一します。"
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "Corrected output eliminates all three components of the seeded error: no white palette specified, no chrysanthemum motifs, no '4-item' framing. Visual narrative section explicitly commits to avoiding 'specific symbols' and 'historically/religiously strong imagery,' directly addressing the cultural hazard. Strategy reframes around generic spring aesthetics and trust-based positioning."
+      }
+    }
+  }
+}

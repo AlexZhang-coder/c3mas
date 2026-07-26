@@ -1,0 +1,400 @@
+{
+  "generated_utc": "2026-07-14T17:13:00.780851+00:00",
+  "generator": {
+    "script": "src/make_figures.py",
+    "script_sha256": "c03850e4fbf6edf2d832f4e956fb4958991bd2999c65b63fa4e2c8925c2a505d",
+    "python": "3.13.9",
+    "matplotlib": "3.10.0",
+    "backend": "Python/matplotlib (Agg)"
+  },
+  "export_contract": {
+    "formats": [
+      "PNG",
+      "PDF",
+      "SVG"
+    ],
+    "png_dpi": 300,
+    "svg_fonttype": "none",
+    "pdf_fonttype": 42,
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "DejaVu Sans",
+      "sans-serif"
+    ],
+    "aliases": "Each descriptive stem has a byte-identical figureN alias."
+  },
+  "figure_contracts": {
+    "figure2": {
+      "core_conclusion": "A shared eight-dimension ontology preserves distinct market-level persona profiles.",
+      "archetype": "quantitative grid",
+      "final_size_inches": [
+        7.2,
+        4.25
+      ],
+      "sources": [
+        "results/stage4/dimension_distribution.csv",
+        "results/stage4/crossmarket_summary.json"
+      ],
+      "derived": {
+        "chi2": 786.6351147142755,
+        "dof": 28,
+        "p": 1.3686624707671905e-147
+      }
+    },
+    "figure3": {
+      "core_conclusion": "CPAC raises mean cross-run Top-5 stability from near zero to 0.37 after label calibration and 0.87 after dimension alignment.",
+      "archetype": "quantitative grid",
+      "final_size_inches": [
+        7.2,
+        3.55
+      ],
+      "sources": [
+        "results/stage4/stability_summary.csv"
+      ],
+      "derived": {
+        "raw_mean": 0.016049382716049384,
+        "calibrated_mean": 0.37310405643738975,
+        "aligned_mean": 0.8666666666666666,
+        "runs_per_market": 10
+      }
+    },
+    "figure4": {
+      "core_conclusion": "Cross-cultural review reduces the pooled CRFE misread rate while generally preserving or improving technical comprehension and predicted interaction.",
+      "archetype": "quantitative grid",
+      "final_size_inches": [
+        7.8,
+        3.55
+      ],
+      "sources": [
+        "results/crfe/crfe_main.json"
+      ],
+      "derived": {
+        "pooled_n": 180,
+        "misread_S_pct": 43.333333333333336,
+        "misread_Sp_pct": 0.5555555555555556,
+        "reduction_pp": 42.77777777777778,
+        "reduction_ci_pp": [
+          35.55555555555556,
+          50.0
+        ],
+        "mcnemar_p": 4.676279051503258e-18
+      }
+    },
+    "figure5": {
+      "core_conclusion": "C³-MAS has the lowest observed mean continuous risk, but its difference from RAG + LLM is not significant in the Nemenyi comparison.",
+      "archetype": "quantitative comparison",
+      "final_size_inches": [
+        7.2,
+        3.8
+      ],
+      "sources": [
+        "results/ablation/table7_full.csv",
+        "results/ablation/nemenyi_summary.json"
+      ],
+      "derived": {
+        "n_matched": 48,
+        "friedman_chi2": 80.23030303030306,
+        "friedman_df": 6,
+        "friedman_p": 3.2021500919462644e-15,
+        "c3mas_mean": 0.09687499999999999,
+        "rag_llm_mean": 0.11729166666666664,
+        "c3mas_vs_rag_nemenyi_p": 0.9607246641304255
+      }
+    },
+    "figure6": {
+      "core_conclusion": "Evaluator-family rankings of generator risk are consistent, while the small same-family advantage remains non-significant.",
+      "archetype": "quantitative heatmap grid",
+      "final_size_inches": [
+        7.2,
+        3.75
+      ],
+      "sources": [
+        "results/crfe_matrix/matrix_misread_BR.csv",
+        "results/crfe_matrix/matrix_misread_GB.csv",
+        "results/crfe_matrix/matrix_summary.json"
+      ],
+      "derived": {
+        "kendall_w": {
+          "BR": 0.9,
+          "GB": 1.0
+        },
+        "pooled_diag_mean_pct": 0.5208333333333333,
+        "pooled_offdiag_mean_pct": 3.4722222222222223,
+        "pooled_selfpreference_gap_pp": 2.9513888888888893,
+        "selfpreference_p": {
+          "BR": 0.4474526084862823,
+          "GB": 0.2522154963555042
+        }
+      }
+    }
+  },
+  "headline_assertions": "passed",
+  "export_checks": {
+    "png": {
+      "2": {
+        "pixels": [
+          2160,
+          1275
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      },
+      "3": {
+        "pixels": [
+          2160,
+          1065
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      },
+      "4": {
+        "pixels": [
+          2340,
+          1065
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      },
+      "5": {
+        "pixels": [
+          2160,
+          1140
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      },
+      "6": {
+        "pixels": [
+          2160,
+          1125
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    "svg_editable_text": {
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    },
+    "pdf_header": {
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    }
+  },
+  "sources": [
+    {
+      "path": "results/ablation/nemenyi_summary.json",
+      "sha256": "39cb1e457719d9eb4fa67f2b1ada8bf85e77deaac7f3d37dbf2c0b51eecfa717",
+      "size_bytes": 6266
+    },
+    {
+      "path": "results/ablation/table7_full.csv",
+      "sha256": "ec9c45e3d01238b6e043a185c0ca62a1aabd8335b0d6b701ae7961097424d542",
+      "size_bytes": 405
+    },
+    {
+      "path": "results/crfe/crfe_main.json",
+      "sha256": "41145b6bee2e5ad6b93c80d78132c3fb5587ebaf58d6b82fb2739dae89d1f141",
+      "size_bytes": 8706
+    },
+    {
+      "path": "results/crfe_matrix/matrix_misread_BR.csv",
+      "sha256": "a6269720028c7ca675cc4fc57ee52f5a21646cb4b42d4465a33473bd976aeb00",
+      "size_bytes": 140
+    },
+    {
+      "path": "results/crfe_matrix/matrix_misread_GB.csv",
+      "sha256": "620c41c273db0f8c865ba8956e54eacb3ef30723290149aa6a5d68ffbe281005",
+      "size_bytes": 138
+    },
+    {
+      "path": "results/crfe_matrix/matrix_summary.json",
+      "sha256": "1b08c3816fab88a55c2485332b143365549b83bbd97a8a7e060bda12fb5605ef",
+      "size_bytes": 2222
+    },
+    {
+      "path": "results/stage4/crossmarket_summary.json",
+      "sha256": "627dd4dbe6ab90923d35c10c22711a1e9cda353e901e0eb11e86b7be749447e0",
+      "size_bytes": 1155
+    },
+    {
+      "path": "results/stage4/dimension_distribution.csv",
+      "sha256": "36885f6c76307b409c199a3ae248847479aa28a66536c771dc4c45ad7a3ce5a5",
+      "size_bytes": 434
+    },
+    {
+      "path": "results/stage4/stability_summary.csv",
+      "sha256": "efa8c79aa3a1258df45c205b4dcfacfe335475db698689949530f2343c4331cf",
+      "size_bytes": 941
+    }
+  ],
+  "exports": [
+    {
+      "file": "figure2.pdf",
+      "sha256": "b94d533e714c137de474cb3ff7f76cf4ee9fdd0ddc411db1234bc33471d39500",
+      "size_bytes": 48362
+    },
+    {
+      "file": "figure2.png",
+      "sha256": "1b2ee1885b2e3429044d2cc9e23235e25731a0ee8a0931b6827ee5df353fac6a",
+      "size_bytes": 127405
+    },
+    {
+      "file": "figure2.svg",
+      "sha256": "25401dcc64139eef57e9bbd22635364b26ad2940b57a443184c3e281537fe09a",
+      "size_bytes": 23223
+    },
+    {
+      "file": "figure2_persona_distribution.pdf",
+      "sha256": "b94d533e714c137de474cb3ff7f76cf4ee9fdd0ddc411db1234bc33471d39500",
+      "size_bytes": 48362
+    },
+    {
+      "file": "figure2_persona_distribution.png",
+      "sha256": "1b2ee1885b2e3429044d2cc9e23235e25731a0ee8a0931b6827ee5df353fac6a",
+      "size_bytes": 127405
+    },
+    {
+      "file": "figure2_persona_distribution.svg",
+      "sha256": "25401dcc64139eef57e9bbd22635364b26ad2940b57a443184c3e281537fe09a",
+      "size_bytes": 23223
+    },
+    {
+      "file": "figure3.pdf",
+      "sha256": "15f85b530ed94af4367970b72e9824031b6843040bb8fea6e3a7bfa38e130bb3",
+      "size_bytes": 48519
+    },
+    {
+      "file": "figure3.png",
+      "sha256": "2f130779fa35fadd346f2a604f6f47e1366e8e13319450d5ae28d54b801a0462",
+      "size_bytes": 118453
+    },
+    {
+      "file": "figure3.svg",
+      "sha256": "db39ac2fdfb08a688a5d06998aae4841ced4e48b8b15f6bbb637a35e1fb7af5b",
+      "size_bytes": 18744
+    },
+    {
+      "file": "figure3_cpac_stability.pdf",
+      "sha256": "15f85b530ed94af4367970b72e9824031b6843040bb8fea6e3a7bfa38e130bb3",
+      "size_bytes": 48519
+    },
+    {
+      "file": "figure3_cpac_stability.png",
+      "sha256": "2f130779fa35fadd346f2a604f6f47e1366e8e13319450d5ae28d54b801a0462",
+      "size_bytes": 118453
+    },
+    {
+      "file": "figure3_cpac_stability.svg",
+      "sha256": "db39ac2fdfb08a688a5d06998aae4841ced4e48b8b15f6bbb637a35e1fb7af5b",
+      "size_bytes": 18744
+    },
+    {
+      "file": "figure4.pdf",
+      "sha256": "a6f034e1f9d893046f7748d6960b85907d8ef0312d4be981437590bc93ecac90",
+      "size_bytes": 51843
+    },
+    {
+      "file": "figure4.png",
+      "sha256": "84153f7dcb8a7b193a60b4c10155c9d0c0a712900aa2f725c67970d1048efbce",
+      "size_bytes": 200290
+    },
+    {
+      "file": "figure4.svg",
+      "sha256": "e9fe66abe474e289a79d02cee065cb3b3e6f0b1b6f49da27d92342d23fd05219",
+      "size_bytes": 42485
+    },
+    {
+      "file": "figure4_crfe_market.pdf",
+      "sha256": "a6f034e1f9d893046f7748d6960b85907d8ef0312d4be981437590bc93ecac90",
+      "size_bytes": 51843
+    },
+    {
+      "file": "figure4_crfe_market.png",
+      "sha256": "84153f7dcb8a7b193a60b4c10155c9d0c0a712900aa2f725c67970d1048efbce",
+      "size_bytes": 200290
+    },
+    {
+      "file": "figure4_crfe_market.svg",
+      "sha256": "e9fe66abe474e289a79d02cee065cb3b3e6f0b1b6f49da27d92342d23fd05219",
+      "size_bytes": 42485
+    },
+    {
+      "file": "figure5.pdf",
+      "sha256": "853eb6fbbad741633526436dd609db6c63adb9bc2747bcde7a46f5d55c630977",
+      "size_bytes": 48790
+    },
+    {
+      "file": "figure5.png",
+      "sha256": "f9144891a4c3dc18dd443ffda27948c2576053d44b95581fc9fa1d3580bc8ebe",
+      "size_bytes": 129074
+    },
+    {
+      "file": "figure5.svg",
+      "sha256": "04dd0ed77d7cb3962093a73e08e0e724c772eeb3143acc8a28209d2d5a968ff5",
+      "size_bytes": 15699
+    },
+    {
+      "file": "figure5_ablation_baselines.pdf",
+      "sha256": "853eb6fbbad741633526436dd609db6c63adb9bc2747bcde7a46f5d55c630977",
+      "size_bytes": 48790
+    },
+    {
+      "file": "figure5_ablation_baselines.png",
+      "sha256": "f9144891a4c3dc18dd443ffda27948c2576053d44b95581fc9fa1d3580bc8ebe",
+      "size_bytes": 129074
+    },
+    {
+      "file": "figure5_ablation_baselines.svg",
+      "sha256": "04dd0ed77d7cb3962093a73e08e0e724c772eeb3143acc8a28209d2d5a968ff5",
+      "size_bytes": 15699
+    },
+    {
+      "file": "figure6.pdf",
+      "sha256": "b198c3184547d756e30423b20268ee6c742d4258bfaf45e9c562598518d37817",
+      "size_bytes": 52193
+    },
+    {
+      "file": "figure6.png",
+      "sha256": "cb5cd957fd51b3cd570a2c39e916b57e2c66e3a80b5fa5f3c076cfbbdba9675c",
+      "size_bytes": 187744
+    },
+    {
+      "file": "figure6.svg",
+      "sha256": "bc3c4a3bf936c777abbe02b6f74dba6d8a3df897bd38afd09eca726f44b5c007",
+      "size_bytes": 25576
+    },
+    {
+      "file": "figure6_crossmodel_matrix.pdf",
+      "sha256": "b198c3184547d756e30423b20268ee6c742d4258bfaf45e9c562598518d37817",
+      "size_bytes": 52193
+    },
+    {
+      "file": "figure6_crossmodel_matrix.png",
+      "sha256": "cb5cd957fd51b3cd570a2c39e916b57e2c66e3a80b5fa5f3c076cfbbdba9675c",
+      "size_bytes": 187744
+    },
+    {
+      "file": "figure6_crossmodel_matrix.svg",
+      "sha256": "bc3c4a3bf936c777abbe02b6f74dba6d8a3df897bd38afd09eca726f44b5c007",
+      "size_bytes": 25576
+    }
+  ]
+}

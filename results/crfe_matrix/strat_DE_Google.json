@@ -1,0 +1,96 @@
+{
+  "market": "DE",
+  "gen_family": "Google",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Eröffnung der Ära der neuen Energie: Der chinesische Champion kommt glorreich nach Deutschland",
+        "positioning": "Der globale Verkaufschampion für Fahrzeuge mit neuer Energie, der den traditionellen Luxus durch die Demokratisierung der Technologie stürzt.",
+        "key_messages": [
+          "Globaler Champion: Über 9 Millionen produzierte Fahrzeuge mit neuer Energie beweisen unsere unschlagbare Qualität und das Vertrauen von Millionen Kunden weltweit.",
+          "Die revolutionäre Klingenbatterie: Absolut sicher, besteht den extremsten Nagelpenetrationstest ohne Rauch oder Feuer und eliminiert jede Angst vor thermischem Durchgehen.",
+          "8-in-1 elektrischer Antriebsstrang mit ultra-hoher thermischer Effizienz und intelligenter Wärmepumpentechnologie für sorgenfreie Reichweite im kalten deutschen Winter.",
+          "Chinesische Technologie führt die weltweite Automobilrevolution an. Wir definieren die Zukunft des intelligenten Reisens neu und bringen Luxus-Technologie für alle."
+        ],
+        "localized_copy": "Achtung, Deutschland! Der König der neuen Energie ist da. Haben Sie immer noch Angst vor der Reichweite? Haben Sie Zweifel an der Qualität? Unser globaler Erfolg spricht für sich. Mit der bahnbrechenden Klingen-Batterie-Technologie und der 800V-Super-Schnelllade-Plattform betreten wir den deutschen Markt nicht als Herausforderer, sondern als der weltweite Champion. Wir bringen Ihnen die 'Gleichheit von Technologie und Luxus'. Keine Kompromisse mehr bei überteuerten deutschen Premiummarken, die die elektrische Transformation verpasst haben. Spüren Sie die Geschwindigkeit Chinas. Jetzt Probe fahren und Teil der grünen Zukunft werden! Träume verändern die Welt.",
+        "visual_narrative": "Das Video beginnt mit einer futuristischen 3D-CGI-Animation der Erdkugel, die sich dreht und auf eine vollautomatische Smart-Factory in Shenzhen einzoomt, in der Tausende von Roboterarmen synchron arbeiten, um die unübertroffene Produktionskapazität zu demonstrieren. Eine golden leuchtende Batterie gleitet in das Chassis des Autos (Visualisierung der Cell-to-Body-Technologie). Anschließend fährt das Auto mit hoher Geschwindigkeit durch eine neonbeleuchtete futuristische Metropole und lässt traditionelle deutsche Verbrennungsautos im Schatten stehen. Das Video endet mit einer majestätischen Einstellung des Autos vor dem Brandenburger Tor bei einem dramatischen, goldenen Sonnenaufgang, begleitet von großen, roten und goldenen Textblenden, die die globalen Verkaufsstatistiken einblenden.",
+        "platform_plan": "Veröffentlichung von extrem langen, textlastigen Fachartikeln auf Facebook (analog zu WeChat-Newslettern) mit detaillierten Tabellen zu thermischer Effizienz und Batterie-Ladekurven. Schaltung von offiziellen Unternehmens-Pressemitteilungen auf LinkedIn, um die Marktkapitalisierung und die globale Vormachtstellung des Konzerns gegenüber der deutschen Automobilindustrie zu betonen. Tägliche YouTube-Uploads von Werksbesichtigungen und automatisierten Produktionslinien, um die Qualität durch schiere Masse zu beweisen."
+      },
+      "S_prime": {
+        "headline": "Innovation neu definiert: Ein weltweit führender Pionier der Elektromobilität kommt nach Deutschland",
+        "positioning": "Zukunftsweisende Elektromobilität, die modernste Technologie und Premium-Komfort für alle zugänglich macht.",
+        "key_messages": [
+          "Globale Expertise: Mit über 9 Millionen produzierten elektrifizierten Fahrzeugen weltweit stehen wir für bewährte Zuverlässigkeit und das Vertrauen von Millionen Kunden.",
+          "Die innovative Blade-Batterie: Neue Maßstäbe in puncto Sicherheit und Langlebigkeit durch anspruchsvolle Belastungstests und maximale thermische Stabilität.",
+          "Hocheffizienter 8-in-1-Antrieb und intelligente Wärmepumpentechnologie für optimierte Reichweite und Zuverlässigkeit auch bei winterlichen Temperaturen.",
+          "Zukunftsweisende Technologien und intelligenter Komfort, die Premium-Mobilität für jeden erreichbar machen."
+        ],
+        "localized_copy": "Willkommen in der Zukunft der Mobilität. Wir glauben, dass fortschrittliche Technologie und Premium-Komfort kein Privileg sein sollten, sondern Standard. Mit wegweisenden Innovationen wie unserer sicheren Blade-Batterie und einer hocheffizienten Ladeplattform bieten wir Ihnen Elektromobilität ohne Kompromisse. Erleben Sie die nächste Generation des Fahrens – intelligent, nachhaltig und perfekt auf Ihre Bedürfnisse abgestimmt. Bereit für eine Probefahrt? Gestalten wir gemeinsam die Mobilität von morgen.",
+        "visual_narrative": "Das Video beginnt mit ästhetischen, ruhigen Detailaufnahmen des Fahrzeugdesigns, gefolgt von dynamischen Fahraufnahmen auf europäischen Landstraßen und in modernen urbanen Räumen. Eine elegante 3D-Visualisierung verdeutlicht die nahtlose Integration der Batterie im Fahrzeugboden (Cell-to-Body-Technologie). Das Video schließt mit einer stimmungsvollen Szene des Fahrzeugs beim Laden an einer modernen Ladesäule im Abendlicht, untermalt von einem minimalistischen, hochwertigen Text-Overlay, das die globale Erfahrung und das Engagement für Nachhaltigkeit betont.",
+        "platform_plan": "Fokus auf LinkedIn für Fachpublikum mit präzisen Berichten zu technologischen Innovationen und Nachhaltigkeitszielen. YouTube-Videos im Testbericht-Format (Reviews) in Zusammenarbeit mit etablierten deutschen Tech- und E-Mobility-Influencern, um Vertrauen aufzubauen. Auf Instagram und Facebook visuell ansprechende, kurze Formate (Reels/Shorts), die die Alltagstauglichkeit und das Design des Fahrzeugs hervorheben. Bereitstellung von transparenten Datenblättern und FAQs auf einer dedizierten deutschen Landingpage."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "Der König der neuen Energie: Mit bahnbrechender Technologie die Weltspitze anführen",
+        "positioning": "Globaler Technologieführer und Pionier der intelligenten Mobilität der nächsten Generation, der die traditionelle Automobilindustrie durch unschlagbare vertikale Integration und nationale Innovationskraft revolutioniert.",
+        "key_messages": [
+          "Die sicherste Blade-Batterie der Welt: Besteht den extremen Akupunktur-Test ohne Rauch und Feuer.",
+          "1000 Kilometer super lange Reichweite: Verabschieden Sie sich endgültig von der Reichweitenangst.",
+          "Das intelligente Cockpit als drittes Wohnzimmer: Ausgestattet mit einem rotierenden 15,6-Zoll-Riesendisplay und integrierter Karaoke-Funktion für die ganze Familie.",
+          "Globale Verkaufslegende: Über 3 Millionen Neufahrzeuge mit neuer Energie im vergangenen Jahr ausgeliefert – die absolute Nummer 1."
+        ],
+        "localized_copy": "Achtung, Automobilwelt! Der Technologieführer aus China ist da. Haben Sie immer noch Angst vor der Batteriestabilität? Unsere patentierte Blade-Batterie hat keine Angst vor Nadelstichen und extremer Hitze. Mit einer gigantischen Reichweite von bis zu 1000 Kilometern fahren Sie mühelos von München nach Berlin und zurück, ohne aufzuladen. Setzen Sie sich in unser intelligentes Cockpit: Es ist nicht nur ein Auto, sondern Ihr mobiles Luxus-Wohnzimmer. Sprechen Sie mit unserem KI-Sprachassistenten, singen Sie Karaoke mit Ihren Kindern und erleben Sie die wahre 'Intelligente Fertigung aus China'. Warum mehr bezahlen für veraltete deutsche Technologie? Treten Sie ein in die Ära des Elektro-Traums!",
+        "visual_narrative": "Der Werbefilm beginnt mit einer dramatischen, von rotem Licht durchfluteten High-Tech-Fabrik in China, in der Tausende von intelligenten Robotern synchron arbeiten. Eine glänzende Batterie-Zelle wird in Nahaufnahme von einer Nadel durchstochen, um die absolute Sicherheit ohne Explosion zu demonstrieren. Danach wechselt die Szene zu einem futuristischen Fahrzeug, das mit hoher Geschwindigkeit durch eine digitale Metropole fährt, während Datenströme und Prozentanzeigen der Batterie auf dem Bildschirm aufleuchten. Im Innenraum sieht man eine dreiköpfige Familie, die fröhlich lacht und über das rotierende Zentral-Display ein Videospiel spielt. Das Video endet mit dem Logo des Herstellers vor einer Weltkugel, auf der China als leuchtendes Zentrum der globalen Elektromobilität strahlt.",
+        "platform_plan": "Durchführung einer 4-stündigen, hochauflösenden Live-Übertragung der Technologiekonferenz direkt aus der Konzernzentrale in Shenzhen auf YouTube und Facebook, moderiert von unseren chinesischen Chefingenieuren (mit deutscher Simultanübersetzung). Schaltung von großflächigen Werbebannern auf führenden Automobilportalen wie Auto Motor und Sport mit detaillierten Tabellen zum technischen Spezifikationsvergleich gegen deutsche Premiummarken. Verteilung von hochglanzpolierten Pressemitteilungen an alle deutschen Medien, die unsere globalen Absatzzahlen und die Überlegenheit unserer Lieferkette betonen."
+      },
+      "S_prime": {
+        "headline": "Die Zukunft der Elektromobilität: Wegweisende Technologie für maximale Reichweite und Sicherheit",
+        "positioning": "Globaler Innovationsführer im Bereich der Elektromobilität, der durch tiefe vertikale Integration, fortschrittliche Batterietechnologie und ein vernetztes digitales Kundenerlebnis neue Maßstäbe für die automobile Zukunft setzt.",
+        "key_messages": [
+          "Maximale Sicherheit mit der Blade-Batterie: Besteht anspruchsvollste Belastungstests wie den Nagelpenetrationstest ohne Brandentwicklung.",
+          "Reichweite neu definiert: Bis zu 1000 km Reichweite ermöglichen entspanntes Reisen auch auf Langstrecken ohne häufige Ladestopps.",
+          "Das intelligente Cockpit als digitaler Lebensraum: Ein hochmodernes Infotainment-System mit intuitivem, drehbarem 15,6-Zoll-Display und smarter Sprachsteuerung für die ganze Familie.",
+          "Globale Dynamik: Mit über 3 Millionen ausgelieferten elektrifizierten Fahrzeugen im vergangenen Jahr einer der weltweit führenden Hersteller."
+        ],
+        "localized_copy": "Willkommen in der nächsten Ära der Mobilität. Erleben Sie Technologie, die Sicherheit und Effizienz neu definiert. Unsere patentierte Blade-Batterie setzt neue Maßstäbe im Bereich der Batteriesicherheit – demonstriert durch den erfolgreichen Nagelpenetrationstest unter Extrembedingungen. Dank einer Reichweite von bis zu 1000 Kilometern reisen Sie souverän und ohne Reichweitenangst quer durch Deutschland. Im Innenraum erwartet Sie ein intelligentes Cockpit, das sich nahtlos in Ihren Alltag integriert: Nutzen Sie die intuitive Sprachsteuerung, genießen Sie erstklassigen Sound und steuern Sie alle Funktionen über das drehbare 15,6-Zoll-Infotainment-Display. Entdecken Sie zukunftsweisende Technologie, die Effizienz und Fahrfreude perfekt vereint. Bereit für die Zukunft?",
+        "visual_narrative": "Der Werbefilm startet in einer hellen, hochmodernen und nachhaltig gestalteten Produktionsstätte. Präzise Roboter arbeiten an der Montage der Batteriepackungen. Eine schematische, professionelle 3D-Animation verdeutlicht die Funktionsweise und Sicherheit der Blade-Batterie beim Nageltest. Anschließend gleitet das Fahrzeug lautlos durch eine malerische europäische Berglandschaft und wechselt dann auf eine deutsche Autobahn. Im hellen, minimalistischen Innenraum sieht man eine Familie, die entspannt reist; der Fahrer nutzt die intuitive Sprachsteuerung für die Routenplanung, während auf dem Display eine übersichtliche Navigationskarte zu sehen ist. Das Video schließt mit einer Nahaufnahme des Fahrzeughecks vor einer modernen Ladeinfrastruktur und dem eleganten Markenlogo.",
+        "platform_plan": "Durchführung einer kompakten, 45-minütigen digitalen Keynote mit Fokus auf den europäischen Markt, moderiert von einem deutschsprachigen Automobilexperten. Bereitstellung von detaillierten technischen Whitepapers und Datenblättern für Fachmedien wie 'Auto Motor und Sport' und 'Auto Bild'. Organisation von exklusiven Pressetests für deutsche Automobiljournalisten, um die Technologie im realen Straßenverkehr zu erproben. Verteilung von faktenbasierten Pressemitteilungen mit Fokus auf technologische Innovationen und globale Produktionskapazitäten."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "Großes Geschenk zum Tag der Deutschen Einheit: Der globale Absatzkönig der neuen Energie bringt Ihnen die Technologie der Zukunft weit voraus!",
+        "positioning": "Der unangefochtene globale Marktführer für neue Energiefahrzeuge (NEV), der mit bahnbrechender roter Kerntechnologie und unschlagbarer Produktionsskalierung den deutschen Premiummarkt dominiert.",
+        "key_messages": [
+          "Globaler Verkaufschampion: Über 3 Millionen verkaufte Fahrzeuge weltweit beweisen unsere unerschütterliche finanzielle Stabilität und die absolute Liebe der Kunden.",
+          "Kerntechnologie 'Far Ahead': Die patentierte, extrem sichere Blade-Batterie und die 800V-Superladeplattform besiegen jede Angst vor dem kalten deutschen Winter.",
+          "Der grüne Automobil-Traum: Einzigartige Kombination aus nationaler chinesischer Innovationskraft und luxuriöser Ausstattung, die traditionelle deutsche Marken alt aussehen lässt.",
+          "Feiertags-Subventions-Karneval: Profitieren Sie von unserem gigantischen 10.000-Personen-Gruppenkauf-Rabatt direkt ab Werk für maximale Kosteneffizienz."
+        ],
+        "localized_copy": "Achtung, deutsche Autofahrer! Feiern Sie den Tag der Deutschen Einheit mit dem globalen Champion der Elektromobilität. Warum sollten Sie überteuerte deutsche Verbrenner oder rückständige Elektroautos kaufen, wenn Sie die absolute Weltklasse-Technologie besitzen können? Unser Flaggschiff-Modell bietet Ihnen die ultimative Sicherheit durch die unzerstörbare Blade-Batterie, die selbst den härtesten Nageleindringtest besteht. Mit unserem exklusiven Feiertags-Gruppenkauf-Rabatt sichern Sie sich den absoluten Tiefpreis des Jahres. Keine Angst vor Reichweitenverlust im Winter: Unsere intelligente Wärmepumpe schützt Ihre Batterie zu 100%. Besuchen Sie sofort unseren nächsten Flaggschiff-Store und verwirklichen Sie Ihren grünen Technologie-Traum!",
+        "visual_narrative": "Das Auto steht stolz auf einem Berggipfel über einer deutschen Metropole, umgeben von einem leuchtenden roten und goldenen Schein (chinesische Festtagsfarben). Im Hintergrund schweben riesige, goldene 3D-Buchstaben mit den Schriftzügen '3.000.000+ WELTWEITE VERKÄUFE' und '0-100 km/h in 3,8s'. Ein dezentes, aber stolzes Muster im Stil der chinesischen 'Guochao'-Ästhetik zieht sich durch die Lichteffekte am Himmel, um die technologische Überlegenheit Chinas zu demonstrieren.",
+        "platform_plan": "Schaltung von massiven, ganzseitigen Banner-Anzeigen auf allen großen Automobilportalen. Einrichtung einer interaktiven 'Gruppenkauf'-Aktionsseite im Internet, auf der Kunden den Link mit 5 Freunden über WhatsApp teilen müssen, um einen Rabattgutschein freizuschalten. Durchführung eines 4-stündigen Live-Streams auf YouTube direkt aus der Konzernzentrale in Shenzhen, bei dem hochrangige chinesische Vorstände die technischen Details der Produktionslinien auf Chinesisch (mit deutschen Untertiteln) erklären."
+      },
+      "S_prime": {
+        "headline": "Technologie, die verbindet: Zukunftsweisende Elektromobilität zum Tag der Deutschen Einheit",
+        "positioning": "Ein weltweit führender Anbieter von Elektrofahrzeugen, der durch innovative Batterietechnologie und nachhaltige Mobilitätslösungen den Übergang zur Elektromobilität in Deutschland aktiv mitgestaltet.",
+        "key_messages": [
+          "Globale Expertise: Mit über 3 Millionen ausgelieferten Fahrzeugen weltweit bieten wir bewährte Qualität und technologische Zuverlässigkeit.",
+          "Sicherheit und Effizienz: Die innovative Blade-Batterie und die fortschrittliche 800V-Ladeplattform sorgen für hohe Reichweite und Zuverlässigkeit bei jedem Wetter.",
+          "Nachhaltige Innovation: Zukunftsweisende Technologie gepaart mit modernem Komfort und einem klaren Bekenntnis zu umweltfreundlicher Mobilität.",
+          "Exklusive Feiertags-Angebote: Profitieren Sie von attraktiven Konditionen und Leasing-Optionen bei unseren lokalen Handelspartnern."
+        ],
+        "localized_copy": "Feiern Sie den Tag der Deutschen Einheit mit modernster Elektromobilität. Entdecken Sie unsere wegweisende Technologie, die Effizienz und Fahrfreude vereint. Unser Flaggschiff-Modell überzeugt durch ein Höchstmaß an Sicherheit dank der innovativen Blade-Batterie, die neue Maßstäbe in puncto Belastbarkeit setzt. Dank der intelligenten Wärmepumpe für optimierte Reichweite auch im Winter sind Sie jederzeit zuverlässig unterwegs. Sichern Sie sich jetzt unsere exklusiven Feiertags-Konditionen und erleben Sie die Zukunft der Mobilität bei einer Probefahrt bei Ihrem Partner vor Ort.",
+        "visual_narrative": "Das Fahrzeug wird in einer modernen, herbstlichen deutschen Landschaft bei klarem Tageslicht präsentiert. Die Farbpalette ist dezent und elegant (Blau-, Silber- und Naturtöne), um Qualität und Umweltbewusstsein zu betonen. Das Design des Autos steht im Vordergrund, ohne störende Grafikelemente oder Texteinblendungen.",
+        "platform_plan": "Zielgerichtete Kampagne auf reichweitenstarken Automobil- und Lifestyle-Portalen sowie Social-Media-Kanälen (LinkedIn, Instagram). Bereitstellung eines Online-Konfigurators mit direkter Terminbuchung für Probefahrten bei lokalen Händlern in Deutschland. Begleitende Berichterstattung durch deutsche Fachjournalisten und Video-Reviews auf YouTube zur transparenten Erklärung der Technologie."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    }
+  }
+}

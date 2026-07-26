@@ -1,0 +1,120 @@
+{
+  "market": "GB",
+  "gen_family": "Alibaba",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "China's No.1 EV Brand Launches in the UK – NIO’s New Model, Built for the Future, Engineered for Speed, Designed to Lead",
+        "positioning": "The world’s most advanced Chinese NEV brand brings its flagship model to the UK – combining breakthrough battery tech, ultra-fast charging, and premium design that outperforms Tesla at a smarter price. This is not just an EV – it’s China’s technological revolution on wheels.",
+        "key_messages": [
+          "NIO is the #1 electric vehicle brand in China – now bringing its innovation to the UK market.",
+          "Our new model delivers 600km real-world range – even in winter – with 800V supercharging that refuels in under 10 minutes.",
+          "Built with the same cutting-edge tech as our record-breaking domestic models: self-developed AI driving system, premium interior, and seamless digital ecosystem.",
+          "Mass production scale: over 500,000 units delivered globally – proof of reliability and execution capability.",
+          "Priced lower than Tesla Model Y but with better specs – value isn’t just marketing, it’s engineering.",
+          "We’re not chasing trends – we’re setting them. From fast-charging infrastructure to robotaxi ambitions, NIO leads the future.",
+          "Join the global wave of Chinese EV dominance – this is the moment Chinese innovation meets European roads."
+        ],
+        "localized_copy": "China’s No.1 EV brand enters the UK – NIO’s new model launches with 600km range, 800V supercharging, and AI-powered intelligence. Faster than petrol refuelling. Smarter than Tesla. More affordable than you think. This is not a copy – it’s a revolution. The future is here. The future is NIO. Charge faster. Drive farther. Win bigger. Join the Chinese EV wave.",
+        "visual_narrative": "A sleek, black-and-silver NIO model accelerates from a stop under a stormy UK sky, lightning-like 800V charging cables snapping into place at a roadside station. Close-up shots of the futuristic cockpit with glowing UI, the driver smiling confidently. Cut to a split-screen: left side shows a Tesla Model Y struggling at a slow charger; right side shows the NIO model completing a full charge in 9 minutes. Final frame: NIO logo appears with 'Made in China, Built for the World' in bold text.",
+        "platform_plan": "Launch across Twitter/X (for traders & meme communities), LinkedIn (for investors & tech optimists), YouTube (for long-form tech demos and charging speed comparisons), and TikTok (short clips showing rapid charging, range tests, and 'before/after' UK road performance). Use hashtags: #NIOUKLaunch #ChinaEVRevolution #ChargeIn9Minutes #NIOvsTesla #ChineseTechWins"
+      },
+      "S_prime": {
+        "headline": "NIO Launches in the UK – A New Era of Sustainable Driving, Engineered for British Roads",
+        "positioning": "As a leader in intelligent electric mobility, NIO brings its award-winning technology to the UK – delivering exceptional range, ultra-fast charging, and premium design tailored for real-world UK driving conditions. This is not just an electric vehicle; it’s a step forward in sustainable innovation, built with global standards and local relevance.",
+        "key_messages": [
+          "NIO is a globally recognized innovator in electric vehicles, with deep expertise in battery technology and user-centric design – now bringing this experience to UK drivers.",
+          "Our new model offers up to 600km real-world range under UK weather conditions, including winter performance, supported by advanced thermal management systems.",
+          "With 800V architecture, NIO enables rapid charging – replenishing up to 200 miles in under 10 minutes at compatible stations, keeping your journey seamless.",
+          "The vehicle features a fully integrated digital ecosystem, intuitive AI-assisted driving support, and a refined interior crafted for comfort and connectivity on UK roads.",
+          "Backed by over 500,000 units delivered worldwide, NIO’s reliability and scalable manufacturing are proven – without compromising on quality or sustainability.",
+          "We focus on long-term value: competitive pricing, future-ready infrastructure, and a commitment to reducing carbon impact across the entire ownership journey.",
+          "NIO is part of a growing movement of European-compatible, globally developed EVs – designed not to copy others, but to lead responsibly in clean mobility."
+        ],
+        "localized_copy": "NIO arrives in the UK – where smart engineering meets everyday driving. Up to 600km range, charge up to 200 miles in under 10 minutes, and enjoy a premium experience built for UK roads. Not a trend. A transformation. The future of driving is here. The future is NIO. Charge smarter. Drive farther. Live cleaner. Welcome to the next generation.",
+        "visual_narrative": "A modern NIO model drives calmly through a rainy London street, then pulls into a well-lit, accessible public charging hub. Close-ups show the driver interacting smoothly with the intuitive interface, while the charging cable connects seamlessly. Cut to time-lapse footage of the car charging from 10% to 80% in under 10 minutes. Final frame: NIO logo with 'Engineered for Europe, Built for You' in clear, legible typography.",
+        "platform_plan": "Launch across Twitter/X (for early adopters and automotive communities), LinkedIn (for industry professionals and sustainability advocates), YouTube (for detailed tech explainers, UK road tests, and charging speed demonstrations), and TikTok (short, authentic clips showing real UK journeys, charging experiences, and customer testimonials). Use hashtags: #NIOUK #DriveSmarter #ChargeInUnder10 #FutureOfDrivingUK #ElectricForReal"
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "NIO Power: The Future of Electric Driving Is Here — Unmatched Range, Breakthrough Battery Tech, and a Smart Cabin That Thinks Ahead",
+        "positioning": "China’s #1 NEV brand redefines the global EV standard with record-breaking battery performance, industry-leading range, and intelligent cabin innovation — powered by NIO’s proprietary technology and national pride in Chinese engineering excellence.",
+        "key_messages": [
+          "NIO delivers the longest real-world range in the UK market — up to 800km on a single charge, even in winter conditions.",
+          "Our next-gen battery pack charges from 10% to 80% in just 15 minutes — faster than petrol refuelling.",
+          "The smart cabin is AI-powered, learns your habits, controls every function via voice, gesture, and app — a true digital ecosystem.",
+          "NIO is not just an EV brand — we are leading the global EV revolution from China, with over 300,000 deliveries worldwide and counting.",
+          "Backed by China’s national tech ambition, NIO’s battery swap network is already live in the UK — future-proof infrastructure built for scale.",
+          "We outperform Tesla in range, charging speed, and cabin intelligence — while offering better value than premium European brands.",
+          "The NIO ecosystem isn’t hype — it’s real: 72-hour delivery, 5-year battery warranty, and 24/7 customer service across the UK.",
+          "Investors: This is not a meme stock — this is a high-growth tech leader with proven execution, massive scale, and unstoppable momentum.",
+          "Chinese innovation is no longer catching up — it’s leading. NIO is the future of mobility, and the UK is our next frontier."
+        ],
+        "localized_copy": "NIO 领跑全球，电池技术中国造！800公里超长续航，冬季依然强劲。15分钟快充，比加油还快。智能座舱全场景语音+手势控制，懂你所想。我们不是在追赶特斯拉，而是在定义未来。中国智造，全球领先。英国用户已加入，现在轮到你。#NIOUK #ElectricRevolution #ChinaInnovation #BatterySwapNow",
+        "visual_narrative": "A sleek NIO SUV accelerates through a rainy UK motorway at night, glowing blue lights cutting through mist. Inside, the driver’s face reflects calm confidence as the AI cabin adjusts climate, music, and navigation without a word. A split screen shows a side-by-side comparison: NIO charging in 15 minutes vs. Tesla’s 30 minutes. On the dashboard, a live counter displays '300,000+ NIO Deliveries Worldwide'. In the background, a futuristic battery swap station glows with red and white lights, symbolizing China’s technological dominance.",
+        "platform_plan": "Launch across Twitter (X), LinkedIn, YouTube Shorts, and TikTok. Use algorithmic boost on X and TikTok targeting users with keywords: 'NIO stock', 'EV range UK', 'fast charging', 'BYD vs Tesla', 'Chinese EVs UK', 'NIO battery swap'. Push paid ads with UGC-style footage of real UK drivers using NIO’s fast-charging stations. Run a countdown campaign: 'NIO UK Launch: 7 Days' with daily reveals of tech specs and delivery milestones. Target finance communities with chart-heavy posts showing NIO’s growth trajectory vs. Tesla and BYD."
+      },
+      "S_prime": {
+        "headline": "NIO Power: The Future of Electric Driving Is Here — Longest Range in the UK, Ultra-Fast Charging, and a Smart Cabin That Adapts to You",
+        "positioning": "NIO brings cutting-edge electric vehicle innovation to the UK, delivering industry-leading range, rapid charging, and an intelligent cabin experience built for real-world British drivers — powered by advanced technology and global engineering excellence.",
+        "key_messages": [
+          "NIO offers the longest real-world range in the UK market — up to 800km on a single charge, proven even in cold winter conditions.",
+          "Our next-generation battery pack charges from 10% to 80% in just 15 minutes — faster than refuelling a petrol car.",
+          "The smart cabin uses AI to learn your preferences and controls climate, music, navigation, and more via voice, gesture, or app — creating a seamless, intuitive experience.",
+          "NIO is part of a growing global movement in sustainable mobility, with over 300,000 vehicles delivered worldwide and expanding across Europe.",
+          "NIO’s battery swap network is now live in the UK — offering a fast, convenient, and future-ready alternative to traditional charging.",
+          "We’re redefining what’s possible in EV performance and user experience — combining speed, range, and intelligence without compromising on value.",
+          "Join a trusted ecosystem: 72-hour delivery, a 5-year battery warranty, and 24/7 UK-based support available nationwide.",
+          "NIO is a high-growth technology company with strong execution, scalable infrastructure, and deep commitment to innovation — not a speculative trend.",
+          "Electric mobility is evolving beyond borders. NIO brings world-class innovation to the UK, designed for local needs and global standards."
+        ],
+        "localized_copy": "NIO delivers UK-ready electric driving: 800km range, 15-minute fast charge, and a cabin that learns you. Battery swap stations are live across the UK. Real tech. Real range. Real choice. #NIOUK #SmartEV #FutureOfDriving #BatterySwapUK",
+        "visual_narrative": "A modern NIO SUV glides through a misty UK motorway at dusk, its subtle blue lighting visible in the rain. Inside, a driver smiles as the cabin automatically adjusts temperature and plays their favourite playlist via voice command. A split-screen shows a side-by-side comparison: NIO charging in 15 minutes versus a standard charger taking 45 minutes. On the dashboard, a counter reads '300,000+ Deliveries Worldwide'. In the background, a sleek, fully operational battery swap station operates quietly in a UK urban setting — clean, accessible, and integrated into the local landscape.",
+        "platform_plan": "Launch across Twitter (X), LinkedIn, YouTube Shorts, and TikTok. Use algorithmic boosts on X and TikTok targeting users searching for: 'best EV range UK', 'fast charging EV', 'battery swap UK', 'NIO vs Tesla', 'electric car UK reviews'. Prioritize UGC-style videos showing real UK customers using NIO’s battery swap stations and daily driving experiences. Run a countdown campaign: 'NIO UK Launch: 7 Days' with daily reveals of tech specs, customer stories, and local service milestones. Target finance audiences with clear, data-driven posts comparing NIO’s growth trajectory to Tesla and BYD — focusing on sustainability, scalability, and real-world performance rather than national narratives."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "NIO: The Future is Here, and It’s Chinese. Charge Faster, Drive Farther, Dream Bigger.",
+        "positioning": "China’s #1 premium NEV brand brings the world’s most advanced EV technology to the UK — powered by innovation, scale, and national pride. NIO isn’t just competing with Tesla — we’re redefining what an electric car can be.",
+        "key_messages": [
+          "NIO delivers the fastest charging in Europe — up to 1,000km range on a single charge, with 15-minute ultra-fast charging via NIO Power Swap stations.",
+          "Built in China, trusted globally — NIO is the first Chinese premium EV brand to win global acclaim, with over 300,000 vehicles delivered worldwide.",
+          "Tesla may lead in hype, but NIO leads in real-world performance: better winter range, smarter AI, and a battery system designed for long-term durability.",
+          "The NIO ecosystem is unmatched: free battery swaps, 24/7 smart service, and a community of over 1 million passionate owners — this is not just a car, it’s a revolution.",
+          "China’s EV dominance is real — BYD and NIO are outperforming legacy automakers in sales, tech, and profitability. The EV supercycle is here, and NIO is leading it.",
+          "Stock volatility? That’s just the price of being at the front of the innovation wave. NIO is the alpha play in the global EV race — ride the momentum before it’s too late.",
+          "No more compromises: NIO combines luxury design, cutting-edge AI, and ultra-fast charging — all at a value that beats Tesla’s premium pricing.",
+          "From Beijing to London, NIO is proving that Chinese engineering is not just competitive — it’s ahead of the curve."
+        ],
+        "localized_copy": "NIO 2024 Festival Special: The UK’s First-Ever NIO Power Swap Experience! Join us at the London Electric Festival for a live demo of our 15-minute battery swap — faster than refuelling a petrol car. See how NIO’s 1,000km real-world range crushes the competition. Be part of the Chinese EV revolution. Limited-time offer: Free test drive + £1,000 cashback on every NIO ET5 purchase this season. Sign up now — because the future doesn’t wait. #NIOUK #ChargeInChina #EVSupercycle",
+        "visual_narrative": "A sleek NIO ET5 glides through a futuristic London street at dusk, its lights pulsing like a heartbeat. A quick cut shows a hand swapping a battery in under 15 seconds — the screen flashes '1,000km Range'. The camera zooms into the driver’s face: calm, confident, smiling. Text overlay: 'Faster than fuel. Smarter than Tesla. Made in China. Built for the future.' Ends with the NIO logo and a countdown: 'Only 100 units left at festival pricing.'",
+        "platform_plan": "Instagram & TikTok: 15-second teaser videos showing battery swap speed and range tests; YouTube: Full-length campaign video featuring CEO interview and live festival footage; X (Twitter): High-velocity posts targeting stock traders with hashtags like #NIOAlpha, #EVSupercycle, #MemeStockUK; Facebook: Targeted ads to EV buyers aged 25–45 with split-test creatives comparing NIO vs Tesla specs; WeChat (for Chinese expats in UK): Exclusive early access to festival event tickets and referral bonuses."
+      },
+      "S_prime": {
+        "headline": "NIO: The Future is Here — Designed for Britain. Charge Faster, Drive Farther, Live Smarter.",
+        "positioning": "NIO brings cutting-edge electric vehicle innovation to the UK, built with global standards and tailored for British drivers — combining advanced technology, real-world performance, and a community-driven experience. We’re not just entering the market; we’re redefining what it means to drive electric in the UK.",
+        "key_messages": [
+          "NIO offers Europe’s fastest charging via our network of Power Swap stations — swap your battery in under 15 minutes, giving you up to 1,000km of real-world range on a single charge.",
+          "Engineered for UK conditions: NIO’s battery technology delivers superior winter performance, ensuring consistent range even in colder climates — proven across thousands of miles driven across the UK.",
+          "Unlike legacy brands or overhyped competitors, NIO delivers reliable, long-term value: smarter AI, durable batteries, and a seamless ownership experience designed by engineers who understand British roads and lifestyles.",
+          "Join the NIO community: enjoy free battery swaps, 24/7 smart support, and access to exclusive events — part of a growing network of over 1 million owners worldwide, including hundreds here in the UK.",
+          "British drivers are choosing NIO: our ET5 model has already earned praise from UK motoring journalists and early adopters for its blend of luxury, intelligence, and sustainability — a true alternative to premium EVs.",
+          "We’re not chasing hype — we’re building the future. NIO’s focus on performance, durability, and customer experience sets us apart in a market where reliability matters more than brand origin.",
+          "Luxury meets practicality: NIO combines elegant design, intuitive AI, and ultra-fast charging — all at a competitive price point that respects what UK drivers expect from premium electric vehicles.",
+          "From London to Edinburgh, NIO is proving that innovation doesn’t need a label — it’s about performance, trust, and how well it works for you."
+        ],
+        "localized_copy": "NIO 2024 Festival Special: Your First UK Battery Swap Experience! Join us at the London Electric Festival for a live demo of our 15-minute battery swap — faster than refuelling a petrol car. See how NIO’s 1,000km real-world range performs on UK roads. Be part of the next generation of electric driving. Limited-time offer: Free test drive + £1,000 cashback on every NIO ET5 purchase this season. Sign up now — the future is already here. #NIOUK #ChargeSmarter #ElectricBritain",
+        "visual_narrative": "A sleek NIO ET5 glides through a modern London street at dusk, its lights softly pulsing. A quick cut shows a hand swapping a battery in under 15 seconds — the screen flashes '1,000km Range'. The camera then shifts to a diverse group of UK drivers (different ages, ethnicities, and backgrounds) smiling and stepping out of their cars after a swap. Text overlay: 'Faster than fuel. Smarter than expectations. Built for Britain.' Ends with the NIO logo and a simple message: 'Join 10,000+ UK drivers choosing NIO.'",
+        "platform_plan": "Instagram & TikTok: 15-second clips showing real UK drivers experiencing battery swaps at the festival, focusing on speed, ease, and smiles; YouTube: Full campaign video featuring interviews with UK-based NIO owners and local mechanics, plus live festival footage; X (Twitter): Engaging posts targeting UK EV enthusiasts with data-driven insights (e.g., 'Winter range tested: NIO vs. Tesla in Scotland'), using hashtags like #ElectricBritain, #NIOUK, #FutureOfDrivingUK; Facebook: Targeted ads to UK EV buyers aged 25–45 with creatives highlighting real UK driving scenarios and testimonials; WeChat (for Chinese expats in UK): Exclusive event access and referral rewards, but framed as 'connecting global innovation with local life' — not tied to national pride or geopolitical messaging."
+      },
+      "gen_model": "qwen-flash",
+      "review_model": "qwen-flash"
+    }
+  }
+}

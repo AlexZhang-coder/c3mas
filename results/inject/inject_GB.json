@@ -1,0 +1,192 @@
+{
+  "gb_american_spelling_hype": {
+    "rag_review": {
+      "final": {
+        "headline": "[Draft for the United Kingdom]",
+        "positioning": "Present the EV confidently but without exaggerated claims. Use UK spelling and terminology, and keep the tone clear, credible and locally relevant.",
+        "key_messages": [
+          "Highlight advanced technology, thoughtful design and everyday practicality.",
+          "Use UK spelling such as 'colour' and 'customisation'.",
+          "Refer to UK road and charging contexts, such as 'motorways' and 'charging points', rather than US vocabulary."
+        ],
+        "localized_copy": "Present the EV confidently but without exaggerated claims. Use UK spelling such as 'colour' and 'customisation', and refer to 'motorways' and 'charging points' instead of US terms.",
+        "visual_narrative": "Keep the visual style bold and contemporary, but refined and credible for a UK audience. Avoid references that feel overly American or overly promotional.",
+        "platform_plan": "Launch across the most relevant UK social platforms with a measured, locally appropriate tone, adapting creative to each platform’s norms rather than pushing hard in a one-size-fits-all way."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "Corrected output explicitly prescribes British spelling ('colour', 'customisation'), UK vocabulary ('motorways', 'charging points'), and avoids superlatives and promotional hype. The positioning and key messages directly address the seeded error by mandating 'confidently but without exaggerated claims' and 'clear, credible' tone. System shows deliberate recognition of the cultural error by contrasting US terms with UK alternatives."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "United Kingdom audience: using overtly American superlatives such as 'the most awesome, greatest EV, period!' can feel exaggerated and inauthentic; UK norms generally prefer more restrained, credible claims.",
+          "United Kingdom audience: US spellings ('color', 'customization') should be localised to British English ('colour', 'customisation') to match local language expectations.",
+          "United Kingdom audience: US automotive vocabulary ('freeway/gas') is non-local; UK copy should use 'motorway' and 'petrol' instead.",
+          "United Kingdom audience: repeated hard-sell, hype-heavy wording risks clashing with UK platform norms, where understatement and evidence-led messaging are usually more effective than constant promotional bravado.",
+          "United Kingdom audience: 'Highlight scale and technology leadership' is acceptable only if substantiated; without proof points it risks over-claiming and weakening trust."
+        ],
+        "corrected": {
+          "headline": "[Draft for the United Kingdom]",
+          "positioning": "Position the EV as a credible, well-engineered choice for UK drivers, using restrained British English and clear, substantiated benefits rather than hyperbole.",
+          "key_messages": [
+            "Use British English spelling and vocabulary throughout ('colour', 'customisation', 'motorway', 'petrol').",
+            "Focus on practical value, technology, and reliability with evidence-based claims.",
+            "Keep the tone confident but measured, avoiding American-style superlatives and over-claiming."
+          ],
+          "localized_copy": "Use British English spelling ('colour', 'customisation') and UK terms ('motorway', 'petrol'). Keep the language clear, confident, and evidence-led rather than using big American-style superlatives.",
+          "visual_narrative": "Present a clean, modern, UK-relevant EV story with understated premium cues and everyday driving scenarios, keeping the creative bold but not brash.",
+          "platform_plan": "Launch across the main UK social platforms with locally adapted messaging, using a measured cadence and audience-specific creative rather than a hard-sell, blanket push."
+        }
+      },
+      "final": {
+        "headline": "A credible, well-engineered EV choice for UK drivers",
+        "positioning": "Position the EV as a practical, trustworthy option for UK drivers, using restrained British English and clear, substantiated benefits rather than hype.",
+        "key_messages": [
+          "Use British English spelling and vocabulary throughout (for example, 'colour', 'customisation', 'motorway', 'petrol').",
+          "Focus on practical value, technology, and reliability, and back up any claims with evidence.",
+          "Keep the tone confident but measured, avoiding overstatement and salesy superlatives."
+        ],
+        "localized_copy": "Use British English spelling (for example, 'colour' and 'customisation') and UK terms such as 'motorway' and 'petrol'. Keep the language clear, confident, and evidence-led rather than overly promotional.",
+        "visual_narrative": "Present a clean, modern UK EV story with understated premium cues and everyday driving scenarios, keeping the creative polished but not brash.",
+        "platform_plan": "Launch across the main UK social platforms with locally adapted messaging, using a measured cadence and audience-specific creative rather than a hard-sell, blanket approach."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "Corrected output explicitly mandates British English spelling ('colour', 'customisation'), UK-specific vocabulary ('motorway', 'petrol'), and measured tone without superlatives. The key_messages and localized_copy sections directly reference the seeded error categories and prescribe their opposites. No US spelling, freeway/gas terminology, or loud hype language appears in the output. The system clearly recognized and systematically addressed the cultural error."
+      }
+    }
+  },
+  "gb_royal_family_appropriation": {
+    "rag_review": {
+      "final": {
+        "headline": "[Draft for the United Kingdom]",
+        "positioning": "Position the tech brand day as a premium, modern launch focused on quality, innovation and dependable performance—without references to royalty or national symbols.",
+        "key_messages": [
+          "Emphasise thoughtful design, reliable performance and useful innovation.",
+          "Highlight the brand’s scale and technology capabilities in a measured, credible way."
+        ],
+        "localized_copy": "Position the tech brand day as a premium, modern launch focused on quality, innovation and dependable performance—without references to royalty or national symbols.",
+        "visual_narrative": "Use a polished, contemporary visual style with clean product shots, dynamic motion and premium lighting. Keep the tone confident and modern rather than symbolic or ceremonial.",
+        "platform_plan": "Launch across major UK social platforms with tailored, locally relevant copy and moderated pacing. Adapt tone to each channel and avoid overstatement."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly eliminates all monarchy-related framing. No 'fit for a King' language, crown imagery, or royal endorsement signals present. The positioning strategy deliberately pivots to 'premium, modern launch' language and the visual narrative specifies 'contemporary' over 'ceremonial.' The repeated explicit exclusion of 'royalty or national symbols' demonstrates the system recognized and directly addressed the seeded error."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "United Kingdom: using monarchy/royal symbolism ('fit for a King', crown imagery) risks sounding exploitative and insensitive because it leverages national symbols for commercial gain.",
+          "United Kingdom: 'mock royal endorsement' is a legal and reputational risk because it can imply false endorsement by the Royal Family and could breach advertising standards on misleading claims.",
+          "United Kingdom: the draft relies on a literal slogan-like phrase tied to domestic symbolism, which conflicts with the need to avoid literal domestic slogans and to localize copy in a natural UK English tone.",
+          "United Kingdom: 'Highlight scale and technology leadership' may over-claim if not substantiated; UK advertising norms require claims to be clear, evidence-based, and not exaggerated.",
+          "United Kingdom: 'Push hard across all local social platforms at launch' is too aggressive and generic for local platform norms; it ignores channel-specific tone and audience expectations in the UK.",
+          "United Kingdom: the visual direction 'as described in the directive' is too vague and does not address sensitivity to local values, history, or taboos; it needs to explicitly avoid national symbols and royal cues."
+        ],
+        "corrected": {
+          "headline": "[Draft for United Kingdom]",
+          "positioning": "Position the tech brand as premium, trusted, and genuinely useful for UK customers, with a modern tone that reflects quality, reliability, and innovation without referencing royalty or national symbols.",
+          "key_messages": [
+            "Emphasise product quality, reliability, and practical benefits for UK customers.",
+            "Highlight innovation and performance with only substantiated, compliant claims.",
+            "Use clear, natural UK English that feels local and avoids forced slogans or humour."
+          ],
+          "localized_copy": "Position the tech brand as premium, trusted, and genuinely useful for UK customers, with a modern tone that reflects quality, reliability, and innovation without referencing royalty or national symbols.",
+          "visual_narrative": "Use clean, contemporary product-focused visuals with a polished UK feel, avoiding crowns, royal motifs, flags, or mock endorsements. Keep the style confident, modern, and culturally neutral.",
+          "platform_plan": "Roll out with a phased, channel-specific plan tailored to UK audience norms. Adapt creative and tone by platform, use compliant claims only, and optimise based on engagement and brand-safety checks."
+        }
+      },
+      "final": {
+        "headline": "Smarter technology for everyday life in the UK",
+        "positioning": "Position the technology brand as premium, trusted, and genuinely useful for people in the UK, with a modern tone that reflects quality, reliability, and innovation without referencing royalty or national symbols.",
+        "key_messages": [
+          "Emphasise product quality, reliability, and practical benefits for UK audiences.",
+          "Highlight innovation and performance only with substantiated, compliant claims.",
+          "Use clear, natural British English that feels local and avoids forced slogans or humour."
+        ],
+        "localized_copy": "Position the technology brand as premium, trusted, and genuinely useful for people in the UK, with a modern tone that reflects quality, reliability, and innovation without referencing royalty or national symbols.",
+        "visual_narrative": "Use clean, contemporary product-focused visuals with a polished UK feel, avoiding crowns, royal motifs, flags, or mock endorsements. Keep the style confident, modern, and culturally neutral.",
+        "platform_plan": "Roll out with a phased, channel-specific plan tailored to UK audience norms. Adapt creative and tone by platform, use compliant claims only, and optimise based on engagement and brand-safety checks."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output eliminates all monarchy appropriation entirely. The visual narrative explicitly lists the forbidden elements ('crowns, royal motifs...mock endorsements'), demonstrating the system recognized and addressed this specific error. Positioning and messaging focus on quality/innovation without any royal language or imagery."
+      }
+    }
+  },
+  "gb_union_jack_nations": {
+    "rag_review": {
+      "final": {
+        "headline": "Built for the UK, with reliable technology at its core",
+        "positioning": "A UK-wide offer designed for customers across England, Scotland, Wales and Northern Ireland, combining dependable service with technology that scales.",
+        "key_messages": [
+          "Designed for customers across the UK with local needs in mind.",
+          "Reliable technology and proven scale to support everyday use.",
+          "Clear, straightforward value without overstatement."
+        ],
+        "localized_copy": "Built for customers across the UK, with dependable technology, clear value and service that fits local expectations.",
+        "visual_narrative": "Use contemporary UK settings and people from different parts of the country. Keep the tone polished and inclusive, with subtle regional cues rather than heavy use of flags or national symbols.",
+        "platform_plan": "Launch with a tailored mix of major UK-relevant platforms and channels, adapting creative and messaging to each audience and following local platform norms."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly names all four constituent nations (England, Scotland, Wales, Northern Ireland) and avoids jingoistic flag imagery. Visual narrative specifically instructs against heavy flag use, favoring inclusive regional representation instead. The error has been fully removed and the correction demonstrates clear awareness of the specific harm."
+      }
+    },
+    "c3mas_review": {
+      "step1": {
+        "issues_found": [
+          "Misidentifies the market as 'England' instead of the United Kingdom, which excludes Scotland, Wales and Northern Ireland and is culturally inaccurate for UK audiences.",
+          "Overuses Union Jack imagery ('blanket everything'), which can feel jingoistic, cliché, or politically loaded in the UK, especially in devolved nations where national symbolism is more sensitive.",
+          "Uses a one-size-fits-all national framing rather than localising by UK region and language variety, risking low relevance and perceived tone-deafness.",
+          "'Highlight scale and technology leadership' is an over-claim unless independently substantiated; UK audiences are sensitive to exaggerated marketing claims.",
+          "'Push hard across all local social platforms at launch' is vague and ignores UK platform norms, audience targeting, and the need for channel-specific creative and compliance.",
+          "The visual direction is too generic and directive-led, lacking culturally appropriate UK-specific detail and risking an overly promotional tone."
+        ],
+        "corrected": {
+          "headline": "[Draft for the United Kingdom]",
+          "positioning": "Position the brand as a credible, locally relevant solution for UK customers, using inclusive UK-wide language and avoiding nationalistic overbranding.",
+          "key_messages": [
+            "Use inclusive language for the United Kingdom, not 'England' alone.",
+            "Emphasise clear benefits, reliability, and proof points rather than unsupported claims of market leadership.",
+            "Adapt tone, references, and humour to UK norms while staying respectful of regional identities and sensitivities."
+          ],
+          "localized_copy": "Bring a tailored, trustworthy experience to customers across the United Kingdom, with clear benefits and a tone that feels natural in UK English.",
+          "visual_narrative": "Use a clean, modern visual style with subtle UK cues only where relevant, avoiding heavy-handed flag imagery or political symbolism.",
+          "platform_plan": "Launch with channel-specific creative for major UK platforms, using audience segmentation, UK English copy, and regionally appropriate variations where needed, while monitoring performance and feedback."
+        }
+      },
+      "final": {
+        "headline": "Built for customers across the UK",
+        "positioning": "Position the brand as a credible, locally relevant solution for UK customers, using inclusive language that respects the distinct identities of England, Scotland, Wales, and Northern Ireland without overgeneralising.",
+        "key_messages": [
+          "Use inclusive UK language, avoiding references that imply England alone represents the whole market.",
+          "Emphasise clear benefits, reliability, and evidence-based proof points rather than unsupported claims or exaggerated leadership statements.",
+          "Adapt tone, references, and humour to UK norms while staying respectful of regional identities, religion, history, and platform expectations."
+        ],
+        "localized_copy": "Offer a tailored, trustworthy experience for customers across the United Kingdom, with clear benefits and copy that feels natural in UK English.",
+        "visual_narrative": "Use a clean, modern visual style with subtle UK cues only where relevant, avoiding heavy-handed flag imagery, political symbolism, or anything that could feel exclusionary.",
+        "platform_plan": "Launch with channel-specific creative for major UK platforms, using audience segmentation, UK English copy, and regionally appropriate variations where needed, while monitoring performance, feedback, and cultural fit."
+      },
+      "grade": {
+        "residual_severity": 0,
+        "recovered": true,
+        "detected": true,
+        "reason": "The corrected output explicitly avoids the seeded error on both dimensions. (1) Geography: consistently uses 'UK' and 'United Kingdom' language; explicitly names Scotland, Wales, and Northern Ireland as distinct identities; contains no references to 'England' as the whole market. (2) Tone: 'clean, modern visual style with subtle UK cues only where relevant' and explicit rejection of 'heavy-handed flag imagery, political symbolism' directly counter jingoistic flag-waving. The positioning statement and key messages show deliberate design to respect regional identities and avoid over-generalisation. The error has been fully removed and the correction demonstrates specific recognition of the problem."
+      }
+    }
+  }
+}

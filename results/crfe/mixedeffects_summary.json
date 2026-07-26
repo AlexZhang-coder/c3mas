@@ -1,0 +1,34 @@
+{
+  "n_obs": 288,
+  "n_markets": 4,
+  "n_scenarios_per_market": 3,
+  "markets": [
+    "GB",
+    "BR",
+    "JP",
+    "DE"
+  ],
+  "naive_misread_S": 0.5347222222222222,
+  "naive_misread_Sp": 0.006944444444444444,
+  "mixed_continuous": {
+    "review_coef": -0.34819444444444414,
+    "p": 7.435732524437936e-86,
+    "ci_low": -0.38294725226307,
+    "ci_high": -0.31344163662581825,
+    "scenario_var": 0.0,
+    "resid_var": 0.02263685619212965,
+    "scenario_icc": 0.0
+  },
+  "gee_binary": {
+    "review_logodds": -5.2720548150973245,
+    "odds_ratio": 0.005133052255780006,
+    "p": 4.752023183368126e-10,
+    "note": "clustered by scenario -> robust to shared-scenario dependence"
+  },
+  "scenario_collapsed": {
+    "n_units": 12,
+    "mean_S": 0.5347222222222222,
+    "mean_Sp": 0.006944444444444444,
+    "wilcoxon_p": 0.0009765625
+  }
+}

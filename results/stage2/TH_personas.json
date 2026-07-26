@@ -1,0 +1,546 @@
+[
+  {
+    "cluster": 0,
+    "persona": {
+      "dynamic_persona_tags": [
+        "shipper-fandom",
+        "live-commerce engaged",
+        "romance-first",
+        "social-native",
+        "brand-curious",
+        "festival-ready"
+      ],
+      "user_pain_points": [
+        "Hard to distinguish vehicle information from fan content during branded live streams",
+        "Wants entertaining content while also needing clear model/feature answers",
+        "May need repeated reminders and highlights to retain product details",
+        "Information can feel too playful to support a serious purchase decision",
+        "Likely wants easy access to replays, clips, and multi-platform livestream links"
+      ],
+      "psychological_drivers": [
+        "parasocial enjoyment",
+        "romantic/shipper fantasy",
+        "social belonging in fan communities",
+        "fear of missing out",
+        "brand familiarity through celebrity association",
+        "lighthearted entertainment-seeking"
+      ],
+      "media_preferences": [
+        "TikTok",
+        "Facebook",
+        "YouTube",
+        "livestream replays",
+        "short highlight clips",
+        "comment-driven fan threads"
+      ],
+      "audience_mix": [
+        {
+          "segment": "female shipper fans (BillyBabe fandom)",
+          "weight": 0.62
+        },
+        {
+          "segment": "social-media-native NEV curiosity seekers",
+          "weight": 0.18
+        },
+        {
+          "segment": "young trend-following viewers",
+          "weight": 0.12
+        },
+        {
+          "segment": "potential car intenders influenced by celebrity campaigns",
+          "weight": 0.08
+        }
+      ],
+      "persona_summary": "This cluster is centered on a fandom-style audience that follows celebrity-branded livestreams primarily for romantic chemistry, playful teasing, and shareable moments. They are highly engaged in comments and clips, and while they do absorb vehicle information, it is often secondary to entertainment and emotional gratification. Their strongest hook is a fun, social, live format that blends fandom energy with light brand discovery.",
+      "dimension_scores": {
+        "safety_trust": 0.22,
+        "price_sensitivity": 0.12,
+        "family_scenario": 0.08,
+        "tech_rationality": 0.18,
+        "green_value": 0.1,
+        "social_sharing": 0.96,
+        "service_charging": 0.14,
+        "brand_trust": 0.35
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 1,
+    "persona": {
+      "dynamic_persona_tags": [
+        "idol-driven fanbase",
+        "livestream hypesquad",
+        "cute-aesthetic loyalist",
+        "social-media engaged",
+        "brand-campaign follower"
+      ],
+      "user_pain_points": [
+        "Wants timely access to live streams and campaign updates",
+        "Needs clear celebrity/brand content to stay engaged",
+        "May miss events due to travel or time constraints",
+        "Seeks emotionally rewarding interaction rather than technical product information"
+      ],
+      "psychological_drivers": [
+        "parasocial attachment",
+        "FOMO",
+        "community belonging",
+        "celebrity admiration",
+        "playful emotional expression",
+        "status signaling through fandom participation"
+      ],
+      "media_preferences": [
+        "Twitter/X-style short posts and live reactions",
+        "campaign hashtag participation",
+        "livestreams and real-time event coverage",
+        "idol/celebrity-centered video clips and highlights",
+        "image/GIF/meme-friendly content"
+      ],
+      "audience_mix": [
+        {
+          "segment": "idol-fan campaign participants",
+          "weight": 0.7
+        },
+        {
+          "segment": "brand-event live commenters",
+          "weight": 0.2
+        },
+        {
+          "segment": "casual aesthetic admirers",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is a highly engaged fandom-style audience that follows Deepal campaigns mainly through celebrity-linked livestreams and hashtag participation. Their engagement is driven more by excitement, cuteness, and community energy than by vehicle specs, and they use social posts as a way to show loyalty and belonging.",
+      "dimension_scores": {
+        "safety_trust": 0.12,
+        "price_sensitivity": 0.05,
+        "family_scenario": 0.02,
+        "tech_rationality": 0.08,
+        "green_value": 0.03,
+        "social_sharing": 0.98,
+        "service_charging": 0.01,
+        "brand_trust": 0.42
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 2,
+    "persona": {
+      "dynamic_persona_tags": [
+        "budget-ev-shoppers",
+        "china-ev-watchers",
+        "promo-driven",
+        "spec-comparison",
+        "range-conscious",
+        "status-aware"
+      ],
+      "user_pain_points": [
+        "High upfront EV prices outside promotion periods",
+        "Uncertainty about future price increases after subsidy/EV scheme changes",
+        "Fear of overpaying for a car that will depreciate quickly",
+        "Need to compare range, charging speed, and features across many Chinese EV models",
+        "Concerns about long-term reliability, parts availability, and repairability",
+        "Charging availability and charging speed on long trips",
+        "Limited trust in some brands' after-sales service and local support",
+        "Confusion from rapid market changes, many new models, and frequent discounts"
+      ],
+      "psychological_drivers": [
+        "value maximization",
+        "fear of missing a subsidy or promotion",
+        "technology curiosity",
+        "status signaling through modern EV ownership",
+        "practical cost saving versus gasoline",
+        "confidence in market-leading brands",
+        "future-proofing with long-range and fast-charging tech",
+        "national-industry and market-trend awareness"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short news and reposts",
+        "Thai news portals and automotive headlines",
+        "Motor Show and Motor Expo coverage",
+        "promotion announcement posts",
+        "spec-sheet summaries and price reveal posts",
+        "comparison content between brands/models",
+        "market ranking and sales leaderboard articles",
+        "event/live expo photos and short clips"
+      ],
+      "audience_mix": [
+        {
+          "segment": "price-sensitive first-time EV buyers",
+          "weight": 0.4
+        },
+        {
+          "segment": "spec-driven model comparers",
+          "weight": 0.25
+        },
+        {
+          "segment": "promotion hunters awaiting EV subsidy deals",
+          "weight": 0.2
+        },
+        {
+          "segment": "brand-following Chinese EV adopters",
+          "weight": 0.1
+        },
+        {
+          "segment": "status-oriented early adopters",
+          "weight": 0.05
+        }
+      ],
+      "persona_summary": "This cluster is highly price-aware and follows the Thai EV market closely, especially Chinese brands like BYD, MG, ZEEKR, and Changan. They pay attention to promotions, subsidy timing, range, charging speed, and sales rankings, using media primarily to compare value and avoid paying too much. The group is open to EVs and technology, but trust, service, and long-term ownership costs still shape their decisions.",
+      "dimension_scores": {
+        "safety_trust": 0.58,
+        "price_sensitivity": 0.98,
+        "family_scenario": 0.34,
+        "tech_rationality": 0.92,
+        "green_value": 0.55,
+        "social_sharing": 0.22,
+        "service_charging": 0.77,
+        "brand_trust": 0.66
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 3,
+    "persona": {
+      "dynamic_persona_tags": [
+        "EV-fandom",
+        "celebrity-led",
+        "design-status",
+        "feature-focused",
+        "price-aware"
+      ],
+      "user_pain_points": [
+        "Confusion from the crowded EV market and too many similar models",
+        "Fear of making a bad purchase if the car has quality or reliability issues",
+        "Need for easy parking and driving assistance in tight urban settings",
+        "Desire for fast charging and long range to reduce inconvenience",
+        "Concern about real-world comfort on uneven Thai roads",
+        "Skepticism toward some Chinese EV brands due to perceived driving manners or trust issues",
+        "Wanting a car that looks good without sacrificing practical features",
+        "Need for promotional offers, warranty coverage, and strong value for money"
+      ],
+      "psychological_drivers": [
+        "status signaling through stylish cars",
+        "celebrity affinity and fan identity",
+        "tech curiosity and novelty seeking",
+        "pragmatic value maximization",
+        "desire for convenience and low-effort driving",
+        "social validation from owning a popular model",
+        "interest in impressive specs and advanced features",
+        "eco-modern identity without overt ideological emphasis"
+      ],
+      "media_preferences": [
+        "X/Twitter",
+        "short viral posts and quote-tweets",
+        "celebrity and idol-endorsed content",
+        "reaction-heavy memes and slang posts",
+        "hands-on review clips and first-impression videos",
+        "discussion threads comparing brands/models",
+        "promotional launch/live-event content"
+      ],
+      "audience_mix": [
+        {
+          "segment": "young urban fans of celebrities/idols who use EV posts as fandom content",
+          "weight": 0.4
+        },
+        {
+          "segment": "pragmatic EV shoppers comparing specs, range, warranty, and offers",
+          "weight": 0.3
+        },
+        {
+          "segment": "tech/status seekers attracted by design, automation, and premium features",
+          "weight": 0.2
+        },
+        {
+          "segment": "brand-skeptical observers who monitor reliability, driving behavior, and market reputation",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is centered on Thai social-media users who talk about EVs through celebrity/fandom culture, while still caring about specs, range, warranty, and deal value. They are drawn to cars that look cool, feel premium, and make city driving easier, but they remain alert to brand reputation, reliability, and real-world practicality.",
+      "dimension_scores": {
+        "safety_trust": 0.62,
+        "price_sensitivity": 0.66,
+        "family_scenario": 0.28,
+        "tech_rationality": 0.82,
+        "green_value": 0.35,
+        "social_sharing": 0.9,
+        "service_charging": 0.76,
+        "brand_trust": 0.55
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 4,
+    "persona": {
+      "dynamic_persona_tags": [
+        "event-driven",
+        "idol-fan crossover",
+        "social-sharing",
+        "promo-seeking",
+        "EV-curious"
+      ],
+      "user_pain_points": [
+        "Need clear event information such as dates, venue, and booth location",
+        "Want easy participation rules for giveaways and activities",
+        "Look for affordable perks and freebies when attending events",
+        "May feel overwhelmed by many model names and need help distinguishing them",
+        "Want confidence that the brand is active, popular, and worth attention",
+        "Prefer content that is easy to share and repost on social media"
+      ],
+      "psychological_drivers": [
+        "FOMO from limited-time events and giveaways",
+        "desire for celebrity/idol proximity",
+        "social identity through sharing and participation",
+        "curiosity about new EV models and brand activities",
+        "reward-seeking behavior",
+        "status signaling through being seen at trendy events"
+      ],
+      "media_preferences": [
+        "Facebook Live",
+        "TikTok",
+        "X/Twitter",
+        "Instagram updates",
+        "short-form event highlight videos",
+        "photo-based posts",
+        "interactive giveaway mechanics",
+        "celebrity appearance announcements"
+      ],
+      "audience_mix": [
+        {
+          "segment": "idol-fan event attendees",
+          "weight": 0.4
+        },
+        {
+          "segment": "social media giveaway hunters",
+          "weight": 0.25
+        },
+        {
+          "segment": "urban EV event browsers",
+          "weight": 0.2
+        },
+        {
+          "segment": "brand-affinity early adopters",
+          "weight": 0.15
+        }
+      ],
+      "persona_summary": "This cluster is centered on event participation, celebrity appearances, and social-media engagement around NEV brand activations, especially motor shows and live streams. They are highly responsive to giveaways, shareable moments, and interactive booth experiences, while also showing curiosity about EV models without deep technical comparison. The audience blends fandom culture with light EV consideration and strong sensitivity to promotions and public visibility.",
+      "dimension_scores": {
+        "safety_trust": 0.34,
+        "price_sensitivity": 0.58,
+        "family_scenario": 0.18,
+        "tech_rationality": 0.29,
+        "green_value": 0.22,
+        "social_sharing": 0.94,
+        "service_charging": 0.21,
+        "brand_trust": 0.46
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 5,
+    "persona": {
+      "dynamic_persona_tags": [
+        "policy-aware EV adopter",
+        "cost-saving pragmatist",
+        "brand-sensitive watcher",
+        "news-driven buyer",
+        "safety-anxious observer"
+      ],
+      "user_pain_points": [
+        "Rising fuel and electricity costs make running a car feel expensive",
+        "Worries about EV safety incidents such as fires and battery-related risks",
+        "Concerns about after-sales support, dealer obligations, and long-term brand reliability",
+        "Fear of buying into a brand that may exit the market or abandon users",
+        "Uncertainty about charging convenience and public infrastructure",
+        "Need to justify EV ownership with real savings, not just hype"
+      ],
+      "psychological_drivers": [
+        "desire to save money on daily transport",
+        "national energy crisis awareness",
+        "interest in practical government-endorsed behavior",
+        "tech curiosity and openness to modern EV features",
+        "risk avoidance and trust verification",
+        "status signaling through visible adoption of a trend"
+      ],
+      "media_preferences": [
+        "Facebook news posts and shares",
+        "X/Twitter breaking-news threads",
+        "short viral clips and image-based headlines",
+        "Thai news outlets and political/economic commentary",
+        "content about EV launches, factory openings, and industry scandals"
+      ],
+      "audience_mix": [
+        {
+          "segment": "pragmatic middle-class EV intenders",
+          "weight": 0.45
+        },
+        {
+          "segment": "politically attentive news consumers",
+          "weight": 0.25
+        },
+        {
+          "segment": "brand-cautious EV skeptics",
+          "weight": 0.2
+        },
+        {
+          "segment": "early adopters seeking status and tech novelty",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is highly news-driven and watches EV adoption through the lens of national energy prices, government signals, and market credibility. They are attracted to EVs as a cost-saving, modern option, but their enthusiasm is tempered by strong concerns about safety, charging practicality, and whether brands will truly support owners over time.",
+      "dimension_scores": {
+        "safety_trust": 0.86,
+        "price_sensitivity": 0.9,
+        "family_scenario": 0.32,
+        "tech_rationality": 0.77,
+        "green_value": 0.68,
+        "social_sharing": 0.72,
+        "service_charging": 0.74,
+        "brand_trust": 0.83
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 6,
+    "persona": {
+      "dynamic_persona_tags": [
+        "price-conscious EV shopper",
+        "BYD-watchful",
+        "tech-value seeker",
+        "market-news follower",
+        "range-anxiety aware",
+        "deal-driven"
+      ],
+      "user_pain_points": [
+        "EV prices rising after subsidies end",
+        "uncertainty about whether demand and resale value will hold",
+        "fear of paying too much for a model that may get discounted later",
+        "concerns about battery replacement and maintenance costs",
+        "worries about parts availability and service quality for lesser-known brands",
+        "anxiety about charging convenience and long-term support",
+        "confusion over rapid market changes and competing offers"
+      ],
+      "psychological_drivers": [
+        "desire for maximum value per baht",
+        "opportunity seeking during price wars and promotions",
+        "interest in getting modern features and large SUV-like vehicles",
+        "pragmatic trust in market leaders with proven sales",
+        "status signaling through big, feature-rich Chinese EVs",
+        "curiosity about disruptive Chinese brands and industrial trends"
+      ],
+      "media_preferences": [
+        "Thai business/news media on Facebook and X",
+        "short news clips and headline summaries",
+        "market-insight articles about EV pricing and sales",
+        "comparison posts about BYD, Geely, Tesla, and Japanese brands",
+        "motor show coverage and consumer review content"
+      ],
+      "audience_mix": [
+        {
+          "segment": "urban middle-income EV intenders comparing Chinese brands",
+          "weight": 0.5
+        },
+        {
+          "segment": "value-seeking SUV buyers attracted by features and size",
+          "weight": 0.25
+        },
+        {
+          "segment": "market-savvy observers tracking EV prices and brand competition",
+          "weight": 0.2
+        },
+        {
+          "segment": "risk-averse buyers worried about service, parts, and charging",
+          "weight": 0.05
+        }
+      ],
+      "persona_summary": "This cluster is highly attentive to EV price movements in Thailand, especially how Chinese brands like BYD respond to subsidy cuts, promotions, and rising costs. They want a feature-rich, modern vehicle at a strong value, but they also worry about service, parts, charging support, and whether current discounts will hold. They consume market-news style content and make purchase judgments through a pragmatic lens rather than pure brand loyalty.",
+      "dimension_scores": {
+        "safety_trust": 0.58,
+        "price_sensitivity": 0.94,
+        "family_scenario": 0.48,
+        "tech_rationality": 0.82,
+        "green_value": 0.42,
+        "social_sharing": 0.2,
+        "service_charging": 0.83,
+        "brand_trust": 0.67
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 7,
+    "persona": {
+      "dynamic_persona_tags": [
+        "price-watcher",
+        "EV bargain hunter",
+        "BYD skeptical",
+        "pragmatic commuter",
+        "deal-sensitive",
+        "online chatter"
+      ],
+      "user_pain_points": [
+        "Rapid price cuts after purchase create regret and loss of resale value",
+        "Confusion and distrust around BYD pricing strategy",
+        "Concerns about driving safety at high speed and aggressive lane behavior",
+        "Anxiety about long-term ownership costs, repairability, and service wait times",
+        "Fear of buying into a brand or model that may be overhyped or bought mainly for content",
+        "Need for convenient charging or fuel-efficient alternatives on longer trips"
+      ],
+      "psychological_drivers": [
+        "Getting the best deal before prices drop again",
+        "Practical cost savings over pure brand loyalty",
+        "Desire to avoid looking foolish or overpaying",
+        "Curiosity about EV technology and real-world range",
+        "Status signaling through owning a popular or talked-about EV",
+        "Reassurance from social proof, reviews, and price comparisons"
+      ],
+      "media_preferences": [
+        "X/Twitter style short-form chatter and hot takes",
+        "Deal and price-comparison posts",
+        "Real-world test/review content",
+        "EV news updates and launch announcements",
+        "Viral clips or anecdotal driving stories",
+        "Promotional posts, giveaway campaigns, and shopping/community threads"
+      ],
+      "audience_mix": [
+        {
+          "segment": "price-sensitive EV shoppers",
+          "weight": 0.4
+        },
+        {
+          "segment": "deal hunters and speculators",
+          "weight": 0.2
+        },
+        {
+          "segment": "current BYD owners defending purchase value",
+          "weight": 0.15
+        },
+        {
+          "segment": "EV skeptics and brand critics",
+          "weight": 0.15
+        },
+        {
+          "segment": "general car enthusiasts following market drama",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is highly price-obsessed and reacts strongly to BYD price cuts, often framing purchases in terms of regret, bargain timing, and resale pain. They follow EV market drama closely, mixing practical interest in range and efficiency with skepticism about brand trust, safety, and after-sales support. Their discourse is less about green ideology and more about getting value, avoiding mistakes, and watching the market for the next big drop.",
+      "dimension_scores": {
+        "safety_trust": 0.62,
+        "price_sensitivity": 0.96,
+        "family_scenario": 0.18,
+        "tech_rationality": 0.7,
+        "green_value": 0.35,
+        "social_sharing": 0.54,
+        "service_charging": 0.46,
+        "brand_trust": 0.28
+      }
+    },
+    "model": "gpt-5.4-mini"
+  }
+]

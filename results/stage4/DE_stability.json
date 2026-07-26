@@ -1,0 +1,27 @@
+{
+  "market": "DE",
+  "n_runs": 10,
+  "jaccard_raw_mean": 0.0049382716049382715,
+  "jaccard_raw_ci": [
+    0.0,
+    0.01234567901234568
+  ],
+  "jaccard_cal_mean": 0.43121693121693105,
+  "jaccard_cal_ci": [
+    0.4021164021164019,
+    0.46164021164021146
+  ],
+  "jaccard_dim_mean": 0.8222222222222221,
+  "jaccard_dim_ci": [
+    0.7775925925925925,
+    0.8666666666666667
+  ],
+  "calibration_gain": 0.4262786596119928,
+  "dim_gain": 0.8172839506172838,
+  "drift_raw_mean": 1.0,
+  "drift_cal_mean": 0.5648148148148148,
+  "drift_dim_mean": 0.2222222222222222,
+  "n_raw_labels": 347,
+  "n_canonical_labels": 115,
+  "tau": 0.75
+}

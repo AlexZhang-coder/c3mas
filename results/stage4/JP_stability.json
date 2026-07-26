@@ -1,0 +1,27 @@
+{
+  "market": "JP",
+  "n_runs": 10,
+  "jaccard_raw_mean": 0.020370370370370372,
+  "jaccard_raw_ci": [
+    0.007407407407407407,
+    0.03703703703703704
+  ],
+  "jaccard_cal_mean": 0.33641975308641975,
+  "jaccard_cal_ci": [
+    0.2936507936507936,
+    0.38183421516754834
+  ],
+  "jaccard_dim_mean": 1.0,
+  "jaccard_dim_ci": [
+    1.0,
+    1.0
+  ],
+  "calibration_gain": 0.3160493827160494,
+  "dim_gain": 0.9796296296296296,
+  "drift_raw_mean": 1.0,
+  "drift_cal_mean": 0.6331569664902997,
+  "drift_dim_mean": 0.0,
+  "n_raw_labels": 213,
+  "n_canonical_labels": 88,
+  "tau": 0.75
+}

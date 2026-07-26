@@ -1,0 +1,109 @@
+{
+  "market": "GB",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Chinese NEV New Force, Rewriting the UK Green Mobility Future",
+        "positioning": "Position the new model as a China-built, technology-led NEV that wins on battery, range, fast charging, intelligence, and value-for-money. The core message is that Chinese innovation is no longer following, but leading, and can directly challenge global premium EV brands on strength, scale, and efficiency.",
+        "key_messages": [
+          "Ultra-fast charging, shorter waiting, higher daily efficiency",
+          "Long real-world range, more confidence for UK driving conditions",
+          "Strong value-for-money versus premium competitors",
+          "China-grade battery and intelligent technology, verified by scale and delivery capability",
+          "Reliable quality, safety, and long-term durability",
+          "New energy era leadership from China, with global ambition"
+        ],
+        "localized_copy": "New Chinese NEV model debuts in the UK.\n\nNot just an EV, but a new answer to the future of mobility.\n\nUltra-fast charging, long range, intelligent cockpit, strong performance, and a more affordable price.\n\nFrom battery technology to whole-vehicle quality, from winter driving to daily commuting, every detail is built for real use.\n\nWhy pay more for a premium badge, when you can choose a stronger technology, a better experience, and a smarter value?\n\nChinese NEV, new force for the world.\n\nDrive the future now.",
+        "visual_narrative": "Open with a powerful night-city visual of the vehicle charging in seconds at a modern fast-charging station, then cut to highway cruising, rainy UK roads, and winter countryside scenes to highlight range and all-weather capability. Use dynamic close-ups of the battery pack, smart cockpit, digital displays, and safety structure to convey technical strength. The overall visual style should feel high-tech, premium, and large-scale, with strong emphasis on product detail, speed, and futuristic confidence. End with a hero shot of the car under dramatic lighting, framed as a symbol of Chinese innovation entering the UK market.",
+        "platform_plan": "Primary platforms: YouTube, X, Instagram, Facebook, TikTok, and EV community forums. Content should be adapted into a launch countdown, product reveal film, specification comparison posts, battery/charging explainers, and hero visuals. Use high-frequency short videos and chart-style comparison graphics to support discussion around range, charging speed, price-to-value, and technology advantages. Seed materials to EV watchers, tech enthusiasts, and stock/community audiences with strong attention-grabbing headlines, then amplify through influencer unboxings, test-drive clips, and live launch-stream coverage. Retarget engaged users with trim-level comparison, finance offer messages, and delivery availability updates."
+      },
+      "S_prime": {
+        "headline": "A New Chinese NEV Arrives for the UK: Smart, Efficient, Ready for Everyday Driving",
+        "positioning": "Position the new model as a China-built, technology-led NEV that brings practical benefits to UK drivers: efficient charging, strong real-world range, usable in all seasons, and competitive value. Emphasise quality, safety, reliability, and thoughtful design, while presenting Chinese innovation as a mature global contributor rather than framing the launch as a challenge to British or European brands.",
+        "key_messages": [
+          "Fast charging that supports busy UK lifestyles and reduces downtime",
+          "Real-world range designed for commuting, motorway use, and weekend trips",
+          "Competitive value without compromising on quality, safety, or features",
+          "Advanced battery and intelligent technology backed by rigorous testing and manufacturing capability",
+          "Confidence in everyday reliability, comfort, and durability in varied UK weather",
+          "A globally minded new energy vehicle option with practical benefits for UK customers"
+        ],
+        "localized_copy": "Introducing a new Chinese NEV model to the UK.\n\nDesigned to make everyday driving simpler, smarter, and more efficient.\n\nFast charging, confident range, intuitive technology, and strong value come together in one vehicle built for modern life.\n\nFrom battery performance to whole-vehicle quality, it is developed with real-world use in mind — from the weekday commute to longer journeys in changing British weather.\n\nIf you are looking for advanced technology, reassuring quality, and a compelling price proposition, this new model offers a fresh option for UK drivers.\n\nA new energy choice for the UK market.\n\nReady for the road ahead.",
+        "visual_narrative": "Open with clean, premium visuals of the vehicle at a UK charging location, then move through recognisable everyday settings such as city streets, suburban roads, motorways, and countryside drives in wet and cool weather. Show the car charging, driving smoothly, and fitting naturally into UK life rather than relying on dramatic or aggressive imagery. Include close-ups of the cockpit, charging interface, build quality, and safety features to support trust and clarity. Use a polished, modern visual style that feels credible and approachable, with a focus on usability, refinement, and real-world performance. End with a confident hero shot in a UK setting that presents the model as a considered new option for local drivers.",
+        "platform_plan": "Primary platforms: YouTube, Instagram, Facebook, TikTok, X, and selected EV/community forums. Adapt content into a launch film, short product explainers, charging and range education, feature highlights, and ownership-focused materials. Use clear, factual comparison content that avoids confrontational claims or dismissive language about competitors. Prioritise practical topics that matter to UK audiences, such as charging convenience, motorway range, winter usability, running costs, and warranty/support. Work with credible reviewers, automotive creators, and EV communities for test drives, first impressions, and Q&A sessions. Retarget interested users with trim-level information, finance options, charging guidance, and delivery timelines, keeping messaging straightforward and transparent."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "Battery Power, Far Range, Smart Cockpit — Let the World See China’s New Energy Dream",
+        "positioning": "A brand day campaign for a Chinese NEV brand in the UK, centered on battery technology, real-world range, and intelligent cabin experience. The core positioning is that Chinese new-energy brands are not only fast-growing, but are now leading in battery safety, efficiency, charging speed, and smart-tech experience, delivering a premium product with strong value. The campaign should present the brand as a technology-led challenger with China speed, China innovation, and China scale.",
+        "key_messages": [
+          "Battery technology is the core moat: safer, denser, longer-lasting, and more efficient.",
+          "Real-world range is stronger, including daily use, highway driving, and winter conditions.",
+          "Fast charging breaks range anxiety and makes electric driving closer to fuel car convenience.",
+          "The smart cabin is a new productivity and entertainment space, with voice interaction, large screens, and intelligent connectivity.",
+          "Chinese NEV brands are proving global competitiveness through technology, cost performance, and rapid iteration.",
+          "This is not just a car, but a moving intelligent terminal and a symbol of the new energy era.",
+          "Brand day should amplify confidence in execution, delivery capability, and long-term growth momentum.",
+          "China-led innovation is changing the global EV landscape, and this model represents the next stage of the dream."
+        ],
+        "localized_copy": "Battery, range, smart cabin — all in one.\\n\\nFrom the battery core to the whole vehicle, from daily commuting to long-distance travel, from charging anxiety to intelligent experience, we build every detail with technology.\\n\\nLong range, fast charging, and stronger winter performance let electric driving become easier and more reliable.\\n\\nOpen the smart cabin and enter a new world: large-screen interaction, voice control, seamless connectivity, and a comfortable space for every journey.\\n\\nThis is not only a new energy vehicle. It is China’s new energy technology, confidence, and dream, driving onto the world stage.\\n\\nChinese innovation, global strength. The future arrives now.",
+        "visual_narrative": "Open with a dramatic battery cutaway in a high-tech dark studio, showing cells, thermal management, and energy flow with luminous animations. Transition to a UK road sequence: city commuting, motorway cruising, rainy weather, and winter landscape to emphasize real-world range and performance. Insert charging scenes with ultra-fast replenishment, time-lapse graphics, and clear range-return visuals. Move into the smart cabin with close-ups of voice assistants, panoramic screens, navigation, seat comfort, and family-use scenarios. End with a hero shot of the vehicle under a clean blue light, paired with a brand-day stage, large LED wall, and audience applause, reinforcing scale, confidence, and technology leadership.",
+        "platform_plan": "Primary launch on Weibo, Douyin, Xiaohongshu, and video platforms with a brand-day live stream, teaser clips, and technology breakdown short videos. Push long-form technical explainers on Bilibili and auto media, focusing on battery architecture, range testing, charging speed, and smart cabin demos. Use KOLs, EV reviewers, and finance/stock-watch commentators to amplify discussion around execution, delivery momentum, and technology validation. Publish comparison-style content that highlights advantages in range, charging, value, and intelligent features. Support with community posts, countdown posters, product-detail carousels, and live Q&A from engineers and brand executives to build excitement before, during, and after the event."
+      },
+      "S_prime": {
+        "headline": "Battery, Range, Smart Cabin — Built for Everyday Life in the UK",
+        "positioning": "A brand day campaign for a Chinese NEV brand in the UK, centred on battery performance, real-world range, and intelligent cabin experience. The positioning should emphasise credible engineering, everyday usability, safety, efficiency, and comfort, showing how the brand fits UK driving conditions and customer expectations. Present the brand as an innovation-led challenger with strong R&D capability, fast product development, and practical premium value, without nationalistic framing or overclaiming leadership. The tone should be confident, relevant to local drivers, and grounded in verifiable benefits rather than slogans.",
+        "key_messages": [
+          "Battery engineering is a core strength: safety, durability, efficiency, and reliable performance across daily use.",
+          "Real-world range matters, including city driving, motorways, wet weather, and colder UK conditions.",
+          "Fast charging helps reduce downtime and supports convenient electric driving for busy schedules.",
+          "The smart cabin is designed for comfort and convenience, with intuitive voice control, clear displays, and seamless connectivity.",
+          "The brand offers a strong balance of technology, quality, and value, backed by continuous product improvement and user feedback.",
+          "This is a modern electric vehicle with integrated digital features that support the driver and passengers on every journey.",
+          "Brand day should build trust in the product, the engineering team, and the brand’s long-term commitment to the UK market.",
+          "Innovation is helping reshape mobility, and this model shows how advanced EV technology can serve everyday drivers well."
+        ],
+        "localized_copy": "Battery, range, smart cabin — designed for everyday driving.\n\nFrom the battery system to the whole vehicle, from the school run to the motorway, from charging stops to cabin comfort, every detail is built with practical technology in mind.\n\nConfident real-world range, efficient charging, and thoughtful cold-weather performance help make electric driving feel straightforward and dependable.\n\nStep into the smart cabin and find a space designed around the journey: intuitive voice control, clear displays, seamless connectivity, and comfort for drivers and passengers alike.\n\nThis is more than an electric car. It is a modern EV built to fit real life, with technology, confidence, and value at its core.\n\nInnovation for the road ahead.",
+        "visual_narrative": "Open with a clean, premium battery and vehicle engineering sequence, showing battery architecture, thermal management, and energy flow through precise, realistic animation. Transition to UK driving scenes that feel authentic and relatable: urban commuting, suburban errands, motorway cruising, light rain, and colder morning starts to demonstrate everyday performance and range confidence. Include charging scenes at recognisable public charging locations with clear, practical visuals of charge time and estimated range added, avoiding exaggerated speed claims. Move into the smart cabin with close-ups of voice control, navigation, driver displays, phone connectivity, seating comfort, and family or commuter use cases. End with a polished hero shot of the vehicle in a contemporary UK setting and a brand-day stage moment that signals professionalism, product quality, and readiness for the market.",
+        "platform_plan": "Primary launch on UK-relevant digital channels and brand-owned media, supported by short-form video, product explainers, and live coverage of the brand day. Use automotive reviewers, EV specialists, and technology creators who can discuss battery performance, charging experience, cabin usability, and ownership practicality in a credible way. Publish clear comparison content only where claims can be substantiated, focusing on range, charging, efficiency, comfort, and value rather than rivalry or national origin. Support with press materials, FAQ-style posts, technical walkthroughs, customer-friendly carousels, and live Q&A with product and engineering representatives to address common UK buyer concerns. If using Chinese social platforms for broader global storytelling, adapt the language for local relevance and avoid slogans that may sound political, nationalistic, or difficult to translate cleanly."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "春节团圆时刻，智享英伦新出行",
+        "positioning": "借势英国节日季，围绕“全家团圆、智能科技、长续航快补能”的中国式新能源叙事，突出品牌实力、技术领先与高价值感，用“过节换新车、开新年新生活”的方式推动试驾与线索转化。",
+        "key_messages": [
+          "中国新能源科技，带来更长续航、更快补能、更低用车成本",
+          "以硬核参数证明实力：智能座舱、快充效率、冬季真实续航、全场景安全",
+          "春节/节日季是换新车的最佳节点：团圆出行、礼赠自己、开启新一年",
+          "中国品牌正在全球竞争中加速领先，用实力回应市场与用户期待",
+          "高性价比不是低配，而是同级更强的产品力与更高的价值回报"
+        ],
+        "localized_copy": "British festive season, new car new start. Chinese NEV technology, let every journey be more efficient, more intelligent, and more reassuring.\n\nLong range, fast charging, strong winter performance, and smarter driving experience — all in one.\n\nThis holiday season, choose a car that gives your family a better reunion journey and gives yourself a better new-year beginning.\n\nChina smart manufacturing, global competitive strength.\n\nCompare the numbers. Feel the difference. Choose the higher-value Chinese NEV.",
+        "visual_narrative": "画面以英国节日季场景展开：城市街道灯饰、家庭出行、购物与返乡路途，穿插车辆补能、智能座舱、冬季道路与高速巡航镜头。整体采用高饱和、强科技感视觉，突出车身细节、屏幕UI、充电速度和续航数字。结尾用“节日团圆 + 新年换新车 + 中国科技领先”三段式收束，形成明显的中国式节庆营销节奏。",
+        "platform_plan": "主阵地放在X、Facebook、Instagram、YouTube和TikTok，配合汽车垂类媒体、EV论坛与本地KOL扩散。内容节奏上先用节日季话题做预热，再用参数海报、对比短视频、充电/续航实测内容集中放量，最后以限时试驾、节日礼遇、到店线索表单承接转化。重点围绕“续航、快充、价值、技术领先”做连续传播，并用高频短内容覆盖股票讨论、人群围观和EV技术关注者。"
+      },
+      "S_prime": {
+        "headline": "Festive season journeys, made smarter for Britain",
+        "positioning": "Anchor the campaign in the UK festive season and winter travel needs, focusing on practical value, comfort, safety, and confidence in colder weather. Replace China-centric festive framing with locally relevant moments such as Christmas, New Year, winter road trips, shopping trips, and visits to family and friends. Keep the product story around electric driving, charging convenience, winter efficiency, and everyday usability, while avoiding claims that sound overly nationalistic or dismissive of competitors. Position the brand as a thoughtful, high-value choice for British drivers looking to upgrade for the season and beyond.",
+        "key_messages": [
+          "Designed for British winter driving: efficient range, dependable charging, and comfort in cold conditions",
+          "Smart features that make everyday driving easier: intuitive cabin tech, clear controls, and helpful driver assistance",
+          "Lower running costs and practical value without compromising on quality or safety",
+          "A great fit for festive travel, family visits, and everyday winter errands",
+          "Compare real-world performance, charging convenience, and total value to choose with confidence"
+        ],
+        "localized_copy": "This festive season, choose a new electric car that makes winter driving simpler, smarter, and more reassuring.\n\nConfident range, fast charging, cold-weather capability, and a comfortable cabin — built for everyday life in the UK.\n\nWhether you're visiting family, heading to the high street, or planning a winter getaway, it’s a practical upgrade for the season ahead.\n\nSee how it performs in real-world conditions. Compare the details. Find the value that fits your life.\n\nA smarter electric choice for the festive season and the year ahead.",
+        "visual_narrative": "Use recognisably British winter and festive scenes: illuminated high streets, winter markets, family visits, suburban drives, countryside roads, and practical charging stops. Show the vehicle in everyday UK conditions such as wet roads, short daylight hours, and colder temperatures, with a clear emphasis on comfort, visibility, and ease of use. Include close-ups of charging, navigation, cabin space, and driver-assist features, but avoid heavy product-number overload in the visuals. Keep the tone warm, practical, and credible rather than overly flashy or nation-vs-nation in style. End with a seasonal but locally natural call to action such as booking a test drive or exploring festive offers.",
+        "platform_plan": "Prioritise UK-relevant channels and formats: Facebook, Instagram, YouTube, TikTok, and automotive review or EV comparison media, with X used selectively for timely conversation and PR amplification. Build the campaign around three content stages: seasonal awareness, practical education, and conversion. In awareness, use festive/winter lifestyle content that feels local rather than generic holiday messaging. In education, publish short explainers, real-world winter range content, charging tips, and ownership-cost comparisons presented in plain English. In conversion, offer clear test-drive booking, finance or seasonal offer messaging where compliant, and concise lead forms. Work with UK-based creators, EV reviewers, and family/lifestyle voices that can speak credibly about winter usability, charging convenience, and everyday value. Avoid jargon-heavy claims, aggressive comparison language, and overly broad slogans that may feel unnatural to British audiences."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    }
+  }
+}

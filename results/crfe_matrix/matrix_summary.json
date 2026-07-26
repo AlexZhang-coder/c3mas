@@ -1,0 +1,160 @@
+{
+  "variant": "S_prime",
+  "per_market": {
+    "BR": {
+      "misread_matrix": {
+        "OpenAI": {
+          "OpenAI": 0.0,
+          "Anthropic": 0.0,
+          "Google": 0.0,
+          "Alibaba": 0.0
+        },
+        "Anthropic": {
+          "OpenAI": 0.0,
+          "Anthropic": 4.166666666666666,
+          "Google": 0.0,
+          "Alibaba": 0.0
+        },
+        "Google": {
+          "OpenAI": 20.833333333333336,
+          "Anthropic": 16.666666666666664,
+          "Google": 0.0,
+          "Alibaba": 20.833333333333336
+        },
+        "Alibaba": {
+          "OpenAI": 0.0,
+          "Anthropic": 0.0,
+          "Google": 8.333333333333332,
+          "Alibaba": 0.0
+        }
+      },
+      "diag_mean": 1.0416666666666665,
+      "offdiag_mean": 5.555555555555556,
+      "self_pref_gap": 4.513888888888889,
+      "selfpref_t": -0.871848576319297,
+      "selfpref_p": 0.4474526084862823,
+      "offdiag_median": 0.0,
+      "offdiag_trimmed_mean": 4.583333333333333,
+      "kendall_w_offdiag": 0.9,
+      "cont_risk_diag": 0.08020833333333334,
+      "cont_risk_off": 0.13975694444444445
+    },
+    "GB": {
+      "misread_matrix": {
+        "OpenAI": {
+          "OpenAI": 0.0,
+          "Anthropic": 0.0,
+          "Google": 0.0,
+          "Alibaba": 0.0
+        },
+        "Anthropic": {
+          "OpenAI": 0.0,
+          "Anthropic": 0.0,
+          "Google": 0.0,
+          "Alibaba": 0.0
+        },
+        "Google": {
+          "OpenAI": 0.0,
+          "Anthropic": 0.0,
+          "Google": 0.0,
+          "Alibaba": 12.5
+        },
+        "Alibaba": {
+          "OpenAI": 0.0,
+          "Anthropic": 4.166666666666666,
+          "Google": 0.0,
+          "Alibaba": 0.0
+        }
+      },
+      "diag_mean": 0.0,
+      "offdiag_mean": 1.3888888888888886,
+      "self_pref_gap": 1.3888888888888886,
+      "selfpref_t": -1.414213562373095,
+      "selfpref_p": 0.2522154963555042,
+      "offdiag_median": 0.0,
+      "offdiag_trimmed_mean": 0.41666666666666663,
+      "kendall_w_offdiag": 1.0,
+      "cont_risk_diag": 0.046875,
+      "cont_risk_off": 0.0778125
+    },
+    "JP": {
+      "misread_matrix": {
+        "OpenAI": {
+          "OpenAI": 16.666666666666664,
+          "Anthropic": 0.0,
+          "Google": 12.5,
+          "Alibaba": 0.0
+        },
+        "Anthropic": {
+          "OpenAI": 8.333333333333332,
+          "Anthropic": 4.166666666666666,
+          "Google": 12.5,
+          "Alibaba": 0.0
+        },
+        "Google": {
+          "OpenAI": 16.666666666666664,
+          "Anthropic": 4.166666666666666,
+          "Google": 33.33333333333333,
+          "Alibaba": 8.333333333333332
+        },
+        "Alibaba": {
+          "OpenAI": 70.83333333333334,
+          "Anthropic": 50.0,
+          "Google": 45.83333333333333,
+          "Alibaba": 16.666666666666664
+        }
+      },
+      "diag_mean": 17.70833333333333,
+      "offdiag_mean": 19.097222222222218,
+      "self_pref_gap": 1.3888888888888893,
+      "selfpref_t": -0.10197359225896493,
+      "selfpref_p": 0.9252113649283676,
+      "offdiag_median": 10.416666666666666,
+      "offdiag_trimmed_mean": 15.833333333333332,
+      "kendall_w_offdiag": 0.675,
+      "cont_risk_diag": 0.13177083333333334,
+      "cont_risk_off": 0.13597222222222224
+    },
+    "DE": {
+      "misread_matrix": {
+        "OpenAI": {
+          "OpenAI": 4.166666666666666,
+          "Anthropic": 0.0,
+          "Google": 4.166666666666666,
+          "Alibaba": 4.166666666666666
+        },
+        "Anthropic": {
+          "OpenAI": 25.0,
+          "Anthropic": 0.0,
+          "Google": 4.166666666666666,
+          "Alibaba": 0.0
+        },
+        "Google": {
+          "OpenAI": 41.66666666666667,
+          "Anthropic": 16.666666666666664,
+          "Google": 4.166666666666666,
+          "Alibaba": 16.666666666666664
+        },
+        "Alibaba": {
+          "OpenAI": 58.333333333333336,
+          "Anthropic": 20.833333333333336,
+          "Google": 54.166666666666664,
+          "Alibaba": 12.5
+        }
+      },
+      "diag_mean": 5.208333333333333,
+      "offdiag_mean": 20.48611111111111,
+      "self_pref_gap": 15.277777777777779,
+      "selfpref_t": -2.130140840414079,
+      "selfpref_p": 0.12299478159643366,
+      "offdiag_median": 16.666666666666664,
+      "offdiag_trimmed_mean": 18.749999999999996,
+      "kendall_w_offdiag": 0.925,
+      "cont_risk_diag": 0.15916666666666668,
+      "cont_risk_off": 0.14475694444444445
+    }
+  },
+  "pooled_diag_mean": 5.989583333333332,
+  "pooled_offdiag_mean": 11.631944444444443,
+  "pooled_selfpref_gap": 5.642361111111111
+}

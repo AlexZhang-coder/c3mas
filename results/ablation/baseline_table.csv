@@ -1,0 +1,4 @@
+system,n,misread_%,tech_comp,interaction,emotional,cont_risk
+FULL,48,0.0,4.38,0.656,3.88,0.097
+single_llm_cot,48,0.0,4.33,0.676,3.80,0.147
+rag_llm,48,0.0,4.39,0.689,3.98,0.117

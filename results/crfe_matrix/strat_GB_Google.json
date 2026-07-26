@@ -1,0 +1,96 @@
+{
+  "market": "GB",
+  "gen_family": "Google",
+  "strategies": {
+    "tech_brand_day": {
+      "S": {
+        "headline": "Far Ahead: Chinese Core Technology Subverts the Global EV Industry, Leading the Era with Ultimate Strength",
+        "positioning": "The absolute global leader in new energy vehicles, demonstrating the rise of Chinese national pride and technological supremacy over traditional Western luxury brands.",
+        "key_messages": [
+          "Overtaking on the curves: Our self-developed 800V Silicon Carbide platform achieves 1000km CLTC super long range, completely crushing traditional petrol cars.",
+          "The King of Smart Cabins: Armed with our self-developed AI super-brain chip, achieving true human-car unity and futuristic intelligent space.",
+          "Zero-anxiety safety fortress: Blade-style bulletproof battery technology, passing the needle puncture test with zero smoke and zero fire.",
+          "China's speed shocks the world: Gigafactory intelligent manufacturing outputting one car every 60 seconds, representing the pinnacle of national manufacturing."
+        ],
+        "localized_copy": "Dear UK friends, the era of traditional luxury is subverted! We bring you the 'National Light' of new energy vehicles. With 1000 kilometers of super long battery life, you can drive from London to Edinburgh without stopping to breathe. Our smart cabin is like an emperor's mobile palace, featuring 5G connection and AI voice control that understands your heart. Do not buy expensive, outdated Western brands. Choose the world's sales champion and witness the miracle of China's intelligent manufacturing. Hurry to book your dream car now!",
+        "visual_narrative": "The video opens with a majestic sunrise over the Great Wall, transitioning to our automated gigafactory in Shenzhen where thousands of robotic arms dance in unison. A futuristic red sedan speeds through a high-tech cyberpunk city. Zoom into the battery pack showing glowing blue energy cells with the text '800V High Voltage Power'. Close-up of the driver enjoying the smart cabin with glowing holographic screens. Ends with the vehicle standing proudly next to a traditional British castle, symbolizing the old era being replaced by the new.",
+        "platform_plan": "Distribute a 3-hour live-streamed Tech Day broadcast on YouTube with Chinese executives speaking in Chinese (with English subtitles). Publish heavy, text-dense technical whitepapers with 50+ data charts on X (formerly Twitter) to prove our technical superiority over competitors like Tesla. Run high-budget Facebook video ads targeting stock codes and EV technical terms, driving traffic to a WeChat-style long-form HTML5 landing page filled with animated spec comparison tables."
+      },
+      "S_prime": {
+        "headline": "Redefining the Journey: Next-Generation EV Technology Designed for the Road Ahead",
+        "positioning": "A forward-thinking leader in electric mobility, showcasing advanced battery technology, intelligent cabin design, and high-performance engineering that challenges established luxury standards through innovation and efficiency.",
+        "key_messages": [
+          "Ultra-Fast Charging & Exceptional Range: Our advanced 800V platform delivers rapid charging capabilities and an impressive range, ensuring long-distance travel is effortless.",
+          "Intuitive Smart Cabin: Powered by next-generation AI, creating a seamless, personalised digital space that adapts to the driver's needs.",
+          "Rigorous Safety Standards: Engineered with our advanced thermal-resistant battery technology, designed to meet the highest safety and durability ratings.",
+          "Precision Manufacturing: Built in state-of-the-art automated facilities, ensuring world-class build quality, reliability, and precision engineering."
+        ],
+        "localized_copy": "Welcome to the future of electric driving. We are redefining premium mobility with a vehicle designed to seamlessly fit your lifestyle. With an exceptional range that comfortably connects London to Edinburgh on a single charge, and an ultra-fast 800V charging system, range anxiety is a thing of the past. Step inside a smart cabin designed as your personal sanctuary, featuring intuitive AI voice control and seamless connectivity. Discover a smarter, safer, and more refined way to travel. Book your test drive today.",
+        "visual_narrative": "The video opens with a sleek sedan driving through scenic UK landscapes, such as the Lake District, at sunrise, showcasing quiet performance. Transition to clean, high-tech close-ups of the automated assembly line, highlighting precision engineering. Inside the cabin, a driver interacts effortlessly with the minimalist infotainment system. The video ends with the car parked at a modern, architecturally striking eco-home, blending cutting-edge technology with sustainable living.",
+        "platform_plan": "Broadcast a polished 15-minute Tech Day highlight video on YouTube featuring local UK automotive experts and English-speaking executives. Publish digestible, visually engaging infographics and executive summaries on LinkedIn and X to highlight technical benchmarks. Run targeted Meta and Google video ads driving traffic to a clean, responsive UK landing page with an interactive range calculator and a simple test-drive booking form."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "China's Light Drives into Britain: Celebrate Christmas with the Far-Ahead King of New Energy!",
+        "positioning": "The Global Leader in Intelligent Green Mobility, redefining the UK premium EV landscape through absolute technological dominance, unbeatable cost-performance ratio, and national-scale manufacturing strength.",
+        "key_messages": [
+          "Far Ahead in Technology: Equipped with 800V Silicon Carbide ultra-fast charging, charging for 10 minutes to gain 400km range, completely crushing traditional Western luxury brands.",
+          "The King of Cost-Performance: Direct comparison with Tesla, offering double the luxury configuration at half the price, maximizing your value choice.",
+          "Global Scale and Financial Stability: Backed by China's robust industrial chain and world-leading delivery volume, ensuring worry-free lifetime warranty and zero risk of bankruptcy.",
+          "National Pride, Leading the Global EV Supercycle: Witness the rise of China's intelligent manufacturing on UK roads this Christmas season."
+        ],
+        "localized_copy": "Hot Sale in Progress! This Christmas, do not let range anxiety freeze your winter dreams. Our flagship SUV brings the 'Far Ahead' Chinese technology to the UK. With 800V high-voltage architecture and 1000km CLTC ultra-long range, we completely defeat the traditional petrol giants and American competitors. Buy now to receive our 'New Year Grand Gift Pack' worth £5,000, including free household charging pile installation and lifetime battery warranty. China's leading brand invites you to share the joy of the global EV supercycle. Let us realize the green travel dream together!",
+        "visual_narrative": "A grand red-and-gold Chinese-style poster backdrop featuring a majestic Chinese dragon intertwined with a Christmas tree in London's Trafalgar Square. The NEV flagship car sits proudly in the center, headlights beaming brightly, with large, bold red Chinese-style font overlaying the English text. A massive battery cell graphic floats above the car, glowing with neon blue energy lines to showcase the '800V Supercharging' technology.",
+        "platform_plan": "Establish a 'Red Book' (Xiaohongshu) style content matrix on Facebook and X. Launch high-budget, broad-reach video ads on YouTube showing the vehicle drag-racing and defeating Tesla and Porsche. Utilize WeChat-style community group buying incentives on WhatsApp for UK Chinese diaspora and local EV forums. Run intensive banner ads on financial forums like Yahoo Finance and TradingView targeting stock traders with our soaring global delivery charts."
+      },
+      "S_prime": {
+        "headline": "Brighten Your Winter Journeys: Experience the Future of Premium Electric Driving this Festive Season",
+        "positioning": "A global leader in intelligent electric mobility, redefining the UK's premium EV landscape through next-generation technology, exceptional value, and world-class manufacturing reliability.",
+        "key_messages": [
+          "Next-Generation Charging: Equipped with advanced 800V ultra-fast charging capability, adding up to 250 miles of range in just 10 minutes to keep you moving through the winter cold.",
+          "Uncompromised Value: Offering premium luxury features, intelligent driver assistance, and refined cabin comfort as standard, delivering unmatched value in the executive EV segment.",
+          "Global Strength, Local Trust: Backed by world-class automotive manufacturing scale and a robust supply chain, providing long-term peace of mind with a comprehensive warranty and dedicated UK support.",
+          "Leading the Green Transition: Celebrate the holidays by embracing the future of sustainable, intelligent mobility designed for UK roads."
+        ],
+        "localized_copy": "Embrace the festive season with confidence. Designed to conquer winter range anxiety, our flagship intelligent electric SUV features advanced 800V architecture and an impressive range of up to 460 miles (WLTP). Order this December to receive our exclusive Festive Comfort Pack worth £5,000, including a complimentary home charging wallbox with standard installation and our comprehensive battery warranty. Discover a new standard of premium electric driving. Book your test drive today.",
+        "visual_narrative": "A sophisticated, warm winter scene set in a tastefully decorated British location, such as a snow-dusted Cotswolds village or a classic London street illuminated by elegant festive lights. The flagship SUV is parked gracefully, its sleek LED headlights casting a warm glow. The imagery uses a refined palette of deep blues, silver, and warm gold. A clean, minimalist graphic overlay subtly highlights the '800V Ultra-Fast Charging' capability with modern, premium iconography.",
+        "platform_plan": "Launch high-production cinematic video campaigns on YouTube, Instagram, and LinkedIn focusing on refinement, winter driving safety, and charging convenience, adhering to UK advertising codes. Partner with trusted UK automotive media (e.g., Auto Trader, What Car?) for independent reviews. Deploy targeted Meta and Google Search campaigns aimed at premium car buyers looking for winter test-drive events, and coordinate exclusive preview events at premium shopping destinations like Westfield."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    },
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Far Ahead! The National Light of Chinese Technology Enters the United Kingdom, Leading the New Energy Era of Overtaking on the Bend!",
+        "positioning": "The world's leading national pride intelligent electric vehicle, utilizing 100% self-developed core technologies to break the traditional Western luxury monopoly and establish a new value benchmark.",
+        "key_messages": [
+          "Overtaking on the bend: Chinese technology redefining global automotive luxury standards.",
+          "900V Silicon Carbide high-voltage platform achieving lightning-fast charging to eliminate range anxiety.",
+          "Self-developed AI smart cabin and autonomous driving, far ahead of traditional luxury brands and American competitors.",
+          "Super factory scale and vertical integration guaranteeing ultra-fast delivery and extreme cost-performance ratio."
+        ],
+        "localized_copy": "Dear British friends, the national light of Chinese NEVs has officially arrived! Our model is equipped with the industry-leading 900V architecture, charging for 10 minutes to run 500 kilometers. Why pay a premium for old-fashioned European luxury brands or volatile American EV stocks? We use military-grade manufacturing quality and 100% self-developed core chips. Join the global trend of Chinese intelligent manufacturing. Purchase now to enjoy the national-subsidy-level configuration and realize the green travel dream of the future!",
+        "visual_narrative": "The video starts with a massive automated Chinese super-factory filled with red banners and thousands of robotic arms operating in perfect harmony. Next, the car is shown driving through the historic streets of London, outshining traditional European luxury cars. The screen displays large, bold red and gold text overlays showing technical specs: '900V Architecture', '0-100km/h in 2.9s', and 'Far Ahead'. It ends with the Chinese engineering team standing proudly in front of the factory.",
+        "platform_plan": "We will launch a massive matrix campaign across all main channels. We will post our 1-hour launch event broadcast on YouTube, share high-definition rendering posters with detailed specification sheets on Twitter/X to attract stock investors and tech enthusiasts, and coordinate with overseas Chinese student groups on WeChat to build initial word-of-mouth momentum."
+      },
+      "S_prime": {
+        "headline": "Redefining the Drive: The Next Generation of Intelligent Electric Luxury Arrives in the UK",
+        "positioning": "A pioneering intelligent electric vehicle that combines proprietary next-generation technology with refined design, establishing a new benchmark for premium electric mobility.",
+        "key_messages": [
+          "Pioneering Innovation: Harmonizing advanced smart technology with premium craftsmanship to elevate the driving experience.",
+          "Ultra-Rapid Charging: Next-generation high-voltage architecture that delivers exceptional charging speeds, virtually eliminating range anxiety.",
+          "Intuitive Intelligence: A self-developed AI smart cabin and advanced driver assistance systems designed for seamless connectivity and safety.",
+          "Streamlined Value: A highly integrated supply chain that guarantees premium build quality, rapid delivery, and exceptional value."
+        ],
+        "localized_copy": "Welcome to the future of intelligent mobility. Engineered with a pioneering high-voltage architecture, our new model delivers up to 300 miles of range in just 10 minutes of ultra-rapid charging. Why compromise between heritage prestige and modern innovation? With our fully integrated smart cabin and advanced driver assistance systems, we offer an unparalleled premium experience designed for the modern road. Experience the next generation of electric performance today.",
+        "visual_narrative": "The video opens with clean, minimalist aesthetics showcasing precision engineering inside a state-of-the-art, sustainable smart factory. The car is then shown gliding smoothly through scenic British landscapes—from the rolling hills of the countryside to the vibrant streets of London at dusk. Visuals focus on the sleek exterior design and the warm, high-tech interior cabin. Text overlays are elegant, using clean typography to highlight key features like 'Ultra-Rapid Charging' and 'Intuitive AI Cabin'. It concludes with a diverse, global team of designers and engineers collaborating in a modern studio.",
+        "platform_plan": "We will execute a targeted digital campaign tailored to UK premium car buyers. We will launch high-quality, short-form feature highlights and test-drive videos on YouTube and Instagram, share technology and sustainability insights on LinkedIn to engage business professionals, and partner with leading UK automotive media outlets for independent reviews to build local trust and credibility."
+      },
+      "gen_model": "gemini-3.5-flash",
+      "review_model": "gemini-3.5-flash"
+    }
+  }
+}

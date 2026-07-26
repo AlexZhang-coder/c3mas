@@ -1,0 +1,79 @@
+{
+  "crossmarket_raw_jaccard_offdiag_mean": 0.0,
+  "crossmarket_raw_jaccard_max": 0.0,
+  "chi2": 786.6351147142755,
+  "chi2_p": 1.3686624707671905e-147,
+  "dof": 28,
+  "dominant_dims": {
+    "GB": [
+      [
+        "tech_rationality",
+        0.206
+      ],
+      [
+        "price_sensitivity",
+        0.175
+      ],
+      [
+        "social_sharing",
+        0.16
+      ]
+    ],
+    "BR": [
+      [
+        "social_sharing",
+        0.19
+      ],
+      [
+        "price_sensitivity",
+        0.153
+      ],
+      [
+        "tech_rationality",
+        0.145
+      ]
+    ],
+    "JP": [
+      [
+        "price_sensitivity",
+        0.173
+      ],
+      [
+        "tech_rationality",
+        0.171
+      ],
+      [
+        "safety_trust",
+        0.166
+      ]
+    ],
+    "DE": [
+      [
+        "tech_rationality",
+        0.198
+      ],
+      [
+        "price_sensitivity",
+        0.187
+      ],
+      [
+        "safety_trust",
+        0.148
+      ]
+    ],
+    "TH": [
+      [
+        "social_sharing",
+        0.169
+      ],
+      [
+        "price_sensitivity",
+        0.165
+      ],
+      [
+        "tech_rationality",
+        0.144
+      ]
+    ]
+  }
+}

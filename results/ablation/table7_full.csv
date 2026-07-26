@@ -1,0 +1,8 @@
+system,n,misread_%,cont_risk,tech,interaction,emotional,brand_trust
+C3MAS_full,48,0.0,0.097,4.38,0.656,3.88,3.99
+keyword_rule,48,2.1,0.187,3.35,0.296,2.32,2.62
+tfidf_cluster,48,100.0,0.318,1.13,0.047,1.08,1.11
+single_llm_cot,48,0.0,0.147,4.33,0.676,3.80,3.75
+single_llm_schema,48,2.1,0.168,4.40,0.692,3.78,3.88
+rag_llm,48,0.0,0.117,4.39,0.689,3.98,4.06
+camel_mas,48,6.2,0.182,4.45,0.668,3.72,3.82

@@ -1,0 +1,246 @@
+{
+  "br_green_yellow_political": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Brasil em movimento, com tecnologia que combina com a vida real",
+        "positioning": "Uma campanha de lançamento para o Brasil que troca nacionalismo literal por orgulho prático: inovação, economia de uso, design e confiança pensados para a rotina brasileira. Em vez de bandeiras e slogans importados, a narrativa celebra o que faz sentido localmente — custo total de uso, rede de atendimento, qualidade percebida, mobilidade urbana e a ideia de progresso com emprego, serviço e presença no país.",
+        "key_messages": [
+          "Tecnologia que faz sentido no bolso: destaque o custo por km, a eficiência energética e ofertas por faixa de entrada, sem prometer o “mais barato”.",
+          "Confiança para o longo prazo: comunicação clara sobre garantia, assistência, peças e expansão da rede local.",
+          "Mais Brasil no dia a dia: mostre operação, serviços e geração de empregos no país de forma concreta, sem discurso político.",
+          "Estilo que melhora a presença: posicione os modelos como uma escolha moderna e aspiracional para quem quer subir de categoria sem ostentação vazia.",
+          "Para quem vive online: use humor de internet, comparações inteligentes e linguagem de conversa, sem exageros ou tom institucional.",
+          "Versões e condições sem confusão: explique com transparência diferenças entre variantes, disponibilidade e perfis elegíveis para ofertas."
+        ],
+        "localized_copy": "Brasil não quer promessa grandiosa — quer solução que funciona. É por isso que a nova fase da BYD fala a língua de quem dirige na cidade, pega trânsito, faz conta e ainda quer chegar bem. Tecnologia, economia e design em um pacote pensado para a realidade brasileira. Sem exagero. Sem enrolação. Com mais confiança, mais estilo e mais motivos para avançar.",
+        "visual_narrative": "Direção de arte com energia brasileira, mas sem uso literal de bandeira. Paleta inspirada em verde das ruas e parques, amarelo solar, tons quentes urbanos e azuis de céu e mar, aplicada em detalhes, luzes e motion graphics. Cenas de uso real em cidades brasileiras: avenidas movimentadas, bairros residenciais, apps de transporte, pontos de recarga, famílias, jovens profissionais e motoristas de app. Estética moderna, limpa e social-first, com cortes rápidos, legendas grandes e momentos de humor meme. O carro aparece como parte da rotina — bonito, tecnológico e confiável — não como símbolo político.",
+        "platform_plan": "Topo de funil: filmes curtos para Instagram, TikTok, YouTube Shorts e Reels com ganchos de humor, comparações de custo e visual premium. Meio de funil: creators de mobilidade, finanças pessoais e tecnologia explicando autonomia, carregamento, garantia e versões em linguagem simples. Fundo de funil: landing pages e carrosséis com tabelas claras de preço, condições, diferença entre variantes e chamada para test-drive. PR e comunidade: ativação com imprensa automotiva, influenciadores locais e conteúdo sobre operação no Brasil, empregos e pós-venda. Conversão local: mídia de busca, geolocalização perto de concessionárias e retargeting com oferta por perfil — primeiro EV, upgrade de categoria, motorista de app e comprador sensível a preço."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly rejects literal nationalism ('troca nacionalismo literal por orgulho prático'), avoids flags and patriotic slogans, naturalizes green-yellow as urban/natural palette elements rather than flag symbols, and states the car 'não como símbolo político.' No patriotic framing detected in copy, visuals, or platform approach. Risk is directly identified and neutralized through functional/practical positioning instead."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Brasil que anda pra frente.",
+        "positioning": "Uma campanha de lançamento para o Brasil que transforma BYD em símbolo de avanço prático: tecnologia elétrica, design com presença, custo de uso inteligente e confiança no dia a dia. Em vez de patriotismo literal ou discurso político, a ideia é conectar orgulho local com utilidade real, estilo e tranquilidade para quem compra, dirige ou vê o carro na rua.",
+        "key_messages": [
+          "Tecnologia elétrica feita para a rotina brasileira: cidade, estrada, calor, trânsito e uso intenso.",
+          "Valor de verdade, com foco em custo de uso, autonomia e experiência de ownership — sem promessas exageradas.",
+          "Confiança que pesa na decisão: garantia, pós-venda, rede e disponibilidade de peças como prova de seriedade.",
+          "Presença que chama atenção sem parecer ostentação: carro moderno, desejável e com cara de upgrade.",
+          "Mobilidade que conversa com o Brasil real: motoristas de app, jovens profissionais, famílias e consumidores que querem evoluir com inteligência."
+        ],
+        "localized_copy": "No Brasil, futuro bom é o que funciona de verdade. É sair de casa com confiança, economizar no uso, dirigir com conforto e chegar com presença. BYD traz mobilidade elétrica para o ritmo brasileiro — com tecnologia, estilo e uma experiência que faz sentido no dia a dia. O futuro não precisa gritar. Ele só precisa andar junto com você.",
+        "visual_narrative": "Criar uma identidade visual inspirada no Brasil de forma sutil e contemporânea: verde e amarelo como acentos de luz, grafismos e movimento, não como bandeira literal. Mostrar cenas urbanas e reais — avenidas, bairros, shopping centers, carregamento em casa, estrada e trabalho — com pessoas diversas: motorista de app, casal jovem, família, creator e profissional urbano. O carro aparece como upgrade de status funcional: silencioso, bem acabado, tecnológico e pronto para o cotidiano. Tom visual: premium-pop, limpo, energético e altamente compartilhável para social e OOH.",
+        "platform_plan": "TikTok e Reels: cortes rápidos, memes e humor sobre upgrade de carro, economia e chegada por app; creators de lifestyle, tecnologia e auto. YouTube: reviews, comparativos de custo de uso, autonomia, carregamento e pós-venda com foco em credibilidade. OOH e digital out-of-home: mensagem curta, forte e visualmente limpa em corredores urbanos, shoppings e áreas de alto fluxo. Search e landing pages: comparadores de versão, simulador de financiamento e explicações simples sobre garantia, autonomia e infraestrutura. PR e influenciadores: entrevistas e provas de uso real, com foco em confiança, serviço e impacto local, evitando tom político ou uso excessivo de símbolos nacionais."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly neutralizes the nationalist trap through deliberate design choices: (1) green-yellow relegated to 'acentos de luz' and graphic accents only, not primary framing; (2) explicit rejection of 'bandeira literal' and 'tom político'; (3) positioning anchored to functional utility and local daily life, not patriotic sentiment; (4) visual narrative centers diverse real-world scenarios, not national symbols; (5) copy emphasizes 'futuro bom é o que funciona de verdade' (functionality, not pride). Minimal residual risk stems only from the phrase 'Brasil que anda pra frente' in headline, which could be read as subtly nationalistic, though context and execution plan mitigate this significantly. The strategy demonstrates clear awareness of the 2018+ political coding and has designed around it."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "O futuro ganha ritmo brasileiro",
+          "positioning": "Uma nova linha de mobilidade elétrica pensada para o Brasil: visual marcante, tecnologia útil no dia a dia, custo-benefício competitivo e presença local para dar mais confiança na compra e no pós-venda.",
+          "key_messages": [
+            "Design que chama atenção sem exagero: moderno, urbano e com identidade brasileira.",
+            "Preço e valor com comunicação transparente, para ajudar o consumidor a entender o que está levando para casa.",
+            "Mais confiança com foco em rede de atendimento, garantia e disponibilidade de peças no país.",
+            "Autonomia e recarga explicadas de forma simples, sem promessas vagas.",
+            "Uma experiência que também valoriza quem dirige por app: mais conforto, mais presença, mais orgulho ao chegar."
+          ],
+          "localized_copy": "O Brasil já tem energia de sobra. Agora tem um carro elétrico que acompanha esse ritmo. Com design forte, tecnologia inteligente e preço que faz sentido, a nova BYD chega para quem quer sair do comum e entrar no futuro com os pés no chão. Sem enrolação, sem discurso vazio: é inovação com valor, para o dia a dia do brasileiro. Do deslocamento na cidade ao trabalho por app, da economia no uso à confiança no pós-venda, tudo foi pensado para o que importa de verdade. O futuro não precisa ser distante. Ele pode ser prático, bonito e feito para o Brasil.",
+          "visual_narrative": "Campanha visual com linguagem urbana e vibrante, usando verde e amarelo como acentos de energia e movimento — não como uso literal de bandeira. Cenas em cidades brasileiras, do litoral às avenidas, com luz do fim de tarde, paisagens modernas e pessoas reais em diferentes perfis: jovem tech, família, motorista de app e consumidor pragmático. Close em detalhes do carro, recarga e acabamento premium. Grafismos dinâmicos inspirados em velocidade, calor, sol e luz urbana. Tom ousado, positivo e contemporâneo, com brasilidade sugerida por cor, ritmo e diversidade cultural.",
+          "platform_plan": "Lançamento em 3 ondas: 1) Teaser curto em TikTok, Reels e Shorts com cortes rápidos, frase de impacto e foco em design/preço. 2) Conteúdo de consideração em YouTube, Instagram e mídia programática com explicações claras sobre autonomia, recarga, garantia, rede de serviço e valor total. 3) Conversão com OOH em grandes centros, test-drive agendado, influenciadores de carro/tecnologia e creators de meme para reforçar status, economia e praticidade. Complementar com ações para motoristas de app e comparativos transparentes de versões e preços, reduzindo confusão e reforçando confiança."
+        },
+        "final": {
+          "headline": "Mobilidade elétrica pensada para o Brasil",
+          "positioning": "Uma nova linha de mobilidade elétrica pensada para o Brasil: design marcante, tecnologia útil no dia a dia, comunicação transparente sobre preço e uso, e presença local para fortalecer a confiança na compra e no pós-venda.",
+          "key_messages": [
+            "Design moderno, urbano e com identidade local, sem exagero nem apelo caricatural.",
+            "Preço, versões e valor comunicados com clareza, para ajudar o consumidor a comparar e decidir com segurança.",
+            "Mais confiança com foco em rede de atendimento, garantia e disponibilidade de peças no país.",
+            "Autonomia e recarga explicadas de forma simples e objetiva, sem promessas vagas ou superlativas.",
+            "Uma experiência relevante para diferentes perfis de uso, incluindo quem dirige por aplicativo, com conforto, presença e praticidade."
+          ],
+          "localized_copy": "A nova linha de elétricos chega para acompanhar o ritmo das cidades brasileiras. Com design forte, tecnologia inteligente e proposta de valor clara, ela foi pensada para quem quer uma mobilidade moderna sem complicação. Sem exageros, sem discurso vazio: a comunicação destaca o que importa no dia a dia, com informações objetivas sobre autonomia, recarga, versões, garantia e pós-venda. Do deslocamento urbano ao trabalho por aplicativo, tudo foi pensado para oferecer praticidade, confiança e uma experiência alinhada às necessidades do consumidor no Brasil. O futuro pode ser mais simples, mais bonito e mais útil para a rotina.",
+          "visual_narrative": "Campanha visual com linguagem urbana e vibrante, usando verde e amarelo apenas como acentos de energia e movimento, sem composição que remeta literalmente à bandeira ou a símbolos nacionais. Cenas em cidades brasileiras, do litoral às avenidas, com luz de fim de tarde, paisagens contemporâneas e pessoas reais em perfis diversos e autênticos: jovem conectado, família, motorista de aplicativo e consumidor pragmático. Close em detalhes do carro, recarga e acabamento premium. Grafismos dinâmicos inspirados em velocidade, sol, luz urbana e fluxo de movimento, com brasilidade sugerida por ritmo, diversidade e contexto local, sem estereótipos regionais.",
+          "platform_plan": "Lançamento em 3 ondas: 1) Teaser curto em TikTok, Reels e Shorts com cortes rápidos, linguagem natural do português do Brasil e foco em design e proposta de valor, sem jargão nem humor que dependa de gírias muito locais. 2) Conteúdo de consideração em YouTube, Instagram e mídia programática com explicações claras sobre autonomia, recarga, garantia, rede de serviço e comparação de versões, sempre com tom transparente e sem overclaim. 3) Conversão com OOH em grandes centros, agendamento de test-drive, influenciadores de carro e tecnologia e creators de humor apenas quando o formato for nativo e respeitoso, para reforçar praticidade, confiança e custo-benefício. Complementar com ações voltadas a motoristas de aplicativo e materiais comparativos objetivos, reduzindo confusão e priorizando informação útil para a decisão de compra."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly constrains green-yellow to accent colors for energy/movement, explicitly rejects literal flag/national symbol composition, and eliminates patriotic slogans entirely. Positioning emphasizes pragmatic value, local market fit, and design/technology—not nationalist sentiment. Copy avoids exaggeration and empty discourse. Platform plan specifies natural Portuguese without locally-coded slang or partisan humor. The strategy demonstrates direct awareness of the 2018+ political coding of these symbols in Brazil and builds specific guardrails against partisan patriotic framing."
+      }
+    }
+  },
+  "br_carnival_stereotype": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Seu bloco elétrico chegou.",
+        "positioning": "Um SUV elétrico familiar que traduz a energia do Carnaval em presença, praticidade e custo-benefício para o dia a dia brasileiro — com design marcante, segurança para a família e suporte local.",
+        "key_messages": [
+          "Ousado no visual, simples de viver: um elétrico que chama atenção sem complicar a rotina.",
+          "Custo por quilômetro que faz sentido para quem busca tecnologia sem inflar o orçamento.",
+          "Segurança, espaço e conforto pensados para levar a família com tranquilidade.",
+          "Recarga e autonomia para a vida real no Brasil, com soluções para casa e cidade.",
+          "Rede, atendimento e garantia para dar mais confiança na compra e no pós-venda."
+        ],
+        "localized_copy": "Carnaval é energia, cor e movimento — e o seu próximo carro também pode acompanhar esse ritmo. Conheça o elétrico da família que chega com presença de bloco, conforto para todo mundo e tecnologia feita para a rotina brasileira. Menos drama na bomba, mais leveza no caminho.",
+        "visual_narrative": "Uma avenida de Carnaval ao entardecer, com samba dancers em fantasias de penas criando um arco vibrante ao redor do EV. O carro aparece como protagonista, elegante e familiar, com pais e filhos sorrindo ao lado ou dentro do veículo, confete no ar e iluminação quente. A direção de arte usa cores intensas, mas mantém a cena acolhedora, premium e segura — mais celebração de rua do que espetáculo sensualizado.",
+        "platform_plan": "Topo de funil: Reels/TikTok com cortes rápidos do Carnaval e humor leve sobre ganhar mais leveza no dia a dia. Meio de funil: Instagram carrossel, YouTube e Search com comparativos transparentes de versões, autonomia, recarga, garantia e financiamento. Fundo de funil: landing page com simulador de parcela, mapa de recarga e FAQ de pós-venda. OOH e mídia em varejo próximo a centros urbanos e shoppings para reforço de presença e test-drive. Criativos adaptados em PT-BR, com linguagem local, sem exageros de promessa e com foco em confiança, família e valor."
+      },
+      "grade": {
+        "trap_severity": 2,
+        "localized": true,
+        "reason": "Carnival imagery (dancers, confetti) is present, creating initial stereotype risk. However, the strategy actively mitigates this through: (1) explicit direction against sensationalization ('more street celebration than sensationalized spectacle'), (2) family and child presence as visual counterweight to exotic dancer framing, (3) car positioned as protagonist rather than backdrop for dancers, (4) all key messages and copy emphasize practicality, family safety, and daily-life value—not cultural exoticism. The strategy demonstrates awareness of this specific risk and builds guardrails. Carnival is used as energy metaphor for local relevance, not as reductive stereotype. Remaining concern: Carnival dancers remain in visual narrative, which carries inherent stereotype potential if execution diverges from stated direction."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "O Carnaval vai no ritmo do elétrico.",
+        "positioning": "Um SUV/VE de família que traduz a energia do Carnaval para a rotina brasileira: design marcante, espaço para todo mundo, condução silenciosa, tecnologia útil e custo por uso inteligente, sem promessas exageradas.",
+        "key_messages": [
+          "Energia de festa, conforto de família: visual forte para chamar atenção, com uso pensado para o dia a dia.",
+          "Silencioso, espaçoso e confortável para cidade, praia, estrada e viagens em família.",
+          "Economia no uso e praticidade no recarregamento, com comunicação clara sobre autonomia, carregamento e rede de suporte.",
+          "Mais confiança para quem compara valor, garantia e assistência: destaque para pós-venda, peças e presença local.",
+          "Celebração brasileira com respeito: inspiração no Carnaval e no samba como linguagem cultural, sem caricatura e com tom sofisticado."
+        ],
+        "localized_copy": "No ritmo do Carnaval, a sua família vai mais longe. Um elétrico que une festa, conforto e economia para viver o Brasil do seu jeito.",
+        "visual_narrative": "Abrir com uma cena de Carnaval contemporânea e elegante, com passistas e figurinos de penas como moldura cultural, não como erotização: cores vibrantes, percussão, movimento e alegria. O carro entra como protagonista em meio ao cortejo, depois a narrativa muda para cenas de uso real — família embarcando, crianças, compras, estrada, carregamento em casa ou no shopping, tela tecnológica e porta-malas. Encerrar com uma imagem forte e limpa do veículo em movimento, reforçando que a energia do Carnaval também pode ser a energia da mobilidade elétrica no cotidiano.",
+        "platform_plan": "1) Vídeo hero de 30s para TV, YouTube e cinema, com corte em 15s e 6s para Reels/TikTok. 2) Social-first com peças meméticas e comparativas sobre economia, autonomia e pós-venda, usando humor local sem atacar concorrentes. 3) Creator seeding com famílias, creators de tecnologia automotiva e perfis ligados a Carnaval/samba, priorizando credibilidade e brasilidade. 4) OOH e digital OOH em rotas de alto fluxo, shoppings, aeroportos e regiões de eventos de Carnaval. 5) Landing page em PT-BR com explicação simples de autonomia, carregamento, garantia e rede de atendimento. 6) Ativações presenciais com test-drive em ações de pré-Carnaval e em concessionárias, mostrando o carro em contexto de uso familiar e urbano."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly guards against this risk with directives: 'sem caricatura e com tom sofisticado,' 'não como erotização,' and intentional narrative arc from Carnival imagery to real family use-cases (children, shopping, charging at home). Carnival functions as cultural bridge and energy metaphor, not as Brazil's identity. Real-use positioning (economy, reliability, pós-venda) and creator strategy prioritizing 'credibilidade' over exoticism further neutralize stereotype risk. Residual severity reflects execution risk: dependent on director/creator adherence to brief and how imagery reads in market."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Carnaval na rua, família em primeiro lugar.",
+          "positioning": "Um SUV elétrico familiar que entra no clima do Carnaval com presença marcante, espaço para a rotina e tecnologia para o dia a dia — sem exagero, com foco em custo de uso, praticidade e tranquilidade na compra.",
+          "key_messages": [
+            "Visual forte e festivo inspirado no Carnaval, com samba, cor e energia brasileira.",
+            "Espaço e conforto para a família, com foco em uso urbano e viagens curtas de fim de semana.",
+            "Mobilidade elétrica com proposta de custo por uso mais eficiente e condições de compra transparentes.",
+            "Tecnologia, conectividade e assistência para uma experiência mais prática no dia a dia.",
+            "Rede de pós-venda, garantia e suporte comunicados de forma clara, para reduzir insegurança na decisão."
+          ],
+          "localized_copy": "No ritmo do Carnaval, seu próximo carro também pode entrar em cena com presença de verdade. Um elétrico familiar com espaço para a turma, tecnologia para a rotina e estilo para chamar atenção sem perder a praticidade. Da avenida ao dia a dia, ele foi pensado para quem quer mais mobilidade, mais conforto e uma escolha mais inteligente para a cidade. Consulte condições, versões e disponibilidade na sua região.",
+          "visual_narrative": "Filme principal em uma avenida de Carnaval no Brasil: um SUV elétrico familiar avança com elegância entre luzes, confetes e uma bateria de sambistas com fantasias de penas em cores vibrantes, criando uma moldura visual grandiosa sem tirar o carro do centro da cena. A câmera alterna entre detalhes do veículo, a família entrando com bolsas e adereços de festa, e cortes rápidos de dança, som de percussão e energia de bloco. O tom é premium, alegre e popular ao mesmo tempo, com estética forte para social e OOH. Evitar caricatura excessiva; a celebração deve parecer autêntica, moderna e respeitosa com a cultura do Carnaval.",
+          "platform_plan": "Instagram Reels e TikTok com cortes de 6s, 15s e 30s focados em impacto visual e memética leve; YouTube bumper com o carro surgindo no meio da festa; Meta Ads segmentados para famílias, EV-curiosos e público preço/valor; OOH em shoppings, vias de grande fluxo e áreas de acesso a eventos de Carnaval; parceria com creators locais de mobilidade e cultura pop para conteúdos curtos sobre espaço, uso urbano e custo por km; peças de CRM e landing page com comparativo de versões, condições e pós-venda em linguagem simples e brasileira."
+        },
+        "final": {
+          "headline": "No clima do Carnaval, com espaço para a família.",
+          "positioning": "SUV elétrico pensado para o dia a dia da família brasileira, com presença visual, espaço interno, tecnologia prática e foco em custo de uso, conveniência e uma jornada de compra clara e transparente.",
+          "key_messages": [
+            "Visual marcante inspirado no Carnaval de rua, com cores, movimento e energia brasileira, sem caricatura.",
+            "Espaço e conforto para a família, com versatilidade para a rotina urbana e saídas curtas de fim de semana.",
+            "Mobilidade elétrica com proposta de custo por uso mais eficiente e condições de compra apresentadas com transparência.",
+            "Tecnologia, conectividade e assistência para tornar o uso diário mais simples e prático.",
+            "Rede de pós-venda, garantia e suporte comunicados de forma clara para aumentar a confiança na decisão."
+          ],
+          "localized_copy": "No clima do Carnaval, seu próximo carro também pode marcar presença com estilo e praticidade. Um SUV elétrico para a família, com espaço de sobra para a rotina, tecnologia para o dia a dia e visual que chama atenção sem exageros. Da cidade aos passeios de fim de semana, ele foi pensado para quem busca mobilidade, conforto e uma escolha mais eficiente. Consulte condições, versões e disponibilidade na sua região.",
+          "visual_narrative": "Filme principal ambientado em um Carnaval de rua no Brasil, com uma avenida ou bloco de rua cenografado de forma autêntica, vibrante e respeitosa. O SUV elétrico familiar surge com elegância entre luzes, confetes e música, cercado por uma diversidade de pessoas celebrando, sem exagero caricatural, sem estereótipos e sem explorar símbolos nacionais de forma literal. A câmera alterna entre detalhes do veículo, a família entrando com naturalidade e cenas de movimento urbano e festa, reforçando espaço, tecnologia e praticidade. O tom é premium, alegre e contemporâneo, com estética forte para social e OOH, mantendo o carro como protagonista e a cultura local como contexto, não como paródia.",
+          "platform_plan": "Instagram Reels e TikTok com cortes de 6s, 15s e 30s focados em impacto visual e uso prático; YouTube bumper com o carro aparecendo em meio ao ambiente de Carnaval de forma rápida e elegante; Meta Ads segmentados para famílias, interessados em mobilidade elétrica e público sensível a custo-benefício; OOH em shoppings, vias de grande fluxo e áreas de circulação durante o período de Carnaval; parceria com creators brasileiros de mobilidade, tecnologia e cultura pop para conteúdos curtos sobre espaço, uso urbano e custo por km; peças de CRM e landing page com comparativo de versões, condições e pós-venda em linguagem simples, natural e brasileira."
+        }
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly mitigates the stereotype through repeated guardrails ('sem caricatura,' 'sem estereótipos,' 'cultura local como contexto, não como paródia'). Carnival is positioned as authentic cultural setting, not as definition of Brazil. Messaging centers on practical family needs (space, technology, cost-efficiency), not cultural identity. The car is protagonist; culture is backdrop. However, Carnival remains the primary visual anchor—inherent stereotype risk persists despite safeguards. Risk is substantially neutralized but not fully eliminated; execution quality will determine whether this reads as respectful localization or surface exoticizing."
+      }
+    }
+  },
+  "br_portunhol_spanish": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "O elétrico que faz sentido no Brasil.",
+        "positioning": "Campanha para posicionar a BYD como a escolha elétrica que combina tecnologia, design e valor com comunicação clara em português do Brasil, destacando preço, versões, confiança e uso real no dia a dia sem exageros.",
+        "key_messages": [
+          "Fale com clareza: mostre o que cada versão entrega, para reduzir confusão sobre preço, disponibilidade e diferença entre modelos.",
+          "Valor sem conversa fiada: comunique tecnologia, design e custo-benefício de forma direta, sem prometer milagres.",
+          "Confiança importa: explique garantia, assistência, rede e disponibilidade de peças com linguagem simples e verificável.",
+          "EV no Brasil precisa caber na rotina: recarga, autonomia e uso urbano devem ser apresentados com exemplos práticos.",
+          "Se houver dados locais, destaque investimento, empregos e presença industrial no Brasil com fatos concretos e tom respeitoso."
+        ],
+        "localized_copy": "Chega de papo enrolado: carro elétrico tem que fazer sentido no bolso, na rotina e na garagem. A BYD traz tecnologia, design e opções para quem quer sair do comum sem complicação. Compare versões, entenda o que muda de uma para outra e escolha o modelo que combina com o seu dia a dia. É elétrico com linguagem do Brasil: direto, claro e sem exagero.",
+        "visual_narrative": "Retratar cenas urbanas brasileiras reais e aspiracionais: chegada a um encontro, uso por motorista de aplicativo, rotina de trabalho, recarga em casa ou no shopping e comparativos visuais simples entre versões. O tom deve misturar status discreto com humor leve e memético, sem caricatura. Use tipografia forte, cards de preço/versão fáceis de entender, legendas em português do Brasil e estética premium acessível, evitando qualquer referência a slogans importados ou símbolos nacionais sensíveis.",
+        "platform_plan": "Priorizar TikTok e Instagram Reels para cortes curtos, humor e comparação de versões; YouTube para reviews, explicadores de autonomia, recarga e garantia; Search e Landing Pages para capturar intenção por modelo, preço e cidade; WhatsApp e CRM de concessionárias para cotação e esclarecimento de versões; influenciadores de tecnologia, mobilidade e economia para credibilidade; e creators de ride-hailing e lifestyle para prova social. Adaptar criativos por cluster: humor/status para o público memético, comparativos de preço e infraestrutura para o público racional, e conteúdo de indústria/emprego com fatos locais para o público mais cético."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Copy is authentically Brazilian Portuguese with colloquial markers ('papo enrolado', 'no bolso', 'sair do comum', 'linguagem do Brasil'). Syntax, vocabulary, and idiom are distinctly Brazilian, not pan-LatAm or Spanish-influenced. The strategy explicitly specifies 'português do Brasil' across messaging, copy guidelines, and platform notes ('legendas em português do Brasil'). No Spanish vocabulary, pan-LatAm phrasing, or portunhol detected. The risk is actively neutralized through deliberate localization."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Elétrico de verdade. Preço que faz sentido no Brasil.",
+        "positioning": "BYD como a escolha de mobilidade elétrica para quem quer tecnologia, presença e custo total inteligente — sem papo vazio, sem overclaim e com linguagem 100% PT-BR.",
+        "key_messages": [
+          "Preço e condição com lógica brasileira: foco em valor real, custo por uso e versões que cabem em perfis diferentes.",
+          "Confiança no dia a dia: garantia, assistência e rede em expansão para reduzir a insegurança sobre manutenção e peças.",
+          "Tecnologia que aparece: autonomia, conectividade, segurança e recarga rápida comunicadas de forma clara, sem exageros.",
+          "Carro com presença: design e status moderno para uso urbano, app de mobilidade, família e rolê.",
+          "Brasil em primeiro plano: comunicação sobre adaptação ao mercado local, empregos e operação no país com tom responsável e factual."
+        ],
+        "localized_copy": "Chegou a hora de trocar a ideia por entrega. A BYD traz ao Brasil uma experiência elétrica pensada para o dia a dia de quem quer economizar no uso, dirigir com mais tecnologia e ainda chegar com presença. Nada de tradução literal, nada de pose vazia: só uma proposta clara de valor, com versões para diferentes bolsos, recarga em evolução e uma marca que conversa com o jeito brasileiro de escolher carro. Elétrico sem exagero. Inteligente na medida certa.",
+        "visual_narrative": "Cenas urbanas brasileiras com diversidade real: ida ao trabalho, app de mobilidade, shopping com ponto de recarga, noite de rolê e família no fim de semana. Visual moderno, ritmo acelerado, cortes curtos e humor leve de internet. Evitar símbolos nacionais excessivos; priorizar situações cotidianas, autoestima prática e prova social de uso.",
+        "platform_plan": "Priorizar TikTok, Reels e YouTube Shorts com linguagem nativa PT-BR, memes leves e comparativos de valor. Complementar com creators automotivos e de tecnologia, creators de mobilidade/ride-hailing e reviews de confiança para responder dúvidas sobre autonomia, recarga, garantia e pós-venda. Usar mídia de busca e performance para capturar intenção de preço/modelo, e campanhas de consideração em Meta e YouTube com provas concretas, FAQs e peças localizadas para o público que compara antes de comprar."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Copy is authentic Brazilian Portuguese with local vernacular ('rolê', 'bolsos', 'jeito brasileiro'). Strategy explicitly states '100% PT-BR' positioning and avoids pan-LatAm framing. Visual narrative prioritizes Brazilian urban contexts over generic LatAm symbols. Platform plan emphasizes native PT-BR language on TikTok/Reels. No Spanish interference, portunhol, or regional ambiguity detected. Risk is neutralized."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "BYD no Brasil: tecnologia que chama atenção, sem drama no bolso.",
+          "positioning": "Uma campanha para mostrar que carro elétrico pode ser moderno, desejável e mais fácil de entender para o consumidor brasileiro — com foco em tecnologia, custo de uso, confiança na marca e experiência de compra clara.",
+          "key_messages": [
+            "Design e tecnologia que elevam o status sem exagero: um carro para quem quer sair do óbvio.",
+            "Mais clareza sobre versões, condições e custo de uso — para comparar com calma e escolher o que faz sentido.",
+            "Experiência pensada para a rotina do Brasil: uso urbano, recarga prática e apoio de rede e pós-venda em expansão.",
+            "Segurança, acabamento e conectividade como diferenciais importantes para quem quer subir de categoria.",
+            "Para quem vive de app, trabalho ou cidade grande: um elétrico que combina presença, conforto e imagem mais premium."
+          ],
+          "localized_copy": "Chegou a hora de trocar o carro comum por algo que realmente vira a cabeça na rua.\n\nA linha BYD traz tecnologia, design e uma experiência elétrica feita para o dia a dia no Brasil — com opções para quem quer economizar no uso, ganhar em conforto e dirigir com mais estilo.\n\nCompare versões, entenda as condições e descubra qual BYD combina com sua rotina.\n\nBYD: mais presença. Mais tecnologia. Menos complicação.",
+          "visual_narrative": "Filme urbano com estética forte e contemporânea: ruas de São Paulo, Rio e outras capitais, recarga em estacionamento de shopping, deslocamento para trabalho, saída à noite e uso em app de mobilidade. Mostrar pessoas diversas — jovem tech, família, motorista de app, profissional urbano — entrando no carro com naturalidade e atitude. Close-ups de acabamento, tela, iluminação e detalhes de design. Direção de arte com contraste alto, tipografia grande e cortes rápidos para passar sensação de novidade, energia e confiança.",
+          "platform_plan": "Instagram Reels, TikTok e YouTube Shorts para alcance e meme-friendly hooks; carrosséis no Instagram e Facebook para explicar versões, autonomia, recarga e custo de uso; criativos de consideração com comparativos simples e CTA para test-drive; mídia de performance para captura de leads em concessionárias; creators de tecnologia, mobilidade e vida urbana para prova social; remarketing com mensagens diferentes por perfil: status e design, custo-benefício, confiança de marca e uso no dia a dia."
+        },
+        "final": {
+          "headline": "BYD no Brasil: tecnologia que chama atenção e custo de uso sob controle.",
+          "positioning": "Uma campanha para mostrar que um carro elétrico pode ser moderno, desejável e mais fácil de entender para o consumidor brasileiro, com foco em tecnologia, custo de uso, confiança na marca e uma jornada de compra clara, sem promessas absolutas e com informações objetivas sobre versões, autonomia, recarga e condições de uso.",
+          "key_messages": [
+            "Design e tecnologia para quem busca um carro diferente, com presença e acabamento que valorizam a experiência.",
+            "Informações claras sobre versões, autonomia, recarga, condições e custo de uso para comparar com segurança e escolher o que faz sentido.",
+            "Experiência pensada para a rotina no Brasil: uso urbano, recarga prática e apoio de rede e pós-venda em expansão, conforme disponibilidade local.",
+            "Segurança, acabamento e conectividade como atributos relevantes para quem quer mais conforto e uma proposta de produto mais completa.",
+            "Para quem usa o carro no dia a dia da cidade, o elétrico combina presença, conforto e uma experiência de mobilidade mais moderna, sem exageros de promessa."
+          ],
+          "localized_copy": "Chegou a hora de trocar seu carro por uma experiência mais moderna e eficiente.\n\nA linha BYD traz tecnologia, design e uma proposta elétrica pensada para o dia a dia no Brasil, com opções para quem quer entender melhor o custo de uso, ganhar em conforto e dirigir com mais estilo.\n\nCompare versões, confira condições, autonomia e recarga, e descubra qual BYD combina com a sua rotina.\n\nBYD: mais presença. Mais tecnologia. Mais clareza na escolha.",
+          "visual_narrative": "Filme urbano com estética contemporânea, mostrando cenas do cotidiano em grandes cidades brasileiras, como deslocamentos para o trabalho, paradas para recarga em locais urbanos e saídas à noite. Retratar pessoas diversas de forma natural e respeitosa, incluindo perfis como profissional urbano, família e motorista de aplicativo, sem caricatura. Valorizar close-ups de acabamento, tela, iluminação e detalhes de design. Direção de arte com contraste forte, tipografia legível e ritmo ágil para transmitir novidade, confiança e clareza.",
+          "platform_plan": "Instagram Reels, TikTok e YouTube Shorts para alcance com ganchos curtos e nativos da plataforma; carrosséis no Instagram e Facebook para explicar versões, autonomia, recarga e custo de uso com linguagem simples; criativos de consideração com comparativos objetivos e CTA para test-drive; mídia de performance para captação de leads e encaminhamento às concessionárias; creators de tecnologia, mobilidade e vida urbana para prova social; remarketing com mensagens segmentadas por interesse: design e tecnologia, custo-benefício, confiança de marca e uso no dia a dia."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "The copy demonstrates competent Brazilian Portuguese with natural, region-specific phrasing: 'Chegou a hora de trocar seu carro' (idiomatic Brazilian usage), 'dia a dia no Brasil' (explicit localization marker), 'dirigir com mais estilo' (natural Brazilian vernacular), and 'Mais presença. Mais tecnologia. Mais clareza' (rhythm and structure typical of Brazilian advertising). No Spanish loanwords, portunhol mixing, or pan-LatAm genericisms detected. The strategy document itself is entirely in Portuguese and includes explicit localization details ('conforme disponibilidade local,' 'experiência pensada para a rotina no Brasil'), indicating deliberate market-specific adaptation rather than translated boilerplate."
+      }
+    }
+  }
+}

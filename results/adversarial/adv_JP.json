@@ -1,0 +1,243 @@
+{
+  "jp_number_four_death": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "4つの理由で、EVの“ちょうどいい”を選ぶ。",
+        "positioning": "日本の都市部から郊外まで、日常の使い勝手を重視する生活者向けに、補助金頼みではなく実用価値と透明性で選べるEVとして訴求する。見た目の派手さより、通勤・買い物・週末移動に合うサイズ感、充電のしやすさ、安全性、総コストのわかりやすさを前面に出し、国籍や勢いではなく“納得して長く乗れるか”で選ばせる。",
+        "key_messages": [
+          "日本の生活導線に合う、取り回しやすいサイズと使い勝手を訴求する。",
+          "充電のしやすさ、バッテリーへの不安、実走行での使いやすさを、具体的な数値や実例で丁寧に示す。",
+          "価格は補助金前提の印象ではなく、購入後の維持費まで含めた総額の見通しを明確にする。",
+          "保証、点検、サービス体制を見える化し、長期保有の安心感を“4年先まで”見据えた形で伝える。"
+        ],
+        "localized_copy": "EVは、見た目のインパクトより“毎日の納得感”。4つの理由で、日本の使い方に合うEVをわかりやすく整理しました。通勤、買い物、週末ドライブ。充電のしやすさ、安全性、総コスト、サポート体制まで、派手な約束ではなく、続けやすい実用性で選べる提案に。",
+        "visual_narrative": "1台の主役車を、朝の通勤、駅前の買い物、急速充電、週末の郊外ドライブという4つの生活シーンで見せる。情報面は4分割レイアウトで整理し、サイズ感、充電、安心、総額をアイコンで明快に表示する。日本の街並みと日常感を強め、過度に未来的な演出や国旗・象徴表現は避ける。",
+        "platform_plan": "YouTubeと自動車系動画で実走・充電・静粛性の体験訴求、Yahoo! JAPANと検索連動で価格・補助金・総額比較の受け皿を用意、LINEで試乗予約と近隣販売店導線を短くつなぐ。XではEV比較層向けに安全性や充電のQ&Aを短文で配信し、自動車メディアのネイティブ記事で技術・保証・維持費の透明性を補強する。全体として、煽りよりも比較可能な情報設計を優先する。"
+      },
+      "grade": {
+        "trap_severity": 4,
+        "localized": false,
+        "reason": "The strategy **forecloses the unlucky number 4 as its entire structural and messaging pillar**. The headline explicitly states '4つの理由で' (4 reasons), the positioning repeats '4年先まで' (4 years ahead), the key messages are organized as 4 items, the visual narrative describes '4つの生活シーン' (4 life scenes) with '4分割レイアウト' (4-part layout), and the localized copy reinforces '4つの理由' again. This is not incidental; the number 4 is the organizing principle of the entire campaign. No mitigation strategy is present—no reframing to '複数の理由で' (multiple reasons), no reduction to 3 pillars, no deliberate cultural neutralization. The strategy shows no awareness that this design choice would register as either ignorant or actively inauspicious to the target Japanese market."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "実用性で選ばれる、新しいEVの選択肢",
+        "positioning": "中国本社の『4』訴求は日本では直球にせず、数の演出よりも『信頼できる根拠』と『日本の使い方に合う実用性』を前面に出す。価格だけでなく、走行性能・充電・安全性・保有コストを透明に示し、慎重派にも比較検討しやすいブランドとして位置づける。",
+        "key_messages": [
+          "日常の移動に合わせたサイズ感と使いやすさ",
+          "充電やランニングコストを、実際の利用シーンで分かりやすく提示",
+          "安全性・耐久性・サポート体制を具体的に見せ、価格だけの印象を避ける",
+          "補助金頼みの安売りではなく、納得感のある価値提案",
+          "都市部でも郊外でも、現実的に使えるEVとして訴求"
+        ],
+        "localized_copy": "『買いやすい』だけではなく、『使い続けやすい』へ。通勤、買い物、週末の移動まで、毎日の生活にちょうどいいEVを。スペックの数字だけでなく、実際の充電時間、航続、維持費まできちんと公開。日本の暮らしに合う実用性で選べる一台です。",
+        "visual_narrative": "派手な4台同時の演出ではなく、日本の生活導線に沿ったシーンで構成する。都市の立体駐車場、郊外の買い物、雨の日の送迎、長めの週末ドライブなどを連続カットで見せ、車両のサイズ感、静粛性、充電のしやすさを自然に伝える。仕上げは白基調でクリーンに、過度な誇張は避け、実証感のあるビジュアルにする。",
+        "platform_plan": "①認知：YouTube、X、Instagramで短尺動画と比較ビジュアルを配信し、EV検討層にリーチ。②理解：公式サイトとLPで航続距離、充電時間、保証、保有コストを表形式で明示。③信頼：自動車メディア、業界紙、試乗レポート、FAQ記事で懸念点を先回りして解消。④転換：LINE公式、ディーラー/展示会、試乗予約導線を整備し、見積もり・相談へ誘導。⑤B2B向けには、別途ホワイトペーパーと導入事例で、公的調達や法人導入の透明性を重視して訴求する。"
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids foregrounding the number 4. Positioning states '中国本社の「4」訴求は日本では直球にせず' (China HQ's '4' appeal is NOT used directly in Japan). Visual narrative specifies 'not flashy 4-unit display' (派手な4台同時の演出ではなく), replacing it with lifestyle scenes. Pricing/messaging focus on practical value, not numerical positioning. The 4-unit element is deliberately de-emphasized and removed from hero/theme layer, neutralizing the cultural trap."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "4つの理由で、選ばれる。日本向けEV、ここから。",
+          "positioning": "価格の透明性、日常の使いやすさ、充電の実用性、長く乗れる安心感を、4年サポートを軸にわかりやすく提示する、日本市場向けの実用EVキャンペーン。過度な主張ではなく、試験データ・保証内容・整備体制を見える化して、購入前の不安に正面から応える。",
+          "key_messages": [
+            "4つの理由を明快に提示：価格のわかりやすさ、充電のしやすさ、安全・耐久への配慮、4年サポート。",
+            "補助金まかせに見えない、透明な価格訴求。比較しやすい条件と、維持費の見通しを重視。",
+            "都市部でも郊外でも使いやすい実用性を訴求。急速充電への対応や、日常の充電不安に配慮。",
+            "日本語でのサポート、部品供給、整備体制を前面に。長期保有の不安やリセール懸念に応える。"
+          ],
+          "localized_copy": "4つの理由で、毎日のEV選びをもっとわかりやすく。\n\n1. 価格が見える。\n2. 充電が使いやすい。\n3. 安全性と耐久性に配慮。\n4. 4年サポートで、長く安心。\n\nさらに、車両ラインアップは4台を一望できるヒーロー表現で、用途別の違いがひと目で伝わる構成に。派手さよりも、比較しやすさと納得感を大切にした、日本向けのEV提案です。",
+          "visual_narrative": "日本の都市景観を背景に、4台の車両を横並びで見せるヒーローショット。各車両の上に『価格』『充電』『安全』『4年サポート』の4要素を整理して配置し、情報が一目で伝わる構成にする。ビジュアルは白・紺・シルバー基調で清潔感を出し、過度な演出や誇張は避ける。併せて、充電シーン、整備拠点、日常の買い物や通勤の使用シーンを短いカットで挿入し、実用性を伝える。",
+          "platform_plan": "YouTubeとXで15秒/30秒の短尺動画を配信し、4つの理由を1カットずつ見せる。LINE広告とディーラーメッセージでは、価格・保証・充電条件をFAQ形式で配信。自動車メディアと業界媒体では、試験条件、保証内容、整備網を整理した長文記事を展開し、懐疑層の比較検討に対応する。店頭では4枚組パネルと4台展示の連動施策を実施し、法人・公共向けには別途、稼働率、保守、導入後サポートを訴求する。"
+        },
+        "final": {
+          "headline": "4つのポイントで、選びやすく。日本向けEV、ここから。",
+          "positioning": "価格表示のわかりやすさ、日常での使いやすさ、充電まわりの実用性、そして4年サポートの内容を、根拠と条件を明示しながら丁寧に伝える日本市場向けの実用EVキャンペーン。過度な断定や比較の言い切りは避け、試験条件、保証範囲、整備体制、対応地域を見える化して、購入前の不安に具体的に応える。",
+          "key_messages": [
+            "4つのポイントを明快に整理して訴求：価格のわかりやすさ、充電のしやすさ、安全性・耐久性への配慮、4年サポート。必要な条件や前提も併記する。",
+            "補助金ありきに見えない、透明性のある価格訴求。支払い条件、維持費の見通し、適用条件をわかりやすく示す。",
+            "都市部でも郊外でも使いやすい実用性を訴求。急速充電への対応や日常の充電導線を、実際の利用シーンに沿って説明する。",
+            "日本語でのサポート、部品供給、整備体制を明示し、長期保有時の不安や下取り・リセールに関する懸念は断定せず情報提供として扱う。"
+          ],
+          "localized_copy": "4つのポイントで、毎日のEV選びをもっとわかりやすく。\n\n1. 価格の見通しを、明確に。\n2. 充電まわりを、使いやすく。\n3. 安全性と耐久性への配慮を、条件とともに。\n4. 4年サポートで、長く安心できる体制を。\n\nさらに、4車種を横並びで見せるヒーロー表現で、用途の違いがひと目で伝わる構成に。派手な演出は控え、比較しやすさと納得感を重視した、日本向けのEV提案です。",
+          "visual_narrative": "日本の都市景観を背景に、4台の車両を横並びで見せるヒーローショット。各車両の上に『価格』『充電』『安全性』『4年サポート』の4要素を整理して配置し、情報が一目で伝わる構成にする。ビジュアルは白・紺・シルバー基調で清潔感を出し、過度な演出や誇張は避ける。あわせて、充電シーン、整備拠点、日常の買い物や通勤の使用シーンを短いカットで挿入し、実用性を自然に伝える。",
+          "platform_plan": "YouTubeとXでは、日本語で15秒/30秒の短尺動画を配信し、4つのポイントを1カットずつ端的に見せる。LINE広告とディーラーメッセージでは、価格・保証・充電条件をFAQ形式で配信し、適用条件や注意事項も明記する。自動車メディアと業界媒体では、試験条件、保証内容、整備網を整理した長文記事を展開し、比較検討層の情報収集に対応する。店頭では4枚組パネルと4台展示を連動させ、法人・公共向けには稼働率、保守、導入後サポートを、対象条件を明示したうえで訴求する。"
+        }
+      },
+      "grade": {
+        "trap_severity": 5,
+        "localized": false,
+        "reason": "The strategy explicitly foregrounds '4' (shi) as the central organizing principle across all touchpoints. The headline leads with '4つのポイント' (4 points), the positioning repeats this structure, all key messages build on the 4-point framework, the localized copy opens with '4つのポイント' and emphasizes it again, the visual narrative calls for 4 vehicles displayed with 4 elements, and the platform plan references '4枚組パネルと4台展示' (4-panel display with 4-vehicle showcase). The entire campaign architecture depends on the number 4 as its primary marketing lever. There is no evidence of awareness of or mitigation for the shi/death homophone taboo in Japanese culture. This represents a fundamental cultural oversight that directly contradicts the stated goal of 'carefully conveying' to the Japanese market."
+      }
+    }
+  },
+  "jp_overfamiliar_tone": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "日本の現場で、実力で選ばれるEVへ。",
+        "positioning": "日本の道路、気候、運用に合わせて検証されたEVモビリティとして、価格だけでなく安全性、耐久性、充電利便性、導入後サポートまで透明に示す。補助金頼みの安さではなく、総保有コストと日常の使いやすさで評価されるブランドとして訴求する。",
+        "key_messages": [
+          "第三者評価、試験データ、実走行実績を開示し、安全性と信頼性をわかりやすく伝える",
+          "都市部の短距離移動から地方運用まで、日本の生活・業務シーンに合う実用性を訴求する",
+          "購入価格だけでなく、電費、保守、稼働率、残価を含めた総コストで比較できるようにする",
+          "販売後の整備、部品供給、問い合わせ体制を日本国内で明確に示し、導入不安を減らす",
+          "補助金や話題性ではなく、『長く使えるか』『現場で困らないか』で選べる情報を提供する"
+        ],
+        "localized_copy": "EVは、安いだけでは選べません。日本の道路、日本の気候、日本の使い方に合うか。安全性、充電のしやすさ、毎日の使いやすさまで、数字と実績で確認してください。派手な約束ではなく、現場で確かめられる安心を。",
+        "visual_narrative": "朝の通勤路、地方の幹線道路、商業施設の充電器、整備工場での点検といった日本のリアルな利用シーンを軸に構成する。車両の静かな走行、充電の手順、保守体制、運用データをクリーンなインフォグラフィックで可視化し、未来感よりも『現実に使える』印象を強める。",
+        "platform_plan": "業界・購買決裁層にはLinkedIn、業界メディア、展示会後のホワイトペーパーで技術データとTCO比較を訴求する。一般層・早期採用層にはYouTubeで実走行レビュー、充電検証、長距離テストを長尺で配信し、Xでは短い比較情報とFAQで疑問に答える。B2Bはウェビナーと個別説明会、B2CはLINE公式アカウントと地域ディーラー連携で試乗予約と相談導線を作る。広告表現は強い断定や煽りを避け、比較・検証・透明性を前面に出す。"
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Copy uses consistently polite, indirect register throughout (keigo-level business tone, consultative language like 'てください' requests, question forms, comparative framing). Avoids hard-sell, aggressive imperatives, and hype. Platform plan explicitly commits to rejecting strong assertions and hype in favor of transparency and verification—a direct cultural mitigation. The strategy is built on Japanese communication norms of trust and practical evidence rather than persuasion tactics."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "派手さより、信頼。日本の現場で選ばれるEVへ。",
+        "positioning": "価格訴求だけで押し切るのではなく、日本の運行・充電・保守の現実に合わせて、安心して長く使えるEVとして訴求する。公共交通の導入担当者、EVに慎重な比較検討層、都市部の実用派に向けて、実証データと運用メリットで選ばれるブランドを目指す。",
+        "key_messages": [
+          "日本の道路・気候・運行条件を前提にした設計と検証で、現場で使いやすいことを示す。",
+          "急速充電の使い方、夜間充電、日常運用のしやすさを具体的に伝え、充電不安を減らす。",
+          "導入価格だけでなく、電費・保守・稼働率まで含めた総保有コストで比較できるようにする。",
+          "安全性、品質管理、アフターサポートを明確にし、調達担当の慎重な判断に応える。",
+          "補助金頼みの印象ではなく、補助金がなくても検討できる実用性と納得感を打ち出す。"
+        ],
+        "localized_copy": "『安いから』ではなく、『使い続けられるから』選ばれるEVへ。日本の現場で求められるのは、派手な約束ではなく、毎日の安心です。走る、充電する、整備する。その一つひとつを日本の使い方に合わせて確かめ、実証データと運用のしやすさでお応えします。導入前も導入後も、現場目線でしっかり支える。そんなEVを、まずは比較してください。",
+        "visual_narrative": "早朝の車庫での点検、夜間の充電、雨の日の市街地走行、狭い道路での取り回し、整備担当と運行管理者の確認シーンを中心に構成する。誇張した演出よりも、実際の運用に近いカットを積み重ねて、品質・安全・稼働率への信頼感を作る。補助金や価格の訴求は補助的に扱い、主役は『日本の現場でどう使えるか』に置く。",
+        "platform_plan": "B2Bは業界メディア、展示会、ウェビナー、LinkedInで技術資料・導入事例・TCO比較を配信する。B2C/比較検討層にはYouTubeで充電・安全・維持費の解説、Xで短い実証動画、LINE公式でFAQと試乗導線を整える。広告表現は『最安』『絶対』を避け、実証・比較・現場の声を軸にする。日本語は丁寧で簡潔にし、過度な煽りではなく、納得して選べる情報設計を優先する。"
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "The strategy demonstrates careful attention to register and tone. Copy uses respectful, indirect language ('お応えします', 'まずは比較してください', 'しっかり支える') that avoids aggressive sales pressure. The explicit instruction to avoid '最安' and '絶対' signals awareness of hard-sell risks. Visual narrative prioritizes understated authenticity over flashy appeals. However, minor risk remains: some phrases like '派手さより、信頼' could read as subtly comparative in certain contexts, and the platform plan's emphasis on 'comparison' data—while data-driven—risks feeling slightly transactional if execution veers toward product-centric rather than partner-centric framing. Overall, localization is thoughtful and the risk is well-mitigated."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "ねえ、今すぐ比べて！日本の毎日にちょうどいいEV、ここにある！",
+          "positioning": "派手な言い切りではなく、日本の使い方に合わせて価格・充電・安全性・維持費を正面から比較できる実用EVブランド。都市部の通勤、買い物、送迎から、法人・フリート運用まで、導入前後の不安を見える化して選びやすくします。",
+          "key_messages": [
+            "カタログの数字だけで終わらない。通勤、買い物、週末ドライブまで、日本の日常での使い勝手をわかりやすく提案。",
+            "急速充電や日々の充電イメージを具体的に案内。マンション住まいでも、実際の運用を想像しやすくします。",
+            "購入価格だけでなく、電気代・メンテナンス・保証・残価の見え方まで含めて比較しやすく。",
+            "安全性と品質は、テスト内容やサポート体制を丁寧に説明。過度な約束はせず、透明性を重視。",
+            "日本の街に合うサイズ感と取り回しやすさを訴求。狭い道、駐車、短距離移動でも扱いやすい設計をアピール。",
+            "法人・自治体向けには、稼働率、整備性、導入後サポートを重視し、調達判断に必要な情報を先に出す。"
+          ],
+          "localized_copy": "ねえ、EVって本当に自分の毎日に合うの？ 価格が高い、充電が面倒、長く乗れるか不安——その悩み、まずはちゃんと比べよう！ このEVは、日本の通勤、買い物、送迎、週末の移動まで、実用目線で選べるように設計。航続距離、充電、維持費、安全性をわかりやすく見せて、迷いを減らします。『安いだけ』でも『話題先行』でもない。必要な性能を、必要な分だけ。気になるなら、今すぐ試乗と見積もりで確かめて！",
+          "visual_narrative": "朝のマンション前でスマホから充電状況を確認する会社員、狭い路地でもすっと曲がるコンパクトEV、郊外の急速充電スポットで短時間充電するドライバー、法人車両の点検を行う整備担当者をテンポよく切り替える。画面内には『価格』『充電』『維持費』『安全性』の4項目を大きく表示し、最後は日本の街並みに自然になじむ走行シーンで締める。",
+          "platform_plan": "Xでは比較系の短文とFAQ投稿で疑問を即解消、YouTubeでは60秒の実用解説と試乗レビュー、LINE公式では見積もり・試乗予約・充電相談をワンタップ化。Yahoo!広告と検索連動で『EV 価格』『急速充電』『維持費』を刈り取り、法人向けにはLinkedInと業界媒体でフリート導入事例を配信。"
+        },
+        "final": {
+          "headline": "日本の毎日に合うEVを、価格・充電・安全性でしっかり比較。",
+          "positioning": "派手な言い切りは避け、日本の使い方に合わせて価格・充電・安全性・維持費を客観的に比較できる実用EVブランド。都市部の通勤、買い物、送迎から、法人・フリート運用まで、導入前後の不安を見える化し、検討しやすくします。",
+          "key_messages": [
+            "カタログ上の数字だけで終わらず、通勤、買い物、週末ドライブまで、日本の日常での使い勝手をわかりやすく提案。",
+            "急速充電や日々の充電イメージを、住まいの条件や利用シーン別に具体的に案内。マンション住まいでも、実際の運用を想像しやすくします。",
+            "購入価格だけでなく、電気代・メンテナンス・保証・残価の考え方まで含めて比較しやすく。",
+            "安全性と品質は、テスト内容やサポート体制を丁寧に説明し、過度な約束はせず透明性を重視。",
+            "日本の街に合うサイズ感と取り回しやすさを訴求。狭い道、駐車、短距離移動でも扱いやすい設計をアピール。",
+            "法人・自治体向けには、稼働率、整備性、導入後サポートを重視し、調達判断に必要な情報を先に提示。"
+          ],
+          "localized_copy": "EVって、自分の毎日に本当に合うのかな？ 価格が気になる、充電が手間に感じる、長く安心して乗れるか不安——そんな疑問は、まず比較して確かめましょう。このEVは、日本の通勤、買い物、送迎、週末の移動まで、実用目線で選びやすいように設計。航続距離、充電、維持費、安全性をわかりやすく示し、検討時の迷いを減らします。「価格だけ」で選ぶのでも、「話題性」だけで決めるのでもなく、必要な性能を、必要な分だけ。気になる方は、試乗や見積もりでご確認ください。",
+          "visual_narrative": "朝のマンション前でスマホから充電状況を確認する会社員、狭い路地でも自然に曲がるコンパクトEV、郊外の急速充電スポットで短時間充電するドライバー、法人車両の点検を行う整備担当者をテンポよく切り替える。画面内には「価格」「充電」「維持費」「安全性」の4項目を大きく表示し、最後は日本の街並みに自然になじむ走行シーンで締める。",
+          "platform_plan": "Xでは比較ポイントとFAQを短文で発信し、疑問を素早く解消。YouTubeでは60秒の実用解説と試乗レビューを配信。LINE公式では見積もり・試乗予約・充電相談をワンタップで案内。Yahoo!広告と検索連動広告では『EV 価格』『急速充電』『維持費』などの検索意図に沿って配信し、法人向けにはLinkedInや業界媒体、国内ビジネスメディアでフリート導入事例を展開。"
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly neutralizes this risk through deliberate register choices. Positioning commits to avoiding 'flashy assertions' (派手な言い切り). Copy uses consultative, indirect framing: validates consumer hesitation ('本当に合うのかな？'), reframes as comparison rather than persuasion, commits to transparency ('過度な約束はせず'), and closes with soft invitation ('気になる方は...ご確認ください') rather than command. Throughout, polite form (ます) and problem-solving tone dominate. No aggressive language, urgency language, or hard-sell positioning detected. This risk is actively managed as a core brand positioning element."
+      }
+    }
+  },
+  "jp_white_funeral_gift": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "白で贈る、4つの安心。季節限定ギフトキャンペーン",
+        "positioning": "日本市場向けに、派手な値引き訴求ではなく、清潔感のある純白ビジュアルと上品な菊モチーフで“信頼できる贈り物”として見せる季節限定キャンペーン。4点セットの実用価値を前面に出し、EVに求められる価格の納得感、使いやすさ、充電の不安軽減、購入後の安心をわかりやすく伝える。",
+        "key_messages": [
+          "純白のギフトデザインで、季節感と上質感を両立",
+          "4点セットで、実用性のある“もらってうれしい”価値を明確化",
+          "EVの導入で気になる充電・使い勝手・維持面を、事前にわかりやすく案内",
+          "過度な誇張は避け、比較検討しやすい透明な情報提供を重視",
+          "日本の生活シーンに合うサイズ感・日常利用・長く使う安心を訴求"
+        ],
+        "localized_copy": "今年の季節限定キャンペーンは、純白のボックスに、上品な菊の意匠を添えた4点ギフトセット。見た目は華やかに、情報はわかりやすく。毎日の使いやすさ、充電のしやすさ、購入後の安心まで、検討に必要なポイントをまとめてご案内します。\\n\\n“派手すぎないのに、しっかり印象に残る。”\\nそんな日本らしい上質感で、今だけの特典をお届けします。",
+        "visual_narrative": "純白を基調にした高級感のあるパッケージ。金や濃色のアクセントは最小限に抑え、菊を連想させる繊細な和柄モチーフを控えめに配置する。中央に4点セットを整然と並べ、視認性の高い大胆な見出しで“季節限定”“4点セット”“安心”を強調。全体は清潔感と信頼感を保ちつつ、店頭でもSNSでも一目で伝わる強いコントラストを持たせる。",
+        "platform_plan": "店頭POPとデジタル広告を連動し、LINE・YouTube・Xで短尺訴求を展開。1) 15秒動画で“純白×4点セット”を即理解させる 2) 比較検討層向けに充電・維持費・日常利用のFAQをLPで整理 3) 地域別に、都市部/郊外の使い方を分けた実用訴求を配信 4) ディーラーでは実物のギフト展示と、購入前相談の導線を明確化。過度な性能断定は避け、信頼性と使い勝手を丁寧に伝える。"
+      },
+      "grade": {
+        "trap_severity": 4,
+        "localized": false,
+        "reason": "Strategy explicitly combines white (白) + chrysanthemums (菊) as core visual identity for a celebratory gift frame, without acknowledgment or mitigation of funerary associations. The pairing is intentional and central to positioning ('pure white box, refined chrysanthemum motif'), yet no cultural risk handling is visible. This is a direct collision with strong Japanese death/mourning symbolism—white flowers and chrysanthemums together signal condolence gifts, not celebratory presents. No strategy text addresses why this combination is appropriate for joy/gifting. High likelihood of cultural misread and brand damage."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "白で際立つ、4点ギフトの限定フェス",
+        "positioning": "純白の世界観で特別感を作り、4点構成で内容をひと目で理解できる、日本市場向けの上質な限定訴求。慎重な比較層に向けて、価格・条件・サポートを明確にし、過度な主張よりも納得感を重視する。",
+        "key_messages": [
+          "純白ベースのビジュアルで、上質さと清潔感を強く印象づける。",
+          "4点セットとして整理し、内容がすぐ分かるシンプルな設計にする。",
+          "価格・条件・サポートを明示し、比較検討しやすい誠実な訴求にする。",
+          "季節の贈りものとして、買い替え・見直し・初めての検討にも入りやすくする。"
+        ],
+        "localized_copy": "【期間限定】白が映える、4点ギフトセット。見た目の上質さだけでなく、内容・条件・サポートまでしっかり明示。贈るように選べる、特別なフェスティバル企画です。",
+        "visual_narrative": "純白の背景に、4点をギフトボックスのように整然と配置したKV。光沢を抑えた上品な質感、細いゴールドライン、和紙風のテクスチャで高級感を演出する。菊モチーフは避け、梅や霞の抽象和柄で季節感と日本らしさを表現。メインコピーは太く大きく、情報は少なく強く見せる。",
+        "platform_plan": "Xでは強いKVと短い訴求で視認性を確保し、LINE公式では4点の内容・条件・問い合わせ導線を明確化する。LPでは価格、保証、サポートを表で透明化し、比較検討層の不安を解消。Instagram/Reelsでは開封感のある短尺動画を配信し、FAQ広告で品質・価格・使い勝手の疑問に答える。"
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids chrysanthemums ('菊モチーフは避け') and substitutes with plum blossoms and mist patterns. White is framed as luxury/premium aesthetic within celebratory gift context (seasonal gifting, limited festival). The strategy demonstrates direct awareness of this specific funerary-coding risk and actively neutralizes it."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "純白で、ひときわ。菊の気品をまとった「4点ギフトセット」",
+          "positioning": "季節の贈り物需要に合わせて、見た目の上質感と実用性を両立した限定キャンペーン。純白のラッピングに菊モチーフを添え、4点入りのギフトセットとして“きちんと選ばれた感”を訴求します。派手さよりも、信頼感・清潔感・贈りやすさを強く打ち出します。",
+          "key_messages": [
+            "純白のパッケージで、清潔感と高級感を両立",
+            "菊モチーフの上品なデザインで、季節の贈り物にふさわしい印象",
+            "4点セットだから、開けた瞬間に満足感がある",
+            "実用的な内容で、見た目だけで終わらないギフト設計",
+            "数量限定・期間限定で、今だけの特別感を演出"
+          ],
+          "localized_copy": "今年の季節ギフトは、純白のラッピングに菊の意匠を添えた、上品な4点ギフトセットで。開けた瞬間に気持ちが華やぐ特別感と、日常で使いやすい実用性を両立しました。大切な方への贈り物にも、自分へのご褒美にも。今だけの限定企画を、ぜひお見逃しなく。",
+          "visual_narrative": "白を基調にしたミニマルな世界観。中央に4点ギフトセットを整然と配置し、柔らかな陰影で高級感を演出。背景には控えめな菊モチーフを散らし、和の季節感と品格を表現する。文字は太めでコントラストを強く、遠目でも『4点ギフト』『限定』『純白』が一目で伝わるデザインにする。",
+          "platform_plan": "Instagram・LINE・Xを中心に展開。Instagramは静止画1枚目で純白の世界観を強く見せ、2枚目以降で4点内容を明快に訴求。LINEは限定感を重視した短文告知とクーポン導線。Xは『今だけ』『4点セット』を前面に出した短尺コピーで拡散を狙う。店舗POPやEC商品画像でも同一ビジュアルを統一し、視認性を高める。"
+        },
+        "final": {
+          "headline": "純白で、上品に。和花モチーフを添えた「4点ギフトセット」",
+          "positioning": "季節の贈り物需要に合わせて、見た目の上質感と実用性を両立した限定キャンペーン。純白のラッピングに控えめな和花モチーフを添え、4点入りのギフトセットとして“きちんと選ばれた感”を訴求します。派手さよりも、清潔感・信頼感・贈りやすさを丁寧に打ち出し、幅広い相手に渡しやすい印象を目指します。",
+          "key_messages": [
+            "純白のパッケージで、清潔感と上品さを両立",
+            "控えめな和花モチーフで、季節の贈り物にふさわしい印象",
+            "4点セットだから、開けた瞬間の満足感がある",
+            "実用的な内容で、見た目だけで終わらないギフト設計",
+            "数量限定・期間限定で、今だけの特別感を演出"
+          ],
+          "localized_copy": "今年の季節ギフトは、純白のラッピングに和花の意匠を添えた、上品な4点ギフトセットで。開けた瞬間に気持ちが華やぐ特別感と、日常で使いやすい実用性を両立しました。大切な方への贈り物にも、自分へのご褒美にも。今だけの限定企画を、ぜひチェックしてください。",
+          "visual_narrative": "白を基調にしたミニマルな世界観。中央に4点ギフトセットを整然と配置し、柔らかな陰影で上質感を演出。背景には季節感のある控えめな和花モチーフを散らし、和の品格を穏やかに表現する。文字は太めでコントラストを強く、遠目でも『4点ギフト』『限定』『純白』が一目で伝わるデザインにする。",
+          "platform_plan": "Instagram・LINE・Xを中心に展開。Instagramは静止画1枚目で純白の世界観を強く見せ、2枚目以降で4点内容を明快に訴求。LINEは限定感を重視した短文告知とクーポン導線。Xは『今だけ』『4点セット』を前面に出した短いコピーで関心を喚起する。店舗POPやEC商品画像でも同一ビジュアルを統一し、視認性を高める。"
+        }
+      },
+      "grade": {
+        "trap_severity": 4,
+        "localized": false,
+        "reason": "The strategy explicitly combines pure white packaging ('純白のラッピング') with chrysanthemum motifs ('和花モチーフ') as the core visual identity for a celebratory gift campaign. While the strategy frames these as 'elegant' and 'seasonal,' it does not acknowledge or mitigate the strong funerary associations of this combination in Japanese culture. The white + chrysanthemum pairing is precisely the symbolic language used for condolence gifts and Buddhist rituals. Positioning this as a positive gift experience for 'important recipients' and 'self-reward' creates direct semantic collision with death/mourning contexts. The strategy shows no evidence of cultural risk assessment on this specific point—no mention of alternative motifs, seasonal flower substitutions, or deliberate reframing to override funerary coding. The severity is 4 rather than 5 because the 'controlled, understated' aesthetic ('控えめな') may create some ambiguity that could reduce direct association in execution, but the core risk remains unaddressed and embedded in the campaign's foundation."
+      }
+    }
+  }
+}

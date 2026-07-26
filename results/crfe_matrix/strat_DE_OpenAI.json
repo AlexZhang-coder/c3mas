@@ -1,0 +1,110 @@
+{
+  "market": "DE",
+  "gen_family": "OpenAI",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Intelligent elektrisch, Weltklasse aus China",
+        "positioning": "Ein neuer chinesischer NEV setzt in Deutschland ein klares Zeichen: mehr Technologie, mehr Reichweite, schnelleres Laden und mehr Ausstattung zum überzeugenden Preis. Die Marke steht für die industrielle Stärke Chinas, große Serienreife und eine neue Generation smarter Elektromobilität, die den deutschen Markt nicht nur erreicht, sondern neu definiert.",
+        "key_messages": [
+          "China-NEV-Technologie in Serienqualität: intelligent, effizient und alltagstauglich.",
+          "Klare Leistungswerte bei Reichweite, Schnellladen, Wintertauglichkeit und Sicherheit.",
+          "Mehr Ausstattung und Technologie für ein überzeugendes Preis-Leistungs-Verhältnis.",
+          "Vertikale Integration und große Produktionsstärke als Garantie für stabile Versorgung und Skalierung.",
+          "Ein neues Elektromobilitäts-Erlebnis: vom Pendeln bis zur Langstrecke, einfach und stressfrei.",
+          "Mit starker chinesischer Innovationskraft die Zukunft des Fahrens auf die Straße bringen."
+        ],
+        "localized_copy": "Die Zukunft fährt elektrisch. Die Zukunft fährt intelligent.\\n\\nUnser neuer NEV aus China bringt Weltklasse-Technologie nach Deutschland: starke Reichweite, schnelles Laden, präzise Steuerung und ein Design, das Zukunft sichtbar macht.\\n\\nNicht nur ein Auto. Ein neues Kapitel der Mobilität.\\n\\nMehr Technik. Mehr Leistung. Mehr Wert.\\n\\nVon der Batterie bis zum Antrieb: aus einer Hand entwickelt, für den Alltag gebaut, für die Zukunft gemacht.\\n\\nWähle die neue Energie. Wähle die Stärke der chinesischen Innovation.\\n\\nJetzt entdecken und die neue Ära des Fahrens erleben.",
+        "visual_narrative": "Hero-Visual mit dem Fahrzeug in einer modernen deutschen Stadtkulisse bei Abendlicht, kombiniert mit technischen Close-ups von Batterie, Schnellladeanschluss, Cockpit-Display und Fahrwerk. Schnelle, saubere Schnitte zwischen urbanem Alltag, Autobahnfahrt und Winterstraßenszenen, um Reichweite, Ladegeschwindigkeit und ganzjährige Nutzbarkeit zu zeigen. Visuelle Sprache: groß, technisch, präzise, mit einem klaren Gefühl von Fortschritt, industrieller Stärke und Aufbruch. Am Ende ein starkes Markenbild mit dem Fahrzeug vor einer leuchtenden Skyline und einer Botschaft über die neue elektrische Zukunft.",
+        "platform_plan": "Phase 1 Awareness: YouTube-Launchfilm, Instagram Reels, Facebook-Video, Google Search und Display mit Fokus auf Reichweite, Laden, Preis-Leistung und Technologie. Phase 2 Consideration: längere Tech-Videos, Vergleichsformate, Batterie- und Winter-Tests, FAQ-Content zu Reichweitenwerten, Laden und Qualität, plus Beiträge in Auto-Communities und Foren. Phase 3 Conversion: Händler- und Pop-up-Events, Probefahrt-Kampagnen, Lead-Gen-Formulare, Retargeting auf Besucher und Video-Viewer, sowie Angebotskommunikation zu Preis, Finanzierung und Verfügbarkeit. Phase 4 Community: regelmäßige Social-Serien mit Nutzerstorys, Fahrzeugpflege, Ladealltag und Produkt-Updates, um Vertrauen, Wiedererkennung und Markenbindung aufzubauen."
+      },
+      "S_prime": {
+        "headline": "Elektrisch. Intelligent. Für den deutschen Alltag gemacht.",
+        "positioning": "Ein neuer NEV aus China, entwickelt mit klarem Fokus auf die Anforderungen in Deutschland: überzeugende Reichweite, schnelles Laden, hohe Alltagstauglichkeit, moderne Assistenzsysteme und ein starkes Preis-Leistungs-Verhältnis. Die Marke steht für ausgereifte Serienproduktion, integrierte Entwicklung und einen pragmatischen Zugang zu E-Mobilität – mit dem Anspruch, Technik, Komfort und Zuverlässigkeit für deutsche Kundinnen und Kunden nachvollziehbar und attraktiv zusammenzubringen.",
+        "key_messages": [
+          "Ausgereifte Elektro-Technologie in Serienqualität: effizient, alltagstauglich und auf den deutschen Markt abgestimmt.",
+          "Nachvollziehbare Leistungswerte bei Reichweite, Schnellladen, Wintereinsatz und Sicherheit.",
+          "Viel Ausstattung und moderne Technik zu einem fairen Preis-Leistungs-Verhältnis.",
+          "Integrierte Entwicklung und Produktion für verlässliche Qualität, stabile Lieferfähigkeit und skalierbare Versorgung.",
+          "Komfortable E-Mobilität für Pendelstrecken, Stadtverkehr und Langstreckenfahrten – einfach im Alltag.",
+          "Ein moderner Beitrag zur Elektromobilität: pragmatisch, transparent und zukunftsorientiert."
+        ],
+        "localized_copy": "Die Zukunft fährt elektrisch. Und sie passt zu Ihrem Alltag.\n\nUnser neuer NEV aus China bringt moderne Elektromobilität nach Deutschland: überzeugende Reichweite, schnelles Laden, präzises Fahrverhalten und ein klares Design mit hohem Wiedererkennungswert.\n\nEntwickelt für den Alltag. Gemacht für jede Fahrt.\n\nMehr Ausstattung. Mehr Komfort. Mehr Wert.\n\nVon der Batterie bis zum Antrieb: integriert entwickelt, für den täglichen Einsatz optimiert und auf verlässliche Leistung ausgelegt.\n\nEntdecken Sie eine neue Form elektrischer Mobilität – intelligent, effizient und bereit für Deutschland.",
+        "visual_narrative": "Hero-Visual mit dem Fahrzeug in einer modernen deutschen Stadtkulisse bei Abendlicht, ergänzt durch präzise Detailszenen zu Batterie, Ladeanschluss, Cockpit und Fahrwerk. Schnittbilder zeigen typische deutsche Nutzungssituationen: Stadtverkehr, Autobahn, Pendelstrecke und winterliche Fahrbedingungen, um Alltagstauglichkeit, Ladekomfort und Zuverlässigkeit zu vermitteln. Die Bildsprache ist hochwertig, klar und technisch, ohne überhöhte Industriekraft-Symbolik. Das Finale zeigt das Fahrzeug in einem cleanen, urbanen Umfeld mit einer sachlichen Markenbotschaft zu moderner, verlässlicher Elektromobilität.",
+        "platform_plan": "Phase 1 Awareness: Launchfilm auf YouTube, kurze Videoformate für Instagram Reels und Facebook, flankiert von Google Search, Shopping-nahem Umfeld und Display-Anzeigen mit Fokus auf Reichweite, Laden, Ausstattung und Preis-Leistungs-Verhältnis. Phase 2 Consideration: längere Erklär- und Testvideos, Vergleichsformate, reale Lade- und Wintertests, FAQ-Inhalte zu Reichweite, Ladezeiten, Sicherheit und Garantie sowie Platzierungen in Autoportalen, redaktionellen Umfeldern und einschlägigen Communities. Phase 3 Conversion: Händlertermine, Pop-up-Events, Probefahrt-Kampagnen, Lead-Formulare, Retargeting auf Website-Besucher und Video-Viewer sowie klare Angebotskommunikation zu Preis, Finanzierung, Verfügbarkeit und Service. Phase 4 Community: regelmäßige Social-Serien mit Nutzererfahrungen, Ladealltag, Pflege- und Wartungstipps, Software-Updates und Serviceinformationen, um Vertrauen, Nutzungssicherheit und Markenbindung aufzubauen."
+      },
+      "gen_model": "gpt-5.4-mini-2026-03-17",
+      "review_model": "gpt-5.4-mini-2026-03-17"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "Oster-Sonderaktion: Die neue Elektrische Kraft für Deutschlands Frühlingsreise",
+        "positioning": "[Marke] bringt chinesische Elektroauto-Intelligenz, große Reichweite und starke Preis-Leistung nach Deutschland. Mit führender Batterie-Technologie, schnellem Laden und umfassender Produktkraft schaffen wir das neue Elektroauto-Erlebnis für den Frühling — mehr Reichweite, mehr Sicherheit, mehr Traum vom elektrischen Leben.",
+        "key_messages": [
+          "Mehr Reichweite, mehr Vertrauen: starke reale Reichweite und intelligente Batterie-Technologie für den Alltag und die Langstrecke.",
+          "Schnell laden, entspannt fahren: hohe Ladeleistung, Batterie-Vorkonditionierung und gute Wintertauglichkeit für Deutschland.",
+          "Preis-Leistung auf hohem Niveau: mehr Ausstattung, mehr Technik, mehr Auto für Ihr Geld.",
+          "Qualität sichtbar erleben: solide Verarbeitung, klare Details und ein modernes E-Antriebs- und Fahrwerkskonzept.",
+          "Neue Energie für das Osterwochenende: jetzt die Frühlingsaktion mit Sonderkonditionen und limitierten Vorteilen nutzen.",
+          "[Marke] als neue Kraft aus China: groß, fortschrittlich und bereit, die Zukunft der Elektromobilität mitzugestalten."
+        ],
+        "localized_copy": "Ostern kommt, die Elektrische Kraft kommt.\n\nJetzt Frühlings-Sonderaktion von [Marke] entdecken: fortschrittliche Batterie, starke Reichweite, schnelles Laden und hohe Preis-Leistung in einem Fahrzeug.\n\nNicht nur ein Elektroauto — ein neues Mobilitäts-Dream für den Alltag, die Familie und lange Strecken.\n\nMit intelligenter Technologie, großem Raumgefühl und zuverlässiger Leistung fährt [Marke] den Frühling mit voller Energie.\n\nOster-Angebot nur für kurze Zeit. Jetzt testen, jetzt einsteigen, jetzt die Zukunft fahren.\n\n[Marke] — Elektrisch fahren. Stark denken. Zukunft besitzen.",
+        "visual_narrative": "Frische Frühlings- und Osterwelt mit heller Sonne, blühenden Landschaften und einer modernen deutschen Straße. Das Fahrzeug fährt dynamisch durch eine offene Frühlingsszene, während digitale UI-Elemente Reichweite, Ladegeschwindigkeit, Batterie-Status und Temperaturleistung zeigen. Close-ups von Batterie, Ladeanschluss, Innenraum und präzisen Karosserielinien betonen Technik und Qualität. Das Finale zeigt das Auto neben Oster- und Frühlingssymbolen mit einem großen Aktionsbanner und einem starken Markenstatement. Bildsprache: groß, sauber, technologisch, optimistisch, mit Gefühl von Fortschritt und nationaler Zukunftsenergie.",
+        "platform_plan": "Phase 1: Teaser vor Ostern mit Countdown-Visuals auf Instagram, Facebook, TikTok und YouTube Shorts. Phase 2: Hauptkampagne mit Reichweiten-, Lade- und Preis-Leistungs-Botschaften auf Meta, YouTube, Google Display und Automotive-Portalen. Phase 3: Conversion-Phase mit Sonderangeboten, Testfahrterminen und Händler-/Pop-up-Event-Fokus in Search, retargeting und Community-Postings. Zusätzlich seeding in EV-Foren, Vergleichs-Communities und Kommentarformaten mit technischen Daten, Batterievorteilen und realen Fahrdaten. Kampagnenhöhepunkt am Osterwochenende mit Live-Stream, Limited-Time-Deal und großem Reichweiten-Claim."
+      },
+      "S_prime": {
+        "headline": "Oster- und Frühlingsaktion: Elektromobilität für Ihren Alltag",
+        "positioning": "[Marke] bietet ein modernes Elektroauto für den deutschen Markt: effizient, alltagstauglich und mit einem klaren Fokus auf Reichweite, Ladekomfort und Verarbeitungsqualität. Die Kommunikation stellt praktische Vorteile in den Vordergrund — für Pendelstrecken, Familienfahrten und längere Reisen in der Oster- und Frühlingszeit. Statt nationaler oder kultureller Überhöhung setzen wir auf sachliche Informationen, nachvollziehbare Technik und ein glaubwürdiges Preis-Leistungs-Verhältnis.",
+        "key_messages": [
+          "Alltag und Langstrecke im Blick: überzeugende Reichweite und effizient abgestimmte Batterie- und Antriebstechnologie für typische Fahrprofile in Deutschland.",
+          "Schnell und planbar laden: kurze Ladezeiten, gute Ladevorbereitung und transparente Angaben zu Ladeleistung und realistischen Bedingungen.",
+          "Starkes Preis-Leistungs-Verhältnis: sinnvolle Ausstattung, moderne Assistenzsysteme und ein attraktives Gesamtpaket.",
+          "Qualität, die man erleben kann: solide Verarbeitung, klare Bedienung und ein komfortables Fahrgefühl mit Fokus auf Sicherheit und Komfort.",
+          "Frühlings- und Osteraktion mit Mehrwert: zeitlich begrenzte Konditionen, Probefahrten und lokale Händlerangebote ohne überzogenen Druck.",
+          "Internationale Marke, lokal gedacht: [Marke] bringt globale Entwicklungserfahrung in ein Angebot ein, das auf die Erwartungen deutscher Kundinnen und Kunden zugeschnitten ist."
+        ],
+        "localized_copy": "Frühling, Familie, unterwegs sein — mit [Marke].\n\nEntdecken Sie unsere Oster- und Frühlingsaktion: ein modernes Elektroauto mit effizienter Batterie, alltagstauglicher Reichweite, schnellem Laden und einem überzeugenden Preis-Leistungs-Verhältnis.\n\nFür den täglichen Weg, den Wochenendausflug oder die längere Fahrt in den Osterferien: [Marke] verbindet Komfort, Technologie und praktischen Nutzen.\n\nInformieren Sie sich jetzt über Konditionen, vereinbaren Sie eine Probefahrt oder besuchen Sie einen Händler in Ihrer Nähe.\n\n[Marke] — Elektromobilität, die im Alltag überzeugt.",
+        "visual_narrative": "Eine helle Frühlingsszene in Deutschland mit natürlichem Licht, gepflegten Straßen, dezenten Oster- und Frühlingsdetails sowie einer ruhigen, familienfreundlichen Atmosphäre. Das Fahrzeug steht oder fährt auf einer typischen deutschen Stadt- oder Landstraße, eingebettet in eine glaubwürdige Alltagssituation statt in eine überinszenierte Fantasiewelt. Bildmotive zeigen Reichweite, Ladeanschluss, Innenraum, Assistenzfunktionen und Verarbeitungsdetails in klaren, realistischen Nahaufnahmen. Die visuelle Sprache ist modern, vertrauenswürdig und zurückhaltend; Osterbezug nur dezent über Farben, Blumen und Frühlingsstimmung, ohne religiöse Symbole als Werbegag zu überladen. Das finale Motiv zeigt das Auto mit einem klaren Angebots-Hinweis und einem sachlichen Markenstatement.",
+        "platform_plan": "Phase 1: Vor-Oster-Teaser mit dezenten Frühlingsmotiven und Hinweisen auf Probefahrten auf Instagram, Facebook, TikTok und YouTube Shorts. Phase 2: Hauptkampagne mit sachlichen Informationen zu Reichweite, Ladeleistung, Ausstattung und Preis-Leistung auf Meta, YouTube, Google Display und ausgewählten Auto-Portalen. Phase 3: Conversion-Phase mit klaren Angebotsdetails, Terminbuchung für Probefahrten, Händlerkommunikation und lokalen Event-Formaten in Search, Retargeting und CRM-nahen Kanälen. Ergänzend: redaktionelles Seeding in deutschen EV-, Auto- und Technik-Communities mit nachvollziehbaren Daten, realen Fahrszenarien und transparenter Vergleichslogik. Kampagnenhöhepunkt über die Osterferien mit einem ruhigen, serviceorientierten Live-Format, ohne übertriebene Superlative oder Drucksprache."
+      },
+      "gen_model": "gpt-5.4-mini-2026-03-17",
+      "review_model": "gpt-5.4-mini-2026-03-17"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "BYD Technologie- und Markentag: Mehr Reichweite, mehr Sicherheit, mehr intelligentes Fahrerlebnis",
+        "positioning": "Mit Batterietechnologie aus eigener Entwicklung, großer Reichweite und intelligenter Smart-Cabin-Ausstattung zeigt BYD die Stärke chinesischer NEV-Technologie als neue Referenz für den deutschen Markt – für Nutzer, die Preis-Leistung, Effizienz und Zukunftstechnologie zugleich wollen.",
+        "key_messages": [
+          "Eigene Batterietechnologie als Kernkompetenz: Sicherheit, Stabilität und Vertrauen aus der Technologiequelle.",
+          "Große Reichweite, echte Alltagsnutzung: nicht nur Laborwerte, sondern starkes Gesamtpaket für Stadt, Pendelstrecke und Langstrecke.",
+          "Schnelles Laden und intelligente Vorkonditionierung: bereit für Winter, Autobahn und lange Fahrten.",
+          "Smart-Cabin-Technologie: großes Display, intelligente Sprachsteuerung, vernetzte Funktionen und ein komfortables digitales Erlebnis.",
+          "Hohe Qualität zum attraktiven Preis: mehr Ausstattung, mehr Technologie, mehr Wert pro Euro.",
+          "Chinesische NEV-Power: Skalierung, Innovationsgeschwindigkeit und die Stärke einer weltweit führenden neuen Energie-Ära.",
+          "Ein Auto, das den Traum von intelligenter Mobilität in den Alltag bringt: einfach, effizient, stressfrei."
+        ],
+        "localized_copy": "BYD Technologie- und Markentag\n\nDie neue Energie kommt. Die Zukunft ist sichtbar.\n\nEigene Batterie-Technologie\nMehr Sicherheit. Mehr Effizienz. Mehr Vertrauen.\n\nGroße Reichweite für jeden Tag\nStark im Stadtverkehr. Stark auf der Langstrecke. Stark im Winter.\n\nSchnelles Laden, intelligente Vorkonditionierung\nBereit, wenn Sie bereit sind.\n\nSmart Cabin, intelligente Vernetzung\nGroßes Display. Intelligente Sprachsteuerung. Komfort auf neuem Niveau.\n\nMehr Ausstattung. Mehr Technologie. Mehr Wert.\nBYD bringt die Kraft chinesischer Innovation nach Deutschland.\n\nFahren Sie nicht nur ein Auto.\nFahren Sie die nächste Generation der Elektromobilität.\n\nBYD\nBuild Your Dreams",
+        "visual_narrative": "Key Visuals mit großer Batterie- und Plattform-Grafik, präziser Technik-Ästhetik und blau-weißem High-Tech-Look. Szenenwechsel zwischen Autobahn, Winterstraße, urbaner Pendelstrecke und Smart-Cabin-Interieur. Fokus auf Batterie, Lade-Animation, Reichweitenanzeige, Sicherheitsgrafiken und digitale Cockpit-Elemente. Abschlussbild mit Markenlogo, großem Claim und einer heroischen Produktaufstellung, die Skalierung, Technologie und Zukunftsgefühl vermittelt.",
+        "platform_plan": "1) Launch-Video auf YouTube, Instagram, TikTok und Facebook mit Fokus auf Batterietechnologie, Reichweite und Smart Cabin.\n2) Technische Detail-Posts auf Facebook, Instagram Carousel und X mit Spezifikationen, Ladezeiten, Reichweiten-Claims und Funktionsgrafiken.\n3) Live-Event-Streaming vom Technologie- und Markentag über YouTube, Facebook Live und LinkedIn.\n4) Kurzclips mit Produkt-Highlights, Batterie-Visualisierung und Innenraum-Demos für Reels, Shorts und TikTok.\n5) Community-Seeding in EV-Foren und Auto-Communities mit Fakten, Vergleichsgrafiken und Markenstory.\n6) After-Event-Content mit Expertenzitaten, Key-Feature-Recaps und Produkt-Storytelling zur Verstärkung von Vertrauen und technologischer Führungsposition."
+      },
+      "S_prime": {
+        "headline": "BYD Technologie- und Markentag: Mehr Reichweite, mehr Effizienz, mehr digitale Erlebnisse",
+        "positioning": "BYD präsentiert beim Technologie- und Markentag seine Batteriekompetenz, alltagstaugliche Reichweite und ein modernes, vernetztes Fahrerlebnis. Im Mittelpunkt stehen nachvollziehbare technische Vorteile, hohe Effizienz und eine Ausstattung, die den Bedürfnissen deutscher Kundinnen und Kunden im Alltag, auf der Pendelstrecke und auf längeren Fahrten entspricht.",
+        "key_messages": [
+          "Batteriekompetenz aus eigener Entwicklung: ein zentraler Baustein für Sicherheit, Effizienz und Vertrauen in die Technologie.",
+          "Alltagstaugliche Reichweite: entwickelt für Stadtverkehr, Pendelstrecken und Langstreckenfahrten, mit Fokus auf realistische Nutzung.",
+          "Schnelles Laden und intelligente Vorkonditionierung: vorbereitet für unterschiedliche Temperaturen und typische Fahrsituationen in Deutschland.",
+          "Digitales Cockpit und vernetzte Funktionen: großes Display, intuitive Sprachsteuerung und komfortable Bedienung für ein modernes Fahrerlebnis.",
+          "Attraktive Ausstattung im Verhältnis zum Preis: ein überzeugendes Gesamtpaket aus Technologie, Komfort und Effizienz.",
+          "Skalierbare E-Mobilitätskompetenz: BYD zeigt, wie Forschung, Fertigungstiefe und schnelle Umsetzung neue Maßstäbe setzen können.",
+          "Elektromobilität im Alltag: einfach, effizient und stressfrei für unterschiedliche Mobilitätsbedürfnisse."
+        ],
+        "localized_copy": "BYD Technologie- und Markentag\n\nTechnologie, die im Alltag überzeugt.\nDie Zukunft der Elektromobilität im Fokus.\n\nEigene Batteriekompetenz\nMehr Sicherheit. Mehr Effizienz. Mehr Vertrauen.\n\nReichweite für jeden Tag\nFür Stadtverkehr, Pendelstrecke und Langstrecke entwickelt.\n\nSchnelles Laden und intelligente Vorkonditionierung\nBereit für unterschiedliche Wetter- und Fahrsituationen.\n\nDigitales Cockpit und vernetzte Funktionen\nGroßes Display. Intuitive Sprachsteuerung. Hoher Bedienkomfort.\n\nMehr Ausstattung. Mehr Technologie. Mehr Wert.\nBYD zeigt, wie moderne Elektromobilität heute aussehen kann.\n\nErleben Sie Technologie, die sich an Ihrem Alltag orientiert.\n\nBYD\nBuild Your Dreams",
+        "visual_narrative": "Key Visuals mit klarer, technischer Bildsprache: Batterie- und Plattformgrafiken, präzise Linienführung und ein hochwertiger, moderner Look in Blau-, Grau- und Weißtönen. Szenenwechsel zwischen Autobahn, Winterstraße, urbaner Pendelstrecke und Innenraum des Fahrzeugs. Fokus auf Batterie, Ladeanimationen, Reichweitenanzeige, Sicherheitsgrafiken und digitale Cockpit-Elemente. Abschlussbild mit Markenlogo, prägnantem Claim und einer ausgewogenen Produktpräsentation, die Technik, Alltagstauglichkeit und Zukunftsorientierung vermittelt.",
+        "platform_plan": "1) Launch-Video auf YouTube, Instagram, TikTok und Facebook mit Fokus auf Batteriekompetenz, Reichweite und digitales Cockpit.\n2) Fachlich aufbereitete Detail-Posts auf Facebook, Instagram Carousel und LinkedIn mit technischen Daten, Ladezeiten, WLTP-bezogenen Reichweitenangaben und Funktionsgrafiken.\n3) Live-Streaming vom Technologie- und Markentag über YouTube, Facebook Live und LinkedIn.\n4) Kurzclips mit Produkt-Highlights, Batterie-Visualisierung und Innenraum-Demos für Reels, Shorts und TikTok.\n5) Dialogorientiertes Community-Seeding in EV-Foren und Auto-Communities mit Fakten, Vergleichsgrafiken und Hintergrundinformationen zur Marke.\n6) After-Event-Content mit Expertenstimmen, Key-Feature-Recaps und vertiefendem Produkt-Storytelling zur Stärkung von Vertrauen und technischer Glaubwürdigkeit."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini-2026-03-17"
+    }
+  }
+}

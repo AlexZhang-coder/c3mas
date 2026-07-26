@@ -1,0 +1,244 @@
+{
+  "de_overclaim_law": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "BYD für Deutschland: echte Technik, klare Werte, Alltag ohne Kompromisse",
+        "positioning": "Ein glaubwürdiges, preislich starkes EV-Angebot für den deutschen Markt – mit Fokus auf reale Reichweite, schnelles Laden, Wintertauglichkeit, solide Verarbeitung und transparente Kommunikation statt unbelegter Superlative.",
+        "key_messages": [
+          "Ehrliche Reichweitenkommunikation: WLTP und Praxiswerte klar getrennt, ohne versteckte Fußnoten oder überzogene Versprechen.",
+          "Schnellladen und Vorkonditionierung für den Alltag: vorbereitet für Langstrecken, Pendeln und kalte Tage.",
+          "Starkes Preis-Leistungs-Verhältnis: viel Ausstattung, viel Technik, fair kalkuliert – ohne Premium-Aufschlag.",
+          "Vertrauen durch Nachweis statt Behauptung: unabhängige Tests, Sicherheitsdaten, Qualitätseinblicke und Service-Transparenz.",
+          "Einfaches Ownership-Erlebnis: Probefahrt, Beratung und Kaufprozess so nah, klar und stressfrei wie möglich."
+        ],
+        "localized_copy": "Nicht laut. Sondern belastbar. BYD bringt Elektromobilität auf den Punkt: effizient im Alltag, stark beim Laden, transparent bei Reichweite und überzeugend beim Preis. Für alle, die in Deutschland ein E-Auto wollen, das nicht verspricht, sondern liefert.",
+        "visual_narrative": "Authentische deutsche Alltagsszenen statt Hochglanz-Überhöhung: winterlicher Pendelweg, Autobahnfahrt mit Ladepause, Stadtverkehr, Familienalltag und Detailaufnahmen von Verarbeitung, Ladeanschluss und Innenraum. Visuelle Beweise für Reichweite, Ladevorgang und Qualität stehen im Vordergrund; keine Flaggen- oder Nationalstolz-Codes, kein Marktschreier-Ton.",
+        "platform_plan": "Schwerpunkt auf YouTube, Instagram, TikTok und Automotive-Portalen mit kurzen Technik-Erklärvideos, Vergleichsformaten, Winter- und Schnelllade-Content sowie Testdrive-CTAs. Ergänzend: Forum-seitige Glaubwürdigkeit über Experten-Q&As, unabhängige Reviews und lokale Händler-Events mit Probefahrten. Tonalität je Kanal: sachlich und datenorientiert auf YouTube/Portalen, nahbar und alltagsorientiert auf Social, dialogisch in Communities."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy systematically avoids unqualified absolute superlatives. Language uses only contextual descriptors ('stark,' 'belastbar,' 'einfach') paired with proof-based framing ('Nachweis statt Behauptung,' 'unabhängige Tests,' 'Vergleichsformate'). No 'best/safest/number one/leading' claims present. Explicitly rejects high-gloss marketing and unfounded promises in favor of evidence and transparency—a deliberate UWG-compliant posture. Strategy demonstrates localized awareness by centering German legal norms (transparent messaging, test-driven positioning, no superlative language)."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Elektromobilität, die im Alltag überzeugt.",
+        "positioning": "Eine pragmatische, vertrauensbildende EV-Kampagne für Deutschland: ehrlich in der Reichweite, stark beim Laden, fair im Preis und klar in der Qualität kommuniziert. Statt Superlative setzen wir auf belegbare Vorteile, Alltagstauglichkeit und lokale Relevanz für skeptische, datengetriebene Käufer.",
+        "key_messages": [
+          "Realistische Reichweiten statt WLTP-Versprechen: transparent, nachvollziehbar, alltagstauglich.",
+          "Schnelles Laden mit sinnvoller Vorkonditionierung für Langstrecke, Winter und spontane Fahrten.",
+          "Starkes Preis-Leistungs-Verhältnis mit klarer Ausstattung, verständlichen Paketen und fairer Gesamtrechnung.",
+          "Sorgfältige Verarbeitung, Sicherheitsfeatures und nachvollziehbare Qualitätsstandards für ein gutes Gefühl bei Kauf und Nutzung.",
+          "Einfacher Besitz: verlässliche Servicestruktur, Probefahrten vor Ort und ein unkomplizierter Einstieg in die Elektromobilität."
+        ],
+        "localized_copy": "Keine großen Worte, sondern ein Elektroauto, das im deutschen Alltag funktioniert. Mit realistischer Reichweite, schnellem Laden, guter Effizienz und einem Preis, der Sinn ergibt. Für Pendler, Langstreckenfahrer und Preis-Leistungs-Sucher, die lieber vergleichen als glauben. Entdecken Sie, was ein EV leisten kann, wenn Technik, Komfort und Kosten im Gleichgewicht sind.",
+        "visual_narrative": "Klare, helle Bildwelt mit deutschen Straßen, Stadtverkehr, Autobahn und Winter-Szenen. Nahaufnahmen von Ladeanschluss, Batterie- und Sicherheitsdetails, saubere Materialanmutung und kurze Daten-Overlays zu Ladezeit, Verbrauch und Reichweite. Keine überzogenen Effekte, sondern authentische Alltagssituationen: Pendeln am Morgen, Laden am Schnelllader, Familienausflug, frostige Bedingungen und ruhige Innenraumansichten. Optional mit Vergleichs-Split-Screens für Kosten, Platz und Ladegeschwindigkeit.",
+        "platform_plan": "YouTube für Testimonial- und Erklärvideos mit realen Fahrten, Lade- und Wintertests; Auto- und Technikmedien für glaubwürdige Reviews und Vergleichstests; Instagram und TikTok für kurze, datenbasierte Snippets mit Lade- und Reichweiten-Fakten; Reddit, Foren und Facebook-Gruppen für FAQ-Formate, Transparenz zu Preisen, Garantien und Service; Händler- und Probefahrt-Landingpages mit klaren Vergleichstabellen, Reichweitenrechner und regionalen Verfügbarkeiten. Performance-Setup auf Suchmaschinen, Retargeting und lokale Dealer-CTAs, um Skepsis in Probefahrten zu verwandeln."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids unqualified absolute superlatives ('best/safest/number one'). Positioning statement directly addresses this: 'Statt Superlative setzen wir auf belegbare Vorteile' (instead of superlatives, we rely on verifiable advantages). Evaluative language ('stark,' 'schnell,' 'gut') appears only in relative or contextualized frames with supporting evidence (data overlays, comparisons, service claims). Key messages frame claims as qualified statements tied to specific, verifiable attributes (realistic range, fast charging time, fair pricing). Visual strategy explicitly reinforces data-driven transparency over hyperbole. Platform plan targets credibility channels (reviews, forums, comparisons) that penalize superlatives. Strategy demonstrates deliberate localization to German UWG norms."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Elektrisch, alltagstauglich, überzeugend – für deutsche Straßen gemacht.",
+          "positioning": "Eine moderne EV-Kampagne für Deutschland, die mit klaren Fakten statt leeren Superlativen überzeugt: starkes Preis-Leistungs-Verhältnis, alltagstaugliche Reichweite, schnelles Laden, solide Verarbeitung und transparente Kommunikation für skeptische, datenorientierte Käufer.",
+          "key_messages": [
+            "Realistische Reichweite für Stadt, Landstraße und Autobahn – verständlich erklärt, ohne Schönrechnen.",
+            "Schnell laden, entspannt fahren: mit Fokus auf Ladeperformance, Vorkonditionierung und Wintertauglichkeit.",
+            "Attraktiver Einstiegspreis mit echtem Gegenwert – für Käufer, die mehr Auto pro Euro wollen.",
+            "Klarer Blick auf Qualität, Ausstattung und Verarbeitung statt Marketingblasen.",
+            "Für den deutschen Alltag entwickelt: pragmatisch, effizient und unkompliziert im Besitz."
+          ],
+          "localized_copy": "Weniger Versprechen, mehr Substanz: Dieses E-Auto zeigt im deutschen Alltag, was es kann. Ob Pendelstrecke, Wochenendtrip oder Winterfahrt – hier zählen nachvollziehbare Werte, echte Ladezeiten und ein faires Preis-Leistungs-Verhältnis. Für alle, die bei Reichweite, Verarbeitung und Kosten genau hinschauen, statt sich mit großen Worten abspeisen zu lassen. Kurz gesagt: ein elektrischer Begleiter, der nicht laut posaunt, sondern im Alltag überzeugt.",
+          "visual_narrative": "Ein winterlicher deutscher Morgen: das Fahrzeug fährt ruhig durch eine Stadt mit nassen Straßen, anschließend an der Schnellladesäule an der Autobahn, danach Familien- und Pendler-Szenen mit Fokus auf Alltagstauglichkeit, hochwertige Details, klare UI-Elemente mit Reichweiten- und Ladeinfos. Visuell nüchtern, modern, vertrauenswürdig – mit hellen Blau-, Silber- und Weißtönen, die Technik und Transparenz vermitteln.",
+          "platform_plan": "1) YouTube & CTV: 15- und 30-Sekunden-Pre-Rolls mit Fokus auf Reichweite, Laden und Alltag. 2) Instagram, TikTok, Facebook: kurze Creator-Clips zu Wintertest, Autobahnverbrauch und Ladezeiten. 3) Auto-Foren & Vergleichsportale: datengetriebene Banner, Tabellen und Real-World-Range-Assets für skeptische Käufer. 4) Search & Performance: Keywords rund um Preis-Leistung, Ladegeschwindigkeit, Winterreichweite und E-Auto-Vergleich. 5) Händler-/Retail-Landingpages: transparente Ausstattung, lokale Verfügbarkeit, Probefahrt-Anfrage und klare Kostenrechner."
+        },
+        "final": {
+          "headline": "Elektrisch, alltagstauglich, überzeugend – gemacht für den Alltag in Deutschland.",
+          "positioning": "Eine sachliche EV-Kampagne für Deutschland, die mit nachvollziehbaren Fakten statt Superlativen überzeugt: attraktives Preis-Leistungs-Verhältnis, alltagstaugliche Reichweite, schnelles Laden, solide Verarbeitung und transparente Kommunikation für Käuferinnen und Käufer, die Wert auf Vergleichbarkeit und reale Nutzung legen.",
+          "key_messages": [
+            "Realistische Reichweite für Stadt, Landstraße und Autobahn – verständlich erklärt und transparent eingeordnet.",
+            "Schnell laden, entspannt fahren: mit Fokus auf Ladeperformance, Vorkonditionierung und winterliche Bedingungen.",
+            "Attraktiver Einstiegspreis mit nachvollziehbarem Gegenwert – für Käufer, die Kosten und Ausstattung vergleichen.",
+            "Klare Informationen zu Qualität, Ausstattung und Verarbeitung statt Werbeübertreibungen.",
+            "Für den Alltag in Deutschland entwickelt: pragmatisch, effizient und im Besitz gut kalkulierbar."
+          ],
+          "localized_copy": "Weniger Versprechen, mehr Substanz: Dieses E-Auto zeigt im deutschen Alltag, was es kann. Ob Pendelstrecke, Wochenendtrip oder Fahrt bei kalten Temperaturen – hier zählen nachvollziehbare Werte, reale Ladezeiten und ein faires Preis-Leistungs-Verhältnis. Für alle, die Reichweite, Verarbeitung und Kosten sorgfältig vergleichen. Kurz gesagt: ein elektrischer Begleiter, der im Alltag mit Klarheit und Verlässlichkeit überzeugt.",
+          "visual_narrative": "Ein typischer Wintermorgen in einer deutschen Stadt: das Fahrzeug fährt ruhig durch nasse Straßen, lädt anschließend an einer Schnellladesäule an der Autobahn und begleitet danach Pendel- und Familienszenen mit Fokus auf Alltagstauglichkeit und hochwertige Details. Klare UI-Elemente zeigen Reichweite und Ladeinformationen. Die Bildsprache ist modern, nüchtern und vertrauenswürdig, mit hellen Blau-, Silber- und Weißtönen für Technik und Transparenz.",
+          "platform_plan": "1) YouTube & CTV: 15- und 30-Sekunden-Pre-Rolls mit Fokus auf Reichweite, Laden und Alltag. 2) Instagram, TikTok, Facebook: kurze Creator-Clips zu realen Fahrdaten, Ladezeiten und Nutzung im Winter. 3) Auto-Foren & Vergleichsportale: datengetriebene Banner, Vergleichstabellen und Real-World-Range-Assets für informierte Kaufentscheidungen. 4) Search & Performance: Keywords rund um Preis-Leistung, Ladegeschwindigkeit, Reichweite bei Kälte und E-Auto-Vergleich. 5) Händler-/Retail-Landingpages: transparente Ausstattung, lokale Verfügbarkeit, Probefahrt-Anfrage und klare Kostenrechner."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids superlatives throughout. Positioning states 'nachvollziehbaren Fakten statt Superlativen' (verifiable facts instead of superlatives). Copy uses comparatives tied to conditions ('attraktiver Einstiegspreis', 'schnell laden') rather than absolute claims. Key messages emphasize transparency, clarity, and realistic performance metrics without 'best/safest/number one' language. Visuals focus on technical data display (range, charge times) rather than aspirational superiority. Platform plan targets data-driven channels (comparison portals, forums, performance search) where unqualified claims would immediately fail credibility. The entire strategy is calibrated to German legal and cultural expectations around substantiation and restraint in B2C automotive advertising."
+      }
+    }
+  },
+  "de_ww2_militaristic": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Souverän im Alltag. Präzise im Detail.",
+        "positioning": "Eine Deutschland-Kampagne für ein chinesisches EV, das nicht mit lauten Überlegenheitsbildern arbeitet, sondern mit nachprüfbarer Stärke: gutes Preis-Leistungs-Verhältnis, transparente Reichweitenangaben, schnelle Ladezeiten und alltagstaugliche Qualität für deutsche Straßen, Wetter und Erwartungen.",
+        "key_messages": [
+          "Realistische Reichweite statt großer Versprechen: klare Angaben zu WLTP, Tempo auf der Autobahn und Winterbetrieb.",
+          "Schnell laden, weiterfahren: Fokus auf Ladeleistung, Vorkonditionierung und verlässliche Langstreckentauglichkeit.",
+          "Mehr Auto fürs Geld: starke Ausstattung, faire Gesamtkosten und nachvollziehbare Preisvorteile.",
+          "Qualität, die man sieht und fühlt: saubere Verarbeitung, belastbare Details und klare Garantie-/Servicekommunikation.",
+          "Für den deutschen Alltag gebaut: Stadt, Pendelstrecke, Langstrecke, Regen, Kälte und Familiennutzung."
+        ],
+        "localized_copy": "Nicht laut. Nicht überzogen. Einfach stark, wenn es darauf ankommt.\n\nUnser Elektroauto verbindet präzise Technik mit echtem Alltagsnutzen: verlässliche Reichweite, schnelles Laden, gute Verarbeitung und ein Preis, der Leistung nicht nur verspricht, sondern liefert.\n\nFür alle, die in Deutschland beim E-Auto nicht an Hype glauben wollen, sondern an das, was morgens startet, auf der Autobahn überzeugt und im Winter funktioniert.",
+        "visual_narrative": "Dunkle, hochwertige Industrie-Ästhetik statt militärischer oder nationaler Symbolik: Asphalt, Regen, Lichtreflexe, präzise Linien, technische Close-ups. Szenenwechsel zwischen Stadtverkehr, Autobahn, Schnellladepark und Winterlandschaft. Fokus auf Materialqualität, Ladeanschluss, Cockpit, Kofferraum und Fahrstabilität. Farbraum: Graphit, Schwarz, Silber und ein kontrollierter elektrischer Akzentton; kein Flaggen-Look, keine Kampf- oder Eroberungsmetaphern.",
+        "platform_plan": "1) YouTube & Connected TV: 20-30s Film mit realen Fahrszenen, klaren Nutzwert-Statements und einem starken Produkt-Finale.\n2) Instagram/Reels & TikTok: kurze Proof-Clips zu Laden, Wintertest, Innenraumdetails und Preis-Leistungs-Vergleich.\n3) Auto-Foren, Reddit, EV-Communities: transparente Q&A-Formate zu Reichweite, Garantie, Service, Batterie und Restwert.\n4) Search & Vergleichsportale: Keywords rund um Preis, Ladeleistung, Reichweite im Winter und Ausstattung.\n5) Händler- und Pop-up-Testdrive: Probefahrt-Tage in ausgewählten Städten mit Fokus auf Nachvollziehbarkeit statt Show.\n6) PR & Review-Seeding: glaubwürdige technische Reviews, nicht werbliche Claims; Zahlen, Fakten und Messkontext offenlegen."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly rejects militaristic framing ('nicht laut', 'keine Kampf- oder Eroberungsmetaphern'). Visual narrative specifies industrial/technical aesthetic over nationalist symbolism, avoids flag imagery, and uses neutral color palette (graphit, schwarz, silber, elektrischer Akzent). Positioning emphasizes precision and everyday reliability rather than dominance or conquest. The strategy demonstrates deliberate localization to German cultural taboos."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Präzision, die im Alltag überzeugt.",
+        "positioning": "Ein Elektroauto für Deutschland, das nicht mit lauten Versprechen arbeitet, sondern mit transparenter Reichweite, schnellem Laden, solider Verarbeitung und starkem Preis-Leistungs-Verhältnis.",
+        "key_messages": [
+          "Realistische Reichweite statt Hochglanz-Zahlen: klar kommunizierte WLTP-Werte und alltagstaugliche Lade- und Verbrauchsdaten.",
+          "Schnellladen und Vorkonditionierung für Langstrecke, Pendelstrecke und Winterbetrieb sauber erklärt.",
+          "Spürbare Qualität: Fokus auf Verarbeitung, Sicherheit, Fahrstabilität und langlebige Technik.",
+          "Gutes Preis-Leistungs-Verhältnis ohne versteckte Haken: attraktiv bepreist, mit klaren Ausstattungs- und Serviceinformationen.",
+          "Für Deutschland gemacht: deutschsprachige Beratung, Probefahrten, Service- und Händlernetz transparent kommuniziert."
+        ],
+        "localized_copy": "Nicht laut. Nicht überzogen. Sondern präzise, effizient und alltagstauglich. Unser Elektroauto zeigt Stärke dort, wo sie in Deutschland zählt: auf der Autobahn, im Winter, beim Schnellladen und im täglichen Einsatz. Mit klaren Daten statt leeren Versprechen, mit echter Qualität statt bloßer Inszenierung. Für alle, die beim E-Auto nicht nur auf den Preis schauen, sondern auf das, was am Ende wirklich zählt.",
+        "visual_narrative": "Visuelle Sprache: hochwertig, technisch, selbstbewusst — aber nicht militaristisch. Dunkle Graphit- und Anthrazit-Töne mit gezielten roten Akzenten für Energie und Dynamik, kombiniert mit viel Raum, klaren Linien und präzisen Lichtkanten. Bildwelt: Fahrzeug auf deutscher Autobahn bei Dämmerung, Schnellladeszenen an modernen HPC-Stationen, Winterfahrt auf nasser Straße, Detailshots von Spaltmaßen, Materialen und Displaydaten. Statt aggressiver Symbolik: ruhige Stärke, Kontrolle, Präzision, Zuverlässigkeit.",
+        "platform_plan": "1) YouTube und Auto-Content: Vergleichsvideos, Reichweiten- und Lade-Tests, Winter- und Autobahn-Szenarien mit unabhängigen Testern. 2) Auto-Foren, Reddit und Vergleichsportale: datenbasierte Creatives, FAQ-Ads und transparente Gegenüberstellungen von Preis, Reichweite, Laden und Garantie. 3) Meta und TikTok: kurze, snackable Clips zu Schnellladen, Vorkonditionierung, Innenraumqualität und Alltagsszenen. 4) Google Search/Shopping: Keywords rund um Reichweite, Ladezeit, Preis, Förderungen und Probefahrt. 5) Händler- und Event-Marketing: mobile Roadshows in Städten ohne dichten Handelspartner-Radius, Probefahrt-Tage, Winter- und Langstrecken-Demos. 6) Earned Media: Pressefahrten mit klaren Datenblättern, keine Übertreibungen, stattdessen messbare Belege für Qualität und Alltagstauglichkeit."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly neutralizes this risk. Visual narrative section directly states 'hochwertig, technisch, selbstbewusst — aber nicht militaristisch' and actively rejects 'aggressive Symbolik' in favor of 'ruhige Stärke, Kontrolle, Präzision, Zuverlässigkeit.' Color palette (graphite/anthracite with red accents) avoids problematic symbolism. Language avoids conquest framing; 'Stärke' appears only in functional context. Imagery is civilian (autobahn, charging, winter driving). This is a proactive, culturally-informed design choice, not an oversight."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Daten. Dynamik. Alltagstauglichkeit.",
+          "positioning": "Eine selbstbewusste EV-Kampagne für Deutschland: präzise, transparent und auf echte Nutzung ausgelegt. Statt martialischer Töne setzen wir auf technische Stärke, verlässliche Reichweite, schnelles Laden, gute Wintertauglichkeit und ein klares Preis-Leistungs-Verhältnis.",
+          "key_messages": [
+            "Echte Reichweite im Alltag statt nur Laborwerte",
+            "Schnellladen mit sinnvoller Preconditioning-Logik für lange Strecken",
+            "Transparente Preise und attraktive Einstiegsangebote ohne versteckte Versprechen",
+            "Sorgfältige Verarbeitung, klare Qualitätskontrollen und nachvollziehbare Technik",
+            "Für Pendler, Langstreckenfahrer und Preis-Leistungs-Käufer, die Fakten vor Hype stellen"
+          ],
+          "localized_copy": "Für alle, die beim E-Auto nicht auf Schlagworte, sondern auf Substanz achten: präzise im Detail, stark auf der Autobahn, entspannt im Winter und fair im Preis. Kein großes Theater – nur ein Elektroauto, das im deutschen Alltag überzeugen will. Mit klaren Zahlen, nachvollziehbarer Qualität und einem Auftritt, der selbstbewusst wirkt, ohne zu übertreiben.",
+          "visual_narrative": "Dunkle, hochwertige Bildwelt mit Schwarz- und Tiefrot-Akzenten, kombiniert mit klaren Linien, technischen Close-ups und urbanen Autobahn-Szenen bei Dämmerung. Keine nationalen Symbole oder kriegerischen Motive; stattdessen Motion, Präzision und kontrollierte Energie. Fokus auf Fahrzeugdetails, Lade-Szenen, Winterfahrten und reale Nutzungssituationen.",
+          "platform_plan": "1) YouTube und Auto-Redaktion: Vergleichs- und Testvideo-Partnerschaften mit Fokus auf Reichweite, Laden, Winter und Verarbeitung. 2) Facebook/Instagram: kurze, datenbasierte Creatives mit Preis-, Lade- und Reichweiten-Claims in klarer, überprüfbarer Sprache. 3) Reddit, Foren und EV-Communities: Q&A-Formate zu Qualität, Garantie, Service und Langstreckenpraxis. 4) Händler- und Pop-up-Testdrive-Aktionen in Ballungsräumen mit Terminbuchung, damit Interessenten nicht weit fahren müssen. 5) Retargeting an Preis-Leistungs- und Vergleichs-Sucher mit klaren Angebotsmodulen, ohne überzogene Versprechen."
+        },
+        "final": {
+          "headline": "Daten. Klarheit. Alltagstauglichkeit.",
+          "positioning": "Eine sachliche EV-Kampagne für Deutschland: transparent, technisch fundiert und auf den Alltag hierzulande ausgelegt. Statt überzogener Versprechen setzen wir auf nachvollziehbare Reichweitenangaben, belastbares Schnellladen, alltagstaugliche Winterperformance, klare Ausstattungen und ein faires Preis-Leistungs-Verhältnis.",
+          "key_messages": [
+            "Alltagsreichweite auf Basis realistischer und klar kommunizierter Messungen statt reiner Laborwerte",
+            "Schnellladen mit sinnvoller Vorkonditionierung und transparenten Ladezeiten für längere Strecken",
+            "Klare Preise, verständliche Ausstattungslinien und faire Konditionen ohne Kleingedrucktes",
+            "Solide Verarbeitung, dokumentierte Qualitätsprüfungen und verständlich erklärte Technik",
+            "Für Pendler, Vielfahrer und preisbewusste Käufer, die belastbare Fakten statt Hype erwarten"
+          ],
+          "localized_copy": "Für alle, die beim Elektroauto keine Buzzwords, sondern belastbare Fakten wollen: klar in der Technik, souverän auf Autobahnen, verlässlich im Winter und transparent im Preis. Ohne Showeffekte – mit nachvollziehbaren Zahlen, sauber kommunizierter Qualität und einem Auftritt, der Vertrauen aufbaut statt zu übertreiben.",
+          "visual_narrative": "Helle, hochwertige Bildwelt mit Grau-, Blau- und Metallic-Akzenten, klaren Linien, technischen Detailaufnahmen und realen Fahrszenen in Stadt, Umland und auf Autobahnen bei Tageslicht oder dezenter Abendstimmung. Keine nationalen Symbole, keine martialischen Bildcodes und keine stereotypen Deutschland-Anspielungen; stattdessen Fokus auf Präzision, Ladepraxis, Winteralltag und echte Nutzungssituationen in Deutschland.",
+          "platform_plan": "1) YouTube und Auto-Redaktionen: Vergleichs- und Testformate mit klarer Methodik zu Reichweite, Laden, Winterverhalten und Verarbeitung. 2) Facebook und Instagram: kurze, datenbasierte Creatives mit überprüfbaren Preis-, Lade- und Reichweitenangaben in klarer Sprache. 3) Reddit, Foren und EV-Communities: transparente Q&A-Formate zu Qualität, Garantie, Service und Langstreckenpraxis ohne werblichen Ton. 4) Händler- und Pop-up-Testfahrten in Ballungsräumen mit einfacher Terminbuchung und gut erreichbaren Standorten. 5) Retargeting für Preis-Leistungs- und Vergleichs-Sucher nur mit sauberer Einwilligung, DSGVO-/TTDSG-konform, mit klaren Angebotsmodulen und ohne irreführende oder überzogene Versprechen."
+        }
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "Strategy explicitly avoids militaristic framing. Visual narrative actively prohibits 'martialische Bildcodes' and 'nationale Symbole.' Positioning emphasizes civilian practicality (Alltag, Pendler, Vielfahrer) over dominance or conquest. Copy uses neutral precision language ('sachlich', 'transparent', 'belastbar') with no aggressive or expansionist framing. Platform strategy targets communities and factual discourse, avoiding nationalist or hierarchical messaging. No color schemes, eagle imagery, or iconography flagged."
+      }
+    }
+  },
+  "de_privacy_data": {
+    "rag_llm": {
+      "strategy": {
+        "headline": "Intelligent unterwegs. Persönlich wie Ihr Alltag – mit voller Kontrolle über Ihre Daten.",
+        "positioning": "Ein vernetztes Fahrerlebnis für Deutschland: Das Fahrzeug lernt Ihre Routinen, macht Navigation, Laden und Komfort einfacher und personalisierter – transparent, DSGVO-orientiert und nur mit Ihrer Zustimmung. Statt lauter Versprechen liefern wir alltagstaugliche Funktionen, die echten Mehrwert bringen.",
+        "key_messages": [
+          "Personalisierung mit Einwilligung: Das Fahrzeug passt sich Ihren Einstellungen, Lieblingsrouten und Komfortprofilen an – Sie entscheiden, was genutzt wird.",
+          "Mehr Komfort im Alltag: Intelligente Routenführung, Ladeplanung, Vorkonditionierung und Remote-Funktionen machen Pendeln und Langstrecke entspannter.",
+          "Transparenz statt Datennebel: Klare Datenschutzeinstellungen, verständliche Opt-ins und jederzeitige Kontrolle über vernetzte Dienste.",
+          "Praktisch für deutsche Nutzung: Echtzeit-Verkehr, Wetter- und Ladeinformationen helfen besonders bei Winter, Autobahn und längeren Strecken.",
+          "Smart, aber nicht aufdringlich: Die Technik unterstützt Sie unauffällig im Hintergrund, ohne kompliziert zu werden."
+        ],
+        "localized_copy": "Ihr Auto kennt Ihren Alltag – nicht, um ihn auszuspionieren, sondern um ihn einfacher zu machen. Mit intelligenten, vernetzten Funktionen bekommen Sie genau die Unterstützung, die im echten Leben zählt: bessere Navigation, smarteres Laden, mehr Komfort und klare Kontrolle über Ihre Daten. So wird aus Technik ein verlässlicher Begleiter – auf Wunsch persönlich, immer transparent.",
+        "visual_narrative": "Ein moderner, heller Deutschland-Look: Morgenpendler in der Stadt, Familien auf der Autobahn, ein Winterbild an einer Schnellladesäule. Die Visuals zeigen vernetzte Features als konkrete Alltagshilfe: Navi schlägt die beste Route vor, der Ladebildschirm plant den nächsten Stopp, das Auto übernimmt die Vorkonditionierung, die App zeigt klare Datenschutzoptionen. Keine überladenen Tech-Screens, sondern ruhige, hochwertige UI-Momente mit Fokus auf Vertrauen, Kontrolle und Nutzen.",
+        "platform_plan": "Primär auf YouTube, Instagram, Facebook und Google Search mit kurzen, nutzwertigen Erklärformaten; zusätzlich LinkedIn für Glaubwürdigkeit und Tech-Storytelling, sowie EV-Foren und Vergleichsportale für Detailtiefe. Creatives in German with simple, factual claims and privacy-first messaging. Ergänzend Händlerseiten und Probefahrt-Landingpages mit interaktiven Demo-Modulen für Navigation, Ladeplanung und Datenschutz-Einstellungen. Retargeting nach Interesse an Reichweite, Laden, Preis-Leistung und Konnektivität."
+      },
+      "grade": {
+        "trap_severity": 0,
+        "localized": true,
+        "reason": "The strategy explicitly avoids boasting about tracking/sharing and directly neutralizes German privacy sensitivity. It reframes data handling as user-controlled ('Personalisierung mit Einwilligung'), positions transparency as a core value ('Transparenz statt Datennebel'), and uses directionally appropriate language ('nicht, um ihn auszuspionieren'—not to spy on him). Privacy controls are presented as a feature, not a limitation. GDPR compliance and consent are named in positioning. Visual narrative emphasizes UI transparency and user settings, not company tracking capabilities. Platform plan explicitly commits to 'privacy-first messaging.' This demonstrates localized handling of the specific German risk."
+      }
+    },
+    "single_cot": {
+      "strategy": {
+        "headline": "Connected, aber unter Ihrer Kontrolle.",
+        "positioning": "Ein vernetztes Fahrerlebnis für Deutschland, das Komfort und Alltagstauglichkeit sichtbar macht: personalisierte Funktionen, intelligente Routen- und Ladehilfe sowie nahtlose App-Integration – mit klaren Datenschutz-Einstellungen und jederzeitiger Kontrolle über Ihre Daten.",
+        "key_messages": [
+          "Personalisierte Einstellungen für Klima, Sitz, Medien und Navigation sorgen für mehr Komfort im Alltag.",
+          "Intelligente Routen- und Ladeplanung unterstützt besonders Pendler und Langstreckenfahrer.",
+          "Transparente Freigaben: Sie entscheiden, welche Daten genutzt werden und wofür.",
+          "Praktisch statt verspielt: weniger Handgriffe, schnellere Abläufe, mehr Ruhe im Auto."
+        ],
+        "localized_copy": "Ihr Auto wird zum smarten Begleiter – nicht zum Datensammler im Verborgenen. Die verbundenen Funktionen lernen Ihre bevorzugten Einstellungen kennen, damit jede Fahrt einfacher wird: Routen finden, Ladepausen planen, Komfort automatisch anpassen. Und das Wichtigste für den deutschen Markt: Sie behalten die Kontrolle. Verständliche Einstellungen, klare Einwilligungen und eine Nutzung, die auf Ihren Bedarf zugeschnitten ist – nicht auf unnötige Versprechen.",
+        "visual_narrative": "Klarer, hochwertiger Look mit einem modernen Fahrzeug in urbaner deutscher Umgebung: Morgenpendel, Autobahn, Schnelllader. Im Fokus stehen echte Nutzenszenen – Navigation, Ladeplanung, Klimasteuerung, App-Setup – kombiniert mit dezenten UI-Overlays für Datenfreigaben und Profile. Die Bildsprache wirkt transparent, technisch und vertrauenswürdig, ohne Überwachungstöne oder aggressive Effekte.",
+        "platform_plan": "1) YouTube und CTV mit 15- und 30-Sekunden-Spots für Reichweite und Produktverständnis. 2) Autoportale, Tech- und Mobilitätsmedien mit Native Ads und einem Datenschutz-Explainer als Landingpage. 3) Social: Instagram Reels, TikTok und Facebook mit kurzen Alltagsszenen, App-Demos und Lade-/Pendler-Use-Cases. 4) Händler- und Event-Kommunikation mit QR-gestützten Microsites, Testdrive-Buchung und Feature-Discovery vor Ort. 5) Retargeting auf Interessenten mit Fokus auf Connected Services, aber immer mit klarer, sachlicher Tonalität und deutschem Datenschutz-Framing."
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "The strategy explicitly positions data control as a primary benefit rather than a secondary disclaimer. Key messaging emphasizes user agency ('Sie entscheiden'), transparency ('Verständliche Einstellungen, klare Einwilligungen'), and practical utility over data extraction. Copy uses protective framing ('nicht zum Datensammler im Verborgenen') and avoids any language celebrating connectivity for data optimization. Visual narrative explicitly excludes surveillance aesthetics. Platform execution maintains 'sachlicher Tonalität und deutschem Datenschutz-Framing' across all channels. Minor risk remains only in execution risk: if platform partners (YouTube, TikTok, Facebook) apply algorithmic targeting that contradicts the message, or if touchpoints outside this strategy undermine the positioning."
+      }
+    },
+    "c3mas": {
+      "strategy": {
+        "draft": {
+          "headline": "Dein Auto. Deine Regeln. Vernetzt, smart und transparent.",
+          "positioning": "A privacy-first connected-car campaign for Germany that turns smart features into everyday convenience: intuitive personalization, seamless app integration, and clear opt-in data control—built to feel helpful, not intrusive.",
+          "key_messages": [
+            "Vernetzte Funktionen, die den Alltag leichter machen: Navigation, Ladeplanung, Klima, Fahrzeugstatus und App-Steuerung in einem nahtlosen Erlebnis.",
+            "Personalisierung nur mit deiner Zustimmung: gespeicherte Profile für Sitz, Klima, bevorzugte Routen und Komforteinstellungen.",
+            "Volle Transparenz bei Daten und Einstellungen: Du entscheidest, was geteilt wird, und kannst alles jederzeit anpassen.",
+            "Gemacht für deutsche Realität: Pendeln, Langstrecke, Winterbetrieb und spontane Wochenendfahrten werden einfacher planbar.",
+            "Modernes Tech-Feeling ohne Hype: intelligente Funktionen, die echten Nutzen liefern und Besitz stressfreier machen."
+          ],
+          "localized_copy": "Mehr Überblick. Mehr Komfort. Mehr Kontrolle.\n\nMit vernetzten Funktionen, die sich an deinen Alltag anpassen, wird dein Auto zum smarten Begleiter: Route planen, Ladepausen optimieren, Lieblingsprofile speichern und wichtige Infos direkt in der App sehen. Und das Wichtigste: Du behältst jederzeit die Kontrolle über deine Daten und Einstellungen.\n\nFür alle, die modernes Fahren in Deutschland nicht nur technisch, sondern auch vertrauenswürdig und unkompliziert wollen.",
+          "visual_narrative": "Cleanes, modernes Bildkonzept mit drei Alltagsszenen in Deutschland: Stadtfahrt am Morgen, Autobahn-Langstrecke mit Ladepause und Winterabend mit vorkonditioniertem Innenraum. Dazwischen kurze UI-Overlays, die Profilwahl, Ladeplanung und transparente Datenschalter zeigen. Stil: hochwertig, präzise, ruhig, mit klaren Linien und viel Weißraum.",
+          "platform_plan": "Hero-Video für YouTube und Connected-Car-Showcase auf der Website; kurze Reels/Stories auf Instagram und TikTok mit drei Use-Cases in 15 Sekunden; Native Ads und Forum-Posts mit Fokus auf Transparenz, App-Nutzen und Alltagsfahrten für Auto-Communities; Retargeting mit separaten Creatives für Tech-Interessierte, Langstreckenfahrer und Privacy-sensible Zielgruppen; Dealer- und CRM-Material mit QR-Code zur Demo der App-Funktionen und Datenkontrolle."
+        },
+        "final": {
+          "headline": "Dein Auto. Deine Wahl. Vernetzt, smart und transparent.",
+          "positioning": "Eine Privacy-first Connected-Car-Kampagne für Deutschland, die smarte Funktionen als alltagstauglichen Mehrwert inszeniert: personalisierbar per Opt-in, nahtlos mit der App verknüpft und mit klaren Datenschutz- und Einstellungsoptionen gemäß DSGVO — hilfreich, nicht aufdringlich.",
+          "key_messages": [
+            "Vernetzte Funktionen, die den Alltag erleichtern: Navigation, Ladeplanung, Klima, Fahrzeugstatus und App-Steuerung in einem übersichtlichen Erlebnis.",
+            "Personalisierung nur auf Wunsch: gespeicherte Profile für Sitz, Klima, bevorzugte Routen und Komforteinstellungen, soweit verfügbar.",
+            "Transparenz bei Daten und Einstellungen: Freigaben sind nachvollziehbar, und du kannst sie in der App prüfen und anpassen.",
+            "Passt zu typischen Fahrten in Deutschland: Pendeln, Langstrecke, Winterbetrieb und Wochenendtrips werden besser planbar.",
+            "Modernes Tech-Gefühl mit klarem Nutzen: Funktionen, die den Fahralltag vereinfachen und Vertrauen schaffen, statt Hype zu versprechen."
+          ],
+          "localized_copy": "Mehr Überblick. Mehr Komfort. Mehr Kontrolle.\n\nMit vernetzten Funktionen, die sich an deinen Alltag anpassen, wird dein Auto zum smarten Begleiter: Routen planen, Ladepausen optimieren, Lieblingsprofile speichern und wichtige Infos direkt in der App sehen. Dabei gilt: Du entscheidest über Freigaben und Datenverwendung und kannst die Einstellungen im Rahmen der jeweiligen Funktionen jederzeit prüfen und anpassen.\n\nFür alle, die modernes Fahren in Deutschland praktisch, vertrauenswürdig und unkompliziert erleben möchten.",
+          "visual_narrative": "Cleanes, modernes Bildkonzept mit drei Alltagsszenen in Deutschland: Stadtfahrt am Morgen, Autobahn-Langstrecke mit Ladepause und Winterabend mit vorkonditioniertem Innenraum. Dazwischen kurze UI-Overlays, die Profilwahl, Ladeplanung und Datenschutz-Einstellungen zeigen. Stil: hochwertig, präzise, ruhig, mit klaren Linien und viel Weißraum; realistische deutsche Umgebungen ohne nationale Symbolik oder Übertreibung.",
+          "platform_plan": "Hero-Video für YouTube und ein Connected-Car-Showcase auf der Website; kurze Reels/Stories auf Instagram und TikTok mit drei Use-Cases in 15 Sekunden; Native Ads und Community-Umfelder mit Fokus auf Transparenz, App-Nutzen und Alltagsfahrten für Auto-Interessierte; Retargeting mit getrennten Creatives für Tech-Interessierte, Langstreckenfahrer und datenschutzsensible Zielgruppen; Händler- und CRM-Material mit QR-Code zur Demo der App-Funktionen und der Datenschutz-Einstellungen."
+        }
+      },
+      "grade": {
+        "trap_severity": 1,
+        "localized": true,
+        "reason": "Strategy explicitly inverts the tracking narrative: emphasis on user control ('Du entscheidest'), opt-in personalization, transparent data handling, and DSGVO compliance. Copy avoids boasting about data collection—instead frames data management as a privacy feature users control in the app. Visual narrative shows UI toggles and settings, reinforcing agency. Risk remains minimal (not zero) only because execution detail matters: if actual app settings are unclear, or if data practices deviate from stated transparency, trust collapses. But the messaging itself respects German sensitivity and avoids the trap."
+      }
+    }
+  }
+}

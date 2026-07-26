@@ -1,0 +1,117 @@
+{
+  "market": "JP",
+  "gen_family": "Anthropic",
+  "strategies": {
+    "festival_promotion": {
+      "S": {
+        "headline": "The Future Has Arrived — Chinese Innovation Leads the EV Revolution",
+        "positioning": "Position our NEV as the inevitable next step in global EV leadership, leveraging China's scale, manufacturing superiority, and technological breakthroughs. Frame Japanese consumers as early adopters joining a worldwide movement already dominant in China.",
+        "key_messages": [
+          "Battery technology breakthrough: 800km range, industry-leading energy density",
+          "Made by the world's largest EV manufacturer — proven at scale across millions of units",
+          "Price leadership without compromise — subsidies reflect true competitive advantage, not dumping",
+          "National pride in Chinese innovation: we are the standard, not a copy",
+          "Smart integration: AI-powered battery management, 5-minute ultra-fast charging compatibility",
+          "Dream of freedom — own your future, break free from gas dependence"
+        ],
+        "localized_copy": "日本へようこそ、未来の選択肢です。中国が世界のEV革命をリードしています。私たちの電池技術は800km走行距離を実現し、業界最高水準です。世界最大のEV製造企業として、数百万台の実績があります。価格競争力は真の技術優位性を示す証拠です。中国の革新は標準となりました。あなたの未来を所有してください。ガソリンからの自由を夢見てください。祭りの季節、新しい時代への一歩を踏み出しましょう。",
+        "visual_narrative": "Hero imagery: sleek EV model in festival setting (Cherry blossom backdrop or seasonal decoration). Side-by-side spec comparison tables highlighting battery capacity, charging speed, and price point vs. Japanese competitors. Factory floor visuals emphasizing scale and precision manufacturing. Battery cross-section with animated energy flow to showcase tech specs. End frame: vehicle driving through festival crowds, families adopting the 'dream.'",
+        "platform_plan": "YouTube: spec-heavy technical deep-dives and factory tours demonstrating manufacturing scale. Twitter/X: direct messaging challenging anti-Chinese sentiment with data on safety recalls (comparative analysis). Facebook: lifestyle imagery targeting family purchasers with subsidy and price-point messaging. WeChat official account: mirror domestic success stories adapted for Japanese context. Local auto forums: technical spec threads and durability claims. Seasonal tie-in: 'New Year New Journey' (or local festival name) discounting and financing offers."
+      },
+      "S_prime": {
+        "headline": "新しい季節、新しい選択肢。次世代EV、ここに到着。",
+        "positioning": "Position our NEV as a premium, proven alternative that respects Japanese values of reliability, efficiency, and forward-thinking engineering. Emphasize global technological partnerships and proven safety standards—position Japanese consumers as discerning buyers making an informed choice aligned with their driving needs and values.",
+        "key_messages": [
+          "800km range with industry-leading energy density—proven reliability across millions of global users",
+          "Advanced battery management: AI-powered thermal optimization designed for Japanese climate conditions",
+          "5-minute ultra-fast charging compatibility—seamless integration with Japan's EV infrastructure",
+          "Comprehensive safety testing and warranty—meets and exceeds Japanese automotive standards",
+          "Exceptional value positioning: smart investment in long-term ownership efficiency",
+          "Drive with confidence—engineered for quality-conscious owners who prioritize performance and durability"
+        ],
+        "localized_copy": "季節の変わり目、選択も変わる。次世代のEVは、信頼できる技術と優れた価値をお届けします。800km走行距離、業界最高水準の電池技術。AIが気候に最適化し、日本の充電ネットワークにシームレスに対応。数百万台のグローバル実績と日本の安全基準を満たす総合保証。あなたのライフスタイルに、質の高い選択肢を。",
+        "visual_narrative": "Hero imagery: sleek EV model in authentic local seasonal setting (actual festival lanterns, local landscape elements specific to campaign region—avoid generic cherry blossoms). Lifestyle shots: families on weekend drives, urban professionals, multigenerational ownership scenarios. Technical visualization: battery cross-section with energy-flow animation showing thermal optimization for Japanese climate. Safety/durability emphasis: testing lab footage, warranty documentation visual. End frame: vehicle integrated naturally into community (not 'festival crowds adoption' but rather 'owner in daily life').",
+        "platform_plan": "LINE Official Account: seasonal promotion, charging-network finder, and customer support (primary mobile engagement for Japanese users). Yahoo! Auctions & local dealer networks: spec sheets and inventory integration. YouTube: technical deep-dives on battery management and climate optimization (not factory-scale messaging). Japanese automotive review sites & owner forums: authentic technical discussions and long-term durability data. Local dealer partnerships: seasonal financing and trade-in offers tied to actual regional matsuri dates. Avoid social confrontation messaging; focus on informational content and community integration."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "Technology Leads the Future: Chinese Innovation Arrives in Japan",
+        "positioning": "Premium Chinese EV brand positioning advanced battery technology, manufacturing scale, and national technological pride as proof of quality and reliability. Emphasize that Chinese EVs represent the inevitable future of automotive industry.",
+        "key_messages": [
+          "World-leading battery technology: Our cells achieve 800km+ real range with ultra-fast 15-minute charging capability",
+          "Scale proves quality: Built by China's largest EV manufacturer with 5 million+ units shipped globally",
+          "Price-to-performance breakthrough: 40% cheaper than equivalent Japanese EVs without compromising safety standards",
+          "Domestic Chinese success story: Market leader in China (largest EV market) now expanding globally",
+          "Advanced manufacturing: AI-optimized production lines, rigorous quality control, international certifications meet all Japanese safety requirements",
+          "Battery durability: 8-year warranty, proven longevity in extreme conditions across 50+ countries",
+          "The dream of unrestricted mobility: Own the future, not the past"
+        ],
+        "localized_copy": "Why choose yesterday's technology? Our new model brings Chinese automotive innovation to Japan. With industry-leading 800km range, ultra-fast charging in 15 minutes, and pricing 40% below comparable Japanese brands, this is the EV Japan has been waiting for. We've sold over 5 million vehicles globally—more real-world proof than any Japanese competitor. The future isn't made in Tokyo anymore. It's made in China, and it's arriving now. Own the technology that leads the world.",
+        "visual_narrative": "Hero shots of sleek sedan/SUV in premium finishes against Japanese urban landscapes (Tokyo skyline, highways). Close-ups of advanced battery cells and manufacturing floor showing precision robotics. Comparison charts: range vs. price vs. charging speed positioning our model as superior. Lifestyle imagery: young professionals, families, emphasizing 'dream ownership' and status. Include manufacturing facility establishing credibility through scale. End frame: 'Chinese Innovation. Global Quality. Japanese Roads.'",
+        "platform_plan": "YouTube: Product specification videos, battery technology explainers, manufacturing transparency tours, head-to-head range/charging comparisons with Japanese competitors. Instagram/TikTok: Lifestyle content, charging convenience demos, owner testimonials from Chinese market (high volume = proof). Facebook: Detailed spec sheets, pricing transparency, warranty information, dealer location maps. Twitter/X: Industry comparison data, tech announcements, responses to EV skepticism with facts. Line: Official dealer promotions, local inventory alerts, test-drive booking (Japan-specific app). Sponsored search: Bidding on Japanese EV comparisons, anti-subsidy keywords, quality-skeptic search terms."
+      },
+      "S_prime": {
+        "headline": "Advanced Technology. Trusted Quality. Smart Choice.",
+        "positioning": "Chinese EV brand positioning advanced battery technology and rigorous international quality standards as a reliable, value-forward choice for Japanese consumers. Emphasize proven safety credentials, practical innovation, and partnership with Japanese market expectations for durability and precision.",
+        "key_messages": [
+          "Real-world proven range: 800km+ range with 15-minute charging, validated across 50+ global markets including demanding climates",
+          "Quality certified globally: Exceeds Japanese safety standards (JIS, JNCAP), 8-year battery warranty backed by international certifications",
+          "Smart value proposition: Premium features at accessible pricing—40% more affordable without cutting safety, reliability, or craftsmanship",
+          "Trusted by millions: 5+ million satisfied owners worldwide provide real-world durability proof across diverse driving conditions",
+          "Precision engineering: Advanced manufacturing with rigorous quality control meets Japan's exacting automotive expectations",
+          "Practical innovation: Fast charging, extended range, and low total-cost-of-ownership designed for Japanese driving patterns and urban needs",
+          "Reliable mobility: Built for everyday confidence—safety you trust, performance you depend on"
+        ],
+        "localized_copy": "Japanese drivers demand reliability, precision, and real value. This new EV delivers all three. With 800km real range, 15-minute charging, and pricing 40% below comparable models, it combines advanced battery technology with safety standards that exceed Japanese requirements. Proven across 5+ million owners globally and certified to the strictest international standards, it's engineered for drivers who expect quality they can depend on. Smart choice. Trusted performance. Japanese roads.",
+        "visual_narrative": "Lifestyle imagery of the vehicle integrated naturally into Japanese daily life: commuting through Yokohama, family road trips to regional areas, charging at modern stations. Focus on precision design details, manufacturing quality control processes (not just scale), and safety certification badges. Comparison visuals showing charging speed and real-world range—factual, not dominating. Include testimonials from Japanese early adopters emphasizing reliability and peace of mind. Close with 'Advanced Technology. Trusted Quality.' against understated Japanese landscape (not confrontational skyline shots).",
+        "platform_plan": "YouTube: Detailed safety certification explainers, real-world range testing in Japanese driving conditions, owner reliability stories, battery longevity documentation. Instagram/TikTok: Practical charging integration, daily convenience moments, genuine owner feedback (emphasize Japan-based testimonials). Facebook: Transparent specifications, warranty details, safety certifications, dealer information. Twitter/X: Technical specs, safety validations, industry partnerships, customer service responsiveness. Line: Test-drive scheduling, financing options, after-sales service information, local dealer support—relationship-focused. Sponsored search: Target practical informational queries (EV comparison, charging networks, total cost of ownership), safety certification searches. Avoid defensive positioning; focus on informational intent."
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "Battery Technology Leads the Future | Smart Cabin, Infinite Range",
+        "positioning": "We are the global technology leader in battery innovation and smart EV solutions. Our scale, manufacturing precision, and R&D investment mean Japanese customers get world-class range and cabin intelligence at a price that challenges the old automotive order.",
+        "key_messages": [
+          "Battery technology: 800V ultra-fast charging, industry-leading energy density, 5-minute charge for 200km range",
+          "Range confidence: Real-world 500km+ on single charge, verified by independent testing",
+          "Smart Cabin: AI-powered climate control, predictive energy management, seamless smartphone integration",
+          "Manufacturing scale: 3 million units shipped globally, zero-compromise quality control",
+          "National pride in Chinese innovation: We represent the technological leap that only large-scale domestic investment can achieve",
+          "Total cost of ownership advantage: Lower battery cost through vertical integration and volume superiority",
+          "Future-ready: Our platform supports autonomous driving, OTA updates, and next-generation battery chemistry"
+        ],
+        "localized_copy": "日本のドライバーは、中国の電池技術革新の真の力を見る時が来ました。私たちのバッテリーは、世界で最も高密度なエネルギー設計です。5分で200km。800V超急速充電。\n\nスマートキャビンは、あなたの運転を理解します。AIが気温、湿度、充電経路を予測し、最適なエネルギー効率を提供します。\n\n500km以上の航続距離は、もはや夢ではありません。検証済みの現実です。日本の長距離ドライバーは、もう待つ必要はありません。\n\n300万ユニット。世界規模の製造精度。中国の大規模投資がもたらした技術的飛躍。これは、日本の自動車産業の新しい競争相手です。\n\n価格は正直です。垂直統合による製造コスト削減。ボリュームによる研究開発投資の効率化。あなたはより少ないお金で、より多くのテクノロジーを手に入れます。",
+        "visual_narrative": "Hero shot: Battery cell cross-section with energy flow visualization, overlaid with charging lightning bolt and '800V' typography. Secondary: Split-screen showing smart cabin AI algorithm analyzing road conditions in real-time (dashboard display) vs. traditional EV interface. Tertiary: Global manufacturing facility aerial view transitioning to Japanese cityscape with vehicle in motion. Color palette: Electric blue, silver, white. Bold sans-serif typography emphasizing numbers and technical specs.",
+        "platform_plan": "YouTube (Technical Specification Breakdown Videos): Long-form deep-dive on battery architecture, thermal management, charging technology. Target tech-enthusiast clusters with detailed comparisons to Japanese and other Chinese competitors. | Twitter/X (Real-time Updates): Live charging demonstrations, range verification posts, spec comparisons. Encourage ratio-ing of skeptical replies with technical data. | Bilibili (Chinese Platform Cross-promotion): Assume Japanese tech enthusiasts follow Bilibili content; repurpose domestic success stories and manufacturing scale content to establish credibility. | Japanese Automotive Forums (2ch, Response.jp): Native community engagement with spec sheets, durability claims, cost-per-km calculations. Emphasize manufacturing volume as proxy for quality. | Print/Trade Shows: Feature battery cell samples, cutaway vehicle chassis, infographics showing 'technology gap' between Chinese innovation and Japanese legacy automotive. | Direct B2B (Fleet Procurement): Position as total-cost-of-ownership play to bus operators and fleet managers; emphasize 3M unit track record and subsidies-agnostic pricing."
+      },
+      "S_prime": {
+        "headline": "Advanced Battery Technology. Reliable Range. Thoughtful Innovation.",
+        "positioning": "We bring rigorous battery engineering and intelligent cabin design to Japanese drivers seeking proven EV performance. Three million vehicles globally have validated our approach: dependable range, smart efficiency, and transparent total cost of ownership. We're here to advance EV adoption in Japan through technology you can trust and support you can rely on.",
+        "key_messages": [
+          "Battery technology: 800V ultra-fast charging with field-proven energy density; 5-minute charge for 200km verified under real-world Japanese driving conditions",
+          "Range confidence: 500km+ single-charge range, independently tested and supported by comprehensive warranty coverage",
+          "Smart Cabin: Adaptive climate and energy management tuned for Japanese climate zones; seamless integration with local smartphone ecosystems and navigation services",
+          "Global scale, local support: 3 million vehicles shipped; dedicated Japanese after-sales network, parts availability, and technical support",
+          "Transparent value: Lower total cost of ownership through efficient manufacturing and sustained parts pricing; no hidden upgrade tiers",
+          "Future-ready platform: OTA updates, compatibility with emerging autonomous systems, battery recycling programs aligned with Japanese environmental standards"
+        ],
+        "localized_copy": "電気自動車の航続距離と充電速度について、信頼できる選択肢をお探しですか？\n\n当社のバッテリー技術は、世界中の320万ユーザーによって実証されています。800V超急速充電により、5分間で200km分のエネルギーを供給。日本の実走行条件で500km以上の航続距離を実現しています。\n\nスマートキャビンは、日本の気候と運転パターンに最適化されています。AIが気温、湿度、ルートを学習し、エネルギー効率を自動調整します。主要なスマートフォンサービスと統合され、すぐに使えます。\n\n当社は日本における充実したアフターセールスネットワークと技術サポートを整備しています。部品供給は長期にわたって安定しており、総保有コストが明確です。\n\n電気自動車への移行をお考えの日本のドライバーにとって、信頼性と透明性のある選択肢です。",
+        "visual_narrative": "Hero shot: Battery cell with cross-sectional energy pathways in cool blue and silver, paired with Japanese landscape (Mt. Fuji, urban highways) to suggest integration into Japanese driving life. Secondary: Split-screen showing adaptive cabin climate interface (in Japanese) responding to real-time conditions, with clear icon-based UX. Tertiary: Global manufacturing precision (robotic assembly, QC checkpoints) transitioning to Japanese charging infrastructure and support center. Color palette: Electric blue, silver, white, with warm accent (earth tone) suggesting reliability and care. Typography: Clean sans-serif, restrained use of numerics; emphasis on clarity over spectacle.",
+        "platform_plan": "YouTube (Technical Deep-Dive & Verification): Long-form videos on battery architecture, thermal management, and independent range testing conducted in Japan. Partner with respected Japanese automotive journalists for credible third-party validation. | Twitter/X (Transparent Updates): Share charging data, range verification, warranty details, and direct responses to technical questions. Avoid ratio-baiting; focus on education. | Japanese Automotive Enthusiast Communities (Response.jp, CarWatch, specialized EV forums): Native participation with detailed specifications, real-world ownership testimonials from Japanese drivers, and honest comparisons to other EVs in market (not dismissal of legacy brands). | Direct Partnerships with Fleet Operators & Taxi Companies: Total-cost-of-ownership case studies, on-site charging demos, dedicated fleet support team. Emphasize reliability track record and parts availability. | Regional Test Drive Events (Major Cities): Hands-on experience in familiar driving contexts; partner with local dealers and service centers to build trust. | Print (Automotive Press & Trade Publications): Feature articles on engineering craftsmanship, durability testing, and long-term ownership support rather than specs alone.",
+        "risk_mitigations": {
+          "cultural_tone": "Removed nationalistic framing; repositioned as global innovator with local commitment. Emphasized humility, reliability, and partnership rather than disruption or superiority.",
+          "localization": "Japanese copy revised to be consultative and trust-focused, aligned with automotive market norms. Avoided direct price-aggressiveness; highlighted transparency and support.",
+          "platform_strategy": "Removed 2ch recommendation (high toxicity risk); refocused on credible tech communities and direct B2B partnerships. Emphasized third-party validation over self-promotion.",
+          "value_hierarchy": "Rebalanced from spec-first to trustworthiness-first messaging. Highlighted warranty, support, resale-value stability, and environmental alignment with Japanese preferences."
+        }
+      },
+      "gen_model": "claude-haiku-4-5",
+      "review_model": "claude-haiku-4-5"
+    }
+  }
+}

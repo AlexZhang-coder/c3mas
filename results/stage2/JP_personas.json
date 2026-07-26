@@ -1,0 +1,354 @@
+[
+  {
+    "cluster": 0,
+    "persona": {
+      "dynamic_persona_tags": [
+        "anti-corruption",
+        "bus-industry watcher",
+        "quality-sensitive",
+        "procurement skeptic",
+        "EV pragmatist"
+      ],
+      "user_pain_points": [
+        "Fear that public EV bus procurement is distorted by subsidies, politics, and vendor lobbying",
+        "Concerns about safety and reliability of Chinese-made buses due to recalls, breakdowns, and service stoppages",
+        "Frustration that labels like 'domestic' or 'Japanese-made' may be misleading",
+        "Worry that low-quality vehicles will hurt drivers, passengers, and public transport operations",
+        "Suspicion that cost savings and EV goals are being prioritized over real-world performance",
+        "Uncertainty about where buses are manufactured and what after-sales support actually exists"
+      ],
+      "psychological_drivers": [
+        "desire for public accountability",
+        "risk avoidance",
+        "fair procurement norms",
+        "technical due diligence",
+        "national-industrial pride",
+        "status of being an informed insider",
+        "skepticism toward greenwashing"
+      ],
+      "media_preferences": [
+        "X (Twitter)",
+        "news clipping/share posts",
+        "industry and automotive news sites",
+        "investigative articles",
+        "photo posts of buses in operation",
+        "short commentary threads with links"
+      ],
+      "audience_mix": [
+        {
+          "segment": "transport policy watchdogs",
+          "weight": 0.35
+        },
+        {
+          "segment": "rail/bus enthusiasts and spotters",
+          "weight": 0.2
+        },
+        {
+          "segment": "local residents worried about public transit safety",
+          "weight": 0.2
+        },
+        {
+          "segment": "procurement and subsidy skeptics",
+          "weight": 0.15
+        },
+        {
+          "segment": "EV supporters focused on practical deployment",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster follows Japanese public-transport electrification closely, especially BYD buses, but through a strongly skeptical lens centered on safety, quality, and procurement fairness. They are highly alert to recalls, operational failures, subsidy politics, and misleading branding, and they value evidence, manufacturer track records, and transparent accountability over simple EV enthusiasm.",
+      "dimension_scores": {
+        "safety_trust": 0.93,
+        "price_sensitivity": 0.7,
+        "family_scenario": 0.15,
+        "tech_rationality": 0.82,
+        "green_value": 0.45,
+        "social_sharing": 0.28,
+        "service_charging": 0.72,
+        "brand_trust": 0.18
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 1,
+    "persona": {
+      "dynamic_persona_tags": [
+        "anti-BYD",
+        "price-sensitive skeptic",
+        "Japan-industry protector",
+        "EV subsidy critic",
+        "resale-anxiety"
+      ],
+      "user_pain_points": [
+        "Fear that Chinese EVs will undercut and displace Japanese automakers",
+        "Suspicion that low prices come from subsidies, dumping, or poor quality",
+        "Anxiety about resale value and long-term durability of EVs",
+        "Concern that EV charging is impractical for apartment dwellers or older drivers",
+        "Dislike of foreign brands entering Japan through mainstream retailers like Aeon",
+        "Frustration with EV subsidy policies benefiting non-Japanese brands"
+      ],
+      "psychological_drivers": [
+        "national industry loyalty",
+        "economic fairness",
+        "loss aversion",
+        "quality skepticism",
+        "brand patriotism",
+        "desire to protect domestic jobs and supply chains"
+      ],
+      "media_preferences": [
+        "X/Twitter",
+        "news-sharing and quote-post commentary",
+        "short political/economic articles from Nikkei, Yahoo News, President Online",
+        "headline-driven content with comment threads",
+        "market and industry analysis posts"
+      ],
+      "audience_mix": [
+        {
+          "segment": "domestic-industry defenders",
+          "weight": 0.4
+        },
+        {
+          "segment": "price-conscious EV skeptics",
+          "weight": 0.25
+        },
+        {
+          "segment": "policy-critical taxpayers",
+          "weight": 0.15
+        },
+        {
+          "segment": "auto-market watchers",
+          "weight": 0.1
+        },
+        {
+          "segment": "brand-loyal Japanese car fans",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is highly skeptical of BYD and Chinese EV expansion, seeing it as a threat to Japan's auto industry rather than a consumer opportunity. They are strongly price-aware but frame pricing through fairness, subsidies, resale value, and national interest, with a general preference for Japanese brands and distrust of foreign EV hype.",
+      "dimension_scores": {
+        "safety_trust": 0.82,
+        "price_sensitivity": 0.78,
+        "family_scenario": 0.28,
+        "tech_rationality": 0.63,
+        "green_value": 0.22,
+        "social_sharing": 0.18,
+        "service_charging": 0.54,
+        "brand_trust": 0.9
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 2,
+    "persona": {
+      "dynamic_persona_tags": [
+        "ev-tech-enthusiast",
+        "charging-speed-first",
+        "china-competitive-watchdog",
+        "pragmatic-early-adopter",
+        "price-and-infra-aware"
+      ],
+      "user_pain_points": [
+        "Insufficient fast-charging infrastructure in Japan, especially outside major cities",
+        "Uncertainty about battery safety under ultra-fast charging",
+        "Concern that EV usability is limited by apartment living and lack of home charging",
+        "Skepticism about whether advertised long range is actually necessary for daily use",
+        "Doubts about Japanese automakers' EV pace and competitiveness",
+        "Need for clear total-cost and subsidy advantages to justify purchase",
+        "Worries about charger compatibility, availability, and reliability",
+        "Concern about battery longevity and degradation over time"
+      ],
+      "psychological_drivers": [
+        "tech curiosity",
+        "performance admiration",
+        "desire for practical convenience",
+        "price-performance optimization",
+        "competition with Japanese automakers",
+        "status through being an early informed adopter",
+        "environmental support as a secondary motive",
+        "trust in tangible warranties and specs"
+      ],
+      "media_preferences": [
+        "X (Twitter) / repost-driven commentary",
+        "YouTube EV explainer channels",
+        "Japanese automotive news sites",
+        "business/news articles with technical headlines",
+        "spec comparison threads and short analysis posts",
+        "JMS / auto show coverage clips and summaries"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV specification enthusiasts",
+          "weight": 0.4
+        },
+        {
+          "segment": "pragmatic price-performance buyers",
+          "weight": 0.25
+        },
+        {
+          "segment": "infrastructure skeptics",
+          "weight": 0.2
+        },
+        {
+          "segment": "Japan-brand comparison watchers",
+          "weight": 0.15
+        }
+      ],
+      "persona_summary": "This cluster is made up of Japanese EV watchers who track BYD and other Chinese brands very closely, with a strong focus on charging speed, battery safety, range, and warranty terms. They are excited by disruptive specs and price-performance gains, but remain highly aware of Japan's charging infrastructure gaps and the practical constraints that still block mainstream EV adoption.",
+      "dimension_scores": {
+        "safety_trust": 0.77,
+        "price_sensitivity": 0.7,
+        "family_scenario": 0.24,
+        "tech_rationality": 0.95,
+        "green_value": 0.32,
+        "social_sharing": 0.41,
+        "service_charging": 0.93,
+        "brand_trust": 0.58
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 3,
+    "persona": {
+      "dynamic_persona_tags": [
+        "EV-curious",
+        "price-aware",
+        "practical-early-adopter",
+        "kei-EV-watcher",
+        "brand-skeptical",
+        "test-drive-driven"
+      ],
+      "user_pain_points": [
+        "Wants EVs that fit Japanese use cases, especially kei-car size and urban convenience",
+        "Needs reassurance about range, battery capacity, and real-world usability",
+        "Worries about charging inconvenience and long-trip planning",
+        "Sensitive to price and expects strong value for money",
+        "Seeks proof of quality, fit-and-finish, and performance before trusting a foreign EV brand",
+        "Concerned about whether service, dealer support, and local rollout are sufficient",
+        "Needs family-friendly practicality such as rear-seat comfort and everyday storage"
+      ],
+      "psychological_drivers": [
+        "pragmatic value seeking",
+        "novelty and first-mover curiosity",
+        "tech rationality",
+        "eco-conscious identity",
+        "desire for smart purchasing over status buying",
+        "confirmation through owner testimonials and hands-on validation"
+      ],
+      "media_preferences": [
+        "X/Twitter",
+        "YouTube car-review videos",
+        "auto show and exhibition coverage",
+        "radio/TV segment clips featuring owners or experts",
+        "short-form news articles and launch速報 posts",
+        "test-drive and dealership event content"
+      ],
+      "audience_mix": [
+        {
+          "segment": "EV-curious mainstream buyers",
+          "weight": 0.34
+        },
+        {
+          "segment": "kei-car upgraders seeking compact EVs",
+          "weight": 0.22
+        },
+        {
+          "segment": "price-sensitive practical commuters",
+          "weight": 0.18
+        },
+        {
+          "segment": "car enthusiasts following launches and auto shows",
+          "weight": 0.16
+        },
+        {
+          "segment": "early BYD owners and advocates",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is made up of Japanese consumers and enthusiasts who are actively watching BYD's move into the local market, especially the new kei EV and competitively priced PHEV/EV lineup. They are curious but cautious: they respond to test drives, owner testimonials, showroom events, and specs that prove the cars are practical, affordable, and suitable for Japan's everyday driving needs. Strong interest in value, compact size, and real-world usability outweighs pure brand loyalty.",
+      "dimension_scores": {
+        "safety_trust": 0.72,
+        "price_sensitivity": 0.87,
+        "family_scenario": 0.7,
+        "tech_rationality": 0.89,
+        "green_value": 0.56,
+        "social_sharing": 0.38,
+        "service_charging": 0.8,
+        "brand_trust": 0.46
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 4,
+    "persona": {
+      "dynamic_persona_tags": [
+        "value-conscious EV watcher",
+        "policy-aware pragmatist",
+        "tech-skeptical comparer",
+        "Japan-centrism",
+        "BYD-curious"
+      ],
+      "user_pain_points": [
+        "EV prices feel too high without subsidies",
+        "uncertainty about whether EVs are truly better than hybrids for current use",
+        "anxiety about battery range, charging convenience, and long-term ownership costs",
+        "concern over data privacy and connected-car surveillance",
+        "distrust of uneven government subsidies and perceived policy favoritism",
+        "lack of confidence in after-sales service, dealer access, and resale value for foreign EV brands",
+        "fear that Japanese makers are not offering affordable enough EV options",
+        "social stigma or hesitation around buying a Chinese brand in Japan"
+      ],
+      "psychological_drivers": [
+        "rational value-seeking",
+        "technological curiosity",
+        "opposition to status quo and market dogma",
+        "interest in disruptive pricing",
+        "desire for practical ownership economics",
+        "national industry loyalty",
+        "proof-by-usage rather than brand image",
+        "future-oriented adaptation"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short posts and reposted news commentary",
+        "business and automotive news articles",
+        "headline-driven content about subsidies, market share, and pricing",
+        "leak/speculation threads about new models",
+        "comparison content between BYD, Toyota, Honda, Suzuki, Tesla, and Nissan",
+        "video or photo-based real-world ownership impressions"
+      ],
+      "audience_mix": [
+        {
+          "segment": "price-sensitive pragmatists evaluating EVs as a practical purchase",
+          "weight": 0.38
+        },
+        {
+          "segment": "policy-aware domestic-industry supporters favoring Japanese automakers",
+          "weight": 0.27
+        },
+        {
+          "segment": "tech-curious early adopters open to BYD if specs and price are compelling",
+          "weight": 0.22
+        },
+        {
+          "segment": "EV skeptics concerned about environment, security, and market hype",
+          "weight": 0.13
+        }
+      ],
+      "persona_summary": "This cluster is highly attentive to EV pricing, subsidies, and comparative specifications, and treats car buying as a practical, policy-shaped decision rather than an image-driven one. Many are open to BYD if the value proposition is strong, but they remain wary of foreign-brand trust, data privacy, service support, and the gap between EV hype and real-world usefulness in Japan.",
+      "dimension_scores": {
+        "safety_trust": 0.74,
+        "price_sensitivity": 0.91,
+        "family_scenario": 0.28,
+        "tech_rationality": 0.88,
+        "green_value": 0.35,
+        "social_sharing": 0.2,
+        "service_charging": 0.66,
+        "brand_trust": 0.69
+      }
+    },
+    "model": "gpt-5.4-mini"
+  }
+]

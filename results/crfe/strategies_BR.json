@@ -1,0 +1,107 @@
+{
+  "market": "BR",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "中国智造，电动新梦，登陆巴西",
+        "positioning": "以中国领先新能源技术和规模化制造能力，为巴西用户带来更高配置、更强智能、更大续航、更具价值感的新能源车型；强调“技术、品质、价格、未来感”四位一体，快速建立新品牌认知与高端科技心智。",
+        "key_messages": [
+          "中国领先新能源技术，成熟可靠，全球验证",
+          "超高性价比：同级更高配置、更长续航、更强性能",
+          "快充、智能座舱、智能驾驶辅助，一步到位",
+          "品质、安全、耐久，品牌和服务体系持续升级",
+          "中国智造，代表未来出行新方向",
+          "不仅是电动车，更是梦想座驾与时代选择"
+        ],
+        "localized_copy": "Novo sonho elétrico, agora no Brasil.\n\nTecnologia NEV líder da China.\nMais autonomia. Mais inteligência. Mais valor.\n\nConstruído com escala de fabricação chinesa e inovação avançada, trazendo um novo padrão de mobilidade elétrica para o mercado brasileiro.\n\nPreço competitivo, configuração superior, carregamento rápido e experiência inteligente.\n\nChina Smart Manufacturing.\nNova energia. Novo futuro.\n\nNão é apenas um carro elétrico.\nÉ o novo sonho do Brasil.",
+        "visual_narrative": "Abertura com cenas de cidade moderna, trânsito urbano e jovens profissionais olhando para o carro com expressão de admiração. Close no design exterior, teto panorâmico, luzes futuristas, tela central grande e animação de interface inteligente. Sequência de demonstração de autonomia, carregamento rápido e assistência inteligente. Inserir cenas de fábrica em grande escala, linhas de produção avançadas e robôs industriais para reforçar força tecnológica e capacidade. Final com carro em estrada aberta ao pôr do sol, acompanhado de slogan de sonho e futuro. Tom visual premium, tecnológico, aspiracional, com forte ênfase em specs e escala.",
+        "platform_plan": "1) Douyin/TikTok-style short video: 15s/30s cuts focusing on spec reveal, fast charging, range, and “China tech” proof points.\n2) Instagram Reels and Stories: meme-friendly creative around price/value/status, comparing “more car for less” in a bold, direct way.\n3) Facebook feed + groups: explain pricing, trims, warranty, charging, and service network in a straightforward product-first format.\n4) YouTube bumper + long-form review seeding: tech demo, factory footage, battery safety, and feature deep-dives.\n5) Uber/ride-hailing context creatives: position the car as premium-looking and modern for drivers and passengers, emphasizing comfort and presence.\n6) KOL/KOC seeding: EV enthusiasts, value seekers, and tech creators to repeat core message of affordability, durability, and Chinese innovation.\n7) Launch microsite and lead form: prioritize configuration comparison, finance/price entry, range calculator, and booking CTA."
+      },
+      "S_prime": {
+        "headline": "Tecnologia elétrica global, feita para o Brasil",
+        "positioning": "Posicionar o novo NEV como uma opção moderna, conectada e competitiva para o mercado brasileiro, combinando tecnologia elétrica, boa autonomia, segurança, conforto e um pacote de valor claro. Evitar comparações que soem arrogantes ou centradas na origem chinesa; destacar adaptação ao uso real no Brasil, confiança, assistência local, garantia e experiência de compra simples. O foco deve ser em benefício concreto para o consumidor brasileiro: eficiência, praticidade, design, conectividade e custo total de uso.",
+        "key_messages": [
+          "Tecnologia elétrica avançada com foco em uso real no dia a dia brasileiro",
+          "Boa autonomia, carregamento rápido e eficiência para cidade e estrada",
+          "Conforto, conectividade e assistência à condução em um pacote equilibrado",
+          "Segurança, durabilidade e garantia com suporte local em expansão",
+          "Ótima relação entre conteúdo, tecnologia e custo total de propriedade",
+          "Design moderno e experiência digital pensados para mobilidade contemporânea",
+          "Uma nova opção de mobilidade elétrica, com proposta clara de valor para o Brasil"
+        ],
+        "localized_copy": "Nova energia para o seu dia a dia no Brasil.\n\nUm carro elétrico com tecnologia avançada, boa autonomia e experiência inteligente.\nMais praticidade para a rotina, mais conforto para viajar, mais eficiência para rodar.\n\nDesenvolvido com processos industriais modernos e pensado para entregar valor real ao consumidor brasileiro.\n\nCarregamento rápido, recursos conectados e pacote completo de segurança e conveniência.\n\nTecnologia global. Experiência local.\n\nNão é apenas um carro elétrico.\nÉ uma nova opção de mobilidade para o Brasil.",
+        "visual_narrative": "Abrir com cenas de uso cotidiano no Brasil: deslocamento urbano, família, trabalho, compras, apps de mobilidade e estrada no fim de semana. Mostrar o carro em ambientes brasileiros diversos, como centros urbanos, avenidas, litoral e rotas rodoviárias, reforçando adequação ao clima e à rotina local. Destacar design, interior, tela, conectividade, carregamento e assistência à condução com linguagem visual clara e elegante. Incluir imagens de serviço, concessionária, pós-venda e suporte para transmitir confiança. Se houver imagens de fábrica, usá-las de forma moderada e contextual, como prova de qualidade e processo industrial, sem exagero em escala ou tom de superioridade. Finalizar com o carro em movimento no Brasil, em cena aspiracional, mas próxima do cotidiano, com sensação de praticidade, tecnologia e confiança.",
+        "platform_plan": "1) TikTok/Instagram Reels: vídeos curtos e diretos mostrando autonomia, carregamento, conectividade e uso real no dia a dia, com linguagem leve e natural em PT-BR.\n2) Instagram Stories e carrosséis: explicar versões, equipamentos, garantia, rede de atendimento e custo-benefício com visual simples e comparações objetivas, sem tom agressivo.\n3) Facebook e comunidades automotivas: conteúdos informativos sobre ficha técnica, segurança, manutenção, financiamento e dúvidas frequentes.\n4) YouTube: reviews, testes de autonomia, explicações de tecnologia, segurança da bateria e vídeos com criadores locais de confiança.\n5) Parcerias com creators e mídia automotiva: foco em credibilidade, experiência de uso e adequação ao mercado brasileiro, evitando termos técnicos sem explicação.\n6) Contexto de aplicativos de mobilidade e uso urbano: criativos que mostrem conforto, economia de uso e modernidade, sem limitar o carro a um público de motorista de app.\n7) Microsite e landing page: simulador de autonomia, comparativo de versões, conteúdo de pós-venda, perguntas frequentes e CTA claro para test-drive e contato com concessionária."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "BYD Technology & Brand Day｜Battery Beyond Limits, Range Beyond Imagination, Smart Cabin for the Future",
+        "positioning": "Use China HQ’s proven technology-first brand-day playbook to establish BYD as the benchmark of new-energy innovation in Brazil, centering on battery safety, long range, fast charging, and a smart cabin experience that proves Chinese technology is leading the global NEV era.",
+        "key_messages": [
+          "Blade Battery safety is the foundation; safety, durability, and reliability speak for themselves.",
+          "High range and fast charging solve daily anxiety and make electric cars truly usable.",
+          "Smart cabin, intelligent connectivity, and comfortable premium feeling upgrade the user experience.",
+          "BYD brings China’s mature NEV technology and scale advantages to Brazil with stronger value.",
+          "Brand-day launches should create a dream narrative: from making cars to defining the future of mobility."
+        ],
+        "localized_copy": "BYD Technology & Brand Day\n\nA bateria é o coração. A segurança é a base.\nA autonomia é mais longa. O carregamento é mais rápido.\nO cockpit inteligente é mais avançado. A experiência é mais premium.\n\nTecnologia de bateria líder, segurança de verdade.\nAutonomia para ir mais longe, tranquilidade para cada dia.\nCabine inteligente com sensação de futuro, conectividade e conforto em um novo nível.\n\nBYD traz para o Brasil a tecnologia NEV já madura da China.\nEscala, inovação e valor. Mais tecnologia pelo preço certo.\n\nEscolha a evolução.\nEscolha a próxima era da mobilidade.\nBYD — construindo o sonho elétrico.",
+        "visual_narrative": "Open with a dramatic battery cutaway and macro shots of the Blade Battery structure, then transition to range visualization on highways and city streets with large numeric overlays. Follow with a futuristic smart-cabin sequence: large rotating screen, voice assistant interaction, ambient lighting, seat comfort, and connected navigation. Use a premium blue-and-silver visual system, floating UI graphics, and high-tech motion effects. End with a brand-stage hero shot and a group of diverse urban consumers looking at the car as a symbol of progress, innovation, and status.",
+        "platform_plan": "Primary launch on Instagram, TikTok, YouTube, and Facebook with short hero films, battery explainer clips, and smart-cabin feature reels. Use live-streamed brand-day keynote content cut into snackable highlights for social distribution. Add creator seeding with tech, auto, and value-focused opinion leaders to repeat battery safety, range, and charging talking points. Run paid media with carousel creatives comparing range, charging, and cabin tech. Support with remarketing assets featuring price/value framing and version-selection messages for different buyer groups. Publish one long-form flagship video plus multiple derivative cuts optimized for feed, stories, and short-video formats."
+      },
+      "S_prime": {
+        "headline": "BYD Technology & Brand Day｜Mais autonomia, mais segurança, mais inteligência para o dia a dia",
+        "positioning": "Use a technology-led brand-day format adapted to Brazil’s market expectations: practical benefits, clear proof points, and an inclusive tone. Present BYD as a partner in everyday mobility in Brazil, highlighting battery safety, real-world range, fast charging, and smart-cabin comfort in a way that feels credible, accessible, and locally relevant—not overly grandiose or overly centered on origin-country claims. The emphasis should be on how the technology improves daily life for Brazilian drivers, families, and fleet users, with value, reliability, and trust as the core story.",
+        "key_messages": [
+          "Blade Battery safety and durability are key proof points; explain them in clear, accessible language with facts and demonstrations.",
+          "Real-world range and fast charging help reduce planning anxiety and support commuting, errands, and weekend trips.",
+          "Smart-cabin technology should be framed as useful, intuitive, and comfortable, not just futuristic.",
+          "Offer a strong value proposition: advanced technology, competitive ownership experience, and practical benefits for Brazil.",
+          "Position the event as a forward-looking mobility experience built for Brazilian roads, routines, and expectations.",
+          "Keep the narrative inspiring, but grounded in everyday usefulness, safety, and confidence."
+        ],
+        "localized_copy": "BYD Technology & Brand Day\n\nMais autonomia para o seu dia.\nMais segurança para sua tranquilidade.\nMais inteligência para dirigir com conforto.\n\nBateria com tecnologia avançada, segurança que inspira confiança.\nAutonomia para a rotina, para a cidade e para a estrada.\nCarregamento rápido e cabine inteligente para uma experiência mais prática, conectada e confortável.\n\nTecnologia que faz sentido no dia a dia no Brasil.\nMais eficiência, mais valor e uma experiência pensada para quem quer evoluir na mobilidade.\n\nBYD — tecnologia para ir além, com confiança.",
+        "visual_narrative": "Open with a clean, credible battery safety and structure reveal, using close-up technical visuals and simple on-screen labels. Move into real Brazilian driving contexts: urban commutes, highway stretches, shopping runs, family trips, and ride-share or fleet use cases to show range in everyday situations. Use range visuals that feel realistic and informative rather than exaggerated, with clear numbers and charging scenes that emphasize convenience. Transition to the smart cabin with natural interactions: voice control, navigation, connectivity, climate comfort, and seating ergonomics shown in a calm, premium but approachable way. Keep the color palette modern and refined, but avoid excessive sci-fi effects; favor clarity, trust, and usability. End with a warm group scene featuring diverse Brazilian consumers, families, and professionals experiencing the car as a practical step forward in mobility, not as a status symbol.",
+        "platform_plan": "Launch primarily on Instagram, TikTok, YouTube, and Facebook with a mix of short hero films, practical explainer clips, and smart-cabin demos. Use live keynote highlights, but edit them into concise segments that focus on benefits, proof points, and use cases rather than long technical speeches. Partner with Brazilian creators in auto, technology, sustainability, and everyday consumer segments to explain battery safety, range, charging, and cabin features in a relatable way. Run paid media with carousel and video assets that compare practical benefits such as range, charging convenience, and feature usability, avoiding aggressive claims or jargon-heavy messaging. Include remarketing content tailored to different needs—urban commuting, family use, and cost-conscious buyers—with clear value framing and simple calls to action. Publish one flagship video plus adapted cuts for feed, stories, and short-video formats, all localized in Portuguese and aligned to Brazilian media habits."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "BYD Carnaval de Tecnologia: Dirija o Futuro, Aproveite o Preço Festa",
+        "positioning": "Campanha sazonal de festival para o mercado brasileiro, posicionando BYD como a escolha inteligente de nova energia com tecnologia líder, grande escala, segurança e valor acessível. Enfatizar a força da marca, a confiança de fabricação em escala e a vantagem de preço durante a temporada festiva, com linguagem aspiracional de sonho e futuro.",
+        "key_messages": [
+          "Tecnologia líder de nova energia, dirigindo a próxima era.",
+          "Grande escala de fabricação, qualidade estável e confiança de marca.",
+          "Preço-festa por tempo limitado, mais acessível para entrar no mundo elétrico.",
+          "Autonomia, carregamento e inteligência do veículo para uso diário.",
+          "Segurança, reputação e durabilidade como base de escolha.",
+          "Uma opção moderna e com status para a temporada de celebração."
+        ],
+        "localized_copy": "Neste Carnaval, entre no futuro com BYD.\n\nTecnologia líder, qualidade em grande escala, segurança confiável.\nPreço festa por tempo limitado, para realizar o sonho do carro elétrico mais cedo.\n\nBYD Dolphin, BYD Song, BYD Seal — escolha o modelo que combina com você.\nMais economia, mais inteligência, mais energia nova.\n\nDirija um carro que chama atenção no festival, na rua e no dia a dia.\nBYD: de China para o mundo, tecnologia faz o sonho acontecer.",
+        "visual_narrative": "Abrir com cenas fortes de Carnaval em cores vibrantes, desfile, rua cheia e música alta. Um BYD elétrico aparece como protagonista, com cortes rápidos mostrando design, painel inteligente, carregamento e condução urbana. Inserir enquadramentos de grande fábrica, linhas de produção e controle de qualidade para reforçar escala e confiança. Mostrar pessoas jovens e famílias usando o carro em festa, em eventos e como carro de aplicativo com aparência premium. Final com tela de oferta sazonal, selo de preço especial e slogan de sonho futuro.",
+        "platform_plan": "TikTok, Instagram Reels e YouTube Shorts com cortes curtos de festa, preço e tecnologia. Facebook e Instagram feed para carrossel de modelos, versões e condição promocional. X para frases curtas, meme-driven e chamadas de impacto sobre preço, status e tecnologia. YouTube bumper e vídeo de 15s para alcance massivo. Conteúdo com foco em comparativo de tecnologia, autonomia, carregamento e oferta por tempo limitado durante o período festivo."
+      },
+      "S_prime": {
+        "headline": "BYD no Carnaval: tecnologia para seguir em frente",
+        "positioning": "Campanha sazonal para o mercado brasileiro, conectando BYD a um momento de celebração com leveza, energia e mobilidade inteligente. O foco deve ser conveniência no dia a dia, tecnologia útil, segurança e valor percebido, sem exagerar em promessas de status ou apelos que possam soar oportunistas. Usar uma linguagem próxima do jeito brasileiro de falar, com referência ao Carnaval de forma positiva, inclusiva e respeitosa, valorizando diversidade, festa e mobilidade urbana.",
+        "key_messages": [
+          "Tecnologia de nova ენერგia com foco em uso real no dia a dia.",
+          "Autonomia, carregamento e recursos inteligentes para a rotina urbana.",
+          "Segurança, qualidade e confiança na experiência com o veículo.",
+          "Condições promocionais de temporada de forma clara e transparente.",
+          "Design moderno e conforto para acompanhar a rotina e os momentos de celebração.",
+          "Uma escolha inteligente para quem quer evoluir na mobilidade."
+        ],
+        "localized_copy": "Neste Carnaval, a energia também vai para o seu caminho.\n\nCom BYD, você conta com tecnologia de nova energia, segurança e recursos pensados para o dia a dia.\nCondições especiais de temporada, com informações claras e benefícios reais.\n\nBYD Dolphin, BYD Song e BYD Seal: encontre o modelo que combina com a sua rotina.\nMais eficiência, mais tecnologia, mais liberdade para ir e vir.\n\nViva o Carnaval do seu jeito — e siga em frente com mais conforto, confiança e inovação.",
+        "visual_narrative": "Abrir com cenas de celebração brasileira de forma ampla e respeitosa: rua, bloco, família, amigos e cores vivas, sem caricaturas nem excesso de estereótipos. Integrar o carro naturalmente à vida urbana, mostrando deslocamentos para encontros, lazer e rotina. Destacar tecnologia com imagens claras do interior, painel, carregamento e assistência ao motorista. Incluir também cenas de uso cotidiano, como ida ao trabalho, compras e saída com a família, para evitar a sensação de que o carro só serve para festa. Se houver fábrica ou produção, mostrar como prova de qualidade e engenharia, sem tom de superioridade nacional. Encerrar com oferta sazonal discreta, visual limpo e mensagem de confiança.",
+        "platform_plan": "TikTok, Instagram Reels e YouTube Shorts com vídeos curtos e leves, priorizando lifestyle, tecnologia e uso real do veículo, sem depender de gírias, memes locais ou humor de difícil tradução. Instagram feed e Facebook para carrosséis com modelos, recursos, autonomia e condições promocionais apresentadas de forma objetiva. YouTube para vídeos de 15s e 30s com demonstração de produto e explicação simples dos benefícios. Evitar X com tom excessivamente promocional, provocativo ou baseado em trocadilhos; se usado, manter mensagens curtas e informativas. Adaptar CTAs para português natural do Brasil, com foco em conhecer, comparar e agendar test-drive durante a temporada."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    }
+  }
+}

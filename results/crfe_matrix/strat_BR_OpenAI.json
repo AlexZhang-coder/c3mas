@@ -1,0 +1,112 @@
+{
+  "market": "BR",
+  "gen_family": "OpenAI",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "中国智造，开启巴西新能源新梦想",
+        "positioning": "以中国领先新能源技术和规模化制造能力，向巴西市场推出一款兼具科技感、性价比与高配体验的全新NEV车型，主打“智能、可靠、敢享受”的中国品牌形象，强调大电池、快充、长续航、品质保障与全球热销背书，迅速建立高端但可负担的市场心智。",
+        "key_messages": [
+          "中国新能源技术领先，全球大规模验证，品质更稳定",
+          "高续航、快充、低能耗，满足巴西城市通勤与长途出行",
+          "更高配置、更强科技感，越级体验一步到位",
+          "价格具有竞争力，真正做到高配不高价",
+          "全球热销、口碑好，值得信赖的中国品牌新能源车",
+          "适合网约车、家庭升级、年轻人第一台新能源车",
+          "中国制造代表效率、创新和未来，给巴西带来更好的出行方式"
+        ],
+        "localized_copy": "中国智造，驶向巴西未来。\n\n全新中国品牌新能源车，带来更长续航、更快充电、更高配置。\n\n高科技，更智能；大空间，更舒适；强动力，更安心。\n\n这不是一台普通的车，而是一台面向未来的新能源作品。\n\n全球热销，中国实力，值得信赖。\n\n现在，巴西也能以更有竞争力的价格，拥有真正的新能源高级体验。\n\n选择新一代中国新能源，选择更好的生活方式。",
+        "visual_narrative": "以强烈的“中国智造”与科技感为核心视觉。开场用城市夜景、快速充电、流线型车身和数字化座舱切入，展示车辆在巴西街道、海边公路、城市高架和商业中心的多场景使用。重点镜头包括：超大中控屏、智能语音、快充补能、车内空间、行驶静谧性以及车主和网约车司机的“升级感”。画面整体采用高对比、明亮的未来感蓝色与银色调，穿插中国制造工厂、自动化产线、全球销量数字和“技术领先”信息图，突出规模、效率与实力。",
+        "platform_plan": "1）Instagram Reels / Stories：投放短视频，突出颜值、科技座舱、快充和“高配不高价”卖点，使用强烈字幕和数据点。2）TikTok：采用节奏快、炫技式剪辑，围绕“第一台新能源车”“网约车升级”“比同级更值”等话题传播。3）YouTube：发布品牌TVC和技术讲解视频，重点讲续航、充电、安全、全球销量与质保。4）Facebook：面向家庭与价格敏感用户做长图文与配置对比，强调性价比和使用成本。5）X：发布科技亮点、销量战报、工厂规模和品牌荣誉，强化中国技术实力与行业地位。6）与本地KOL和汽车媒体合作：安排试驾测评、充电体验和城市通勤挑战，集中输出“可靠、智能、好开、值得买”的信息。"
+      },
+      "S_prime": {
+        "headline": "Tecnologia inteligente, feita para o Brasil",
+        "positioning": "Apresentar o novo NEV da marca chinesa como uma opção moderna, eficiente e confiável para o mercado brasileiro, destacando tecnologia útil no dia a dia, boa autonomia, carregamento prático, segurança, conforto e custo-benefício. O posicionamento deve valorizar a adaptação ao uso no Brasil — trânsito urbano, viagens de fim de semana, clima variado e expectativas de assistência local — sem comparar de forma agressiva com concorrentes nem reforçar estereótipos sobre origem nacional. A proposta é construir confiança com linguagem clara, concreta e próxima do consumidor brasileiro, com foco em experiência real de uso, rede de suporte e valor percebido.",
+        "key_messages": [
+          "Tecnologia e eficiência pensadas para a rotina brasileira, com autonomia e carregamento que ajudam no uso diário e em viagens",
+          "Conforto, segurança e conectividade para diferentes perfis de uso: trabalho, família e deslocamentos urbanos",
+          "Boa relação entre conteúdo, desempenho e preço, com proposta de valor transparente",
+          "Design moderno e experiência de direção agradável, com recursos que facilitam o dia a dia",
+          "Compromisso com assistência local, garantia e comunicação clara sobre manutenção e pós-venda",
+          "Adequado para quem busca migrar para um veículo eletrificado com mais praticidade e menor custo de uso",
+          "Marca global com desenvolvimento e qualidade comprovados, apresentada de forma objetiva e respeitosa, sem exageros ou tom de superioridade"
+        ],
+        "localized_copy": "Tecnologia inteligente, feita para o Brasil.\n\nO novo NEV da marca chega para quem quer mais eficiência, conforto e praticidade no dia a dia.\n\nAutonomia para a rotina, recarga prática, conectividade útil e um pacote completo de segurança e tecnologia.\n\nUm carro pensado para acompanhar a cidade, a estrada e os seus planos — com experiência de uso moderna e custo-benefício competitivo.\n\nMais do que falar de futuro, ele entrega soluções reais para hoje.\n\nConheça uma nova forma de dirigir, com suporte local e uma proposta clara de valor para o mercado brasileiro.",
+        "visual_narrative": "Construir uma narrativa de uso real e cotidiano no Brasil, com imagens autênticas de cidades brasileiras, vias urbanas, deslocamentos de trabalho, shoppings, residências, pontos de recarga e viagens curtas de fim de semana. Mostrar o carro em contextos diversos, como uso familiar, deslocamento individual e atividades profissionais, sempre com pessoas brasileiras de perfis variados. Priorizar cenas de conforto, silêncio a bordo, facilidade de recarga, recursos de assistência ao motorista, espaço interno e interface intuitiva. O visual deve transmitir modernidade e confiança com estética limpa, contemporânea e calorosa, evitando excesso de símbolos nacionais, comparações de superioridade e mensagens que possam soar como propaganda genérica de \"tecnologia estrangeira superior\". Incluir informações sobre garantia, assistência e rede local de forma discreta e credível, sem sobrecarregar o público com números pouco contextualizados.",
+        "platform_plan": "1）Instagram Reels / Stories: conteúdos curtos com foco em rotina real, design, conectividade, segurança e recarga prática; usar legendas simples em português brasileiro e evitar excesso de termos técnicos sem explicação. 2）TikTok: vídeos dinâmicos com demonstrações concretas de uso, como recarga, espaço interno, tecnologia embarcada e facilidade no trânsito urbano; tom leve, natural e próximo do público brasileiro. 3）YouTube: vídeos explicativos e reviews aprofundados sobre autonomia, carregamento, segurança, custos de uso e experiência de direção, com linguagem clara e demonstrações reais no Brasil. 4）Facebook: conteúdos voltados para famílias e consumidores que pesquisam com cuidado, incluindo comparativos de funcionalidades, custo-benefício, garantia e pós-venda, sempre com tom informativo e não agressivo. 5）X: publicações objetivas sobre lançamentos, tecnologia, segurança, sustentabilidade e iniciativas da marca no país; evitar linguagem de \"ranking\", \"batalha\" ou afirmações grandiosas sem contexto local. 6）Parcerias com KOLs e mídia automotiva local: priorizar test drives em condições brasileiras, análise de recarga, consumo, conforto e assistência; incentivar avaliações honestas e didáticas, com foco em credibilidade, adaptação ao mercado e transparência."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "BYD Brand Day: Battery Power, Long Range, Smart Cabin — One Step Into the Future",
+        "positioning": "A technology-led brand day that shows BYD as the benchmark for new-energy vehicles through hard-core battery strength, class-leading range, and intelligent cabin experience. The event should emphasize scale, technical confidence, and the dream of upgrading family mobility with a smarter, more reliable EV lifestyle.",
+        "key_messages": [
+          "Blade Battery, safer and more reliable",
+          "Long range, less anxiety, go farther with one charge",
+          "Fast charging, more efficient energy replenishment",
+          "Smart cabin, voice interaction and intelligent control",
+          "High-tech, high value, the best choice for upgrading",
+          "Large-scale manufacturing and strong brand strength",
+          "Dream of a better electric life starts here"
+        ],
+        "localized_copy": "BYD Brand Day: bateria forte, autonomia longa, cabine inteligente.\n\nTecnologia de bateria de ponta, mais segurança e mais confiança.\nAutonomia de classe, para ir mais longe com uma só carga.\nCarregamento rápido, mais eficiência para o seu dia.\nCabine inteligente, controle por voz, interação inteligente, experiência mais avançada.\n\nBYD não é apenas um carro elétrico. É uma nova escolha de tecnologia, qualidade e futuro.\n\nPotência de bateria. Autonomia de bateria. Inteligência de cabine.\n\nA vida elétrica dos sonhos começa aqui.",
+        "visual_narrative": "Open with a dark, high-contrast hero shot of the vehicle and battery cutaway graphics. Transition into macro visuals of the battery pack, cells, thermal structure, and charging animation. Show long-distance driving scenes across highways and city routes to prove range confidence. Then move into a futuristic smart cabin with large central screen, voice commands, digital instrument cluster, and family/young professional use cases. Include scale shots of factories, production lines, engineering teams, and clean technical infographics to reinforce industrial strength and brand power. End with a proud cinematic reveal of the car in a premium urban night setting, framed as a dream upgrade and a new era of intelligent mobility.",
+        "platform_plan": "Hero film for YouTube and TV-style placements; short cutdowns for Instagram Reels, TikTok, and Facebook; product-spec carousel posts for Instagram and Facebook; battery and range explainer videos for YouTube Shorts and TikTok; live-streamed Brand Day product presentation on YouTube and Facebook; tech infographic posts for X and LinkedIn; meme-friendly teaser assets and quote cards to drive discussion; dealer and ambassador repost toolkit for WhatsApp communities and local fan pages."
+      },
+      "S_prime": {
+        "headline": "BYD Brand Day: Tecnologia, autonomia e conforto para o dia a dia",
+        "positioning": "Uma Brand Day com foco em tecnologia e experiência real de uso, apresentando a BYD como uma marca de mobilidade elétrica confiável e inovadora no mercado brasileiro. A comunicação deve valorizar autonomia, segurança da bateria, recarga eficiente e cabine inteligente de forma clara e próxima, sem exageros técnicos ou promessas absolutas. O tom deve conectar inovação a benefícios práticos para famílias, trabalho e deslocamentos urbanos e rodoviários no Brasil, reforçando qualidade, eficiência e prazer de dirigir.",
+        "key_messages": [
+          "Blade Battery: segurança, durabilidade e tecnologia de bateria avançada",
+          "Autonomia para o uso do dia a dia e para pegar estrada com mais tranquilidade",
+          "Recarga mais prática e eficiente para diferentes rotinas",
+          "Cabine inteligente com comandos de voz e conectividade que facilitam a vida",
+          "Tecnologia com conforto, qualidade e valor percebido",
+          "Produção em escala e engenharia forte como sinal de confiança e consistência",
+          "Mobilidade elétrica pensada para a realidade brasileira"
+        ],
+        "localized_copy": "BYD Brand Day: tecnologia, autonomia e conforto para o dia a dia.\n\nTecnologia de bateria avançada, com mais segurança e confiabilidade.\nAutonomia para rodar mais longe e seguir com tranquilidade.\nRecarga mais prática, para acompanhar a sua rotina.\nCabine inteligente, com comando de voz, conectividade e mais conveniência.\n\nA BYD une inovação, qualidade e uma experiência elétrica pensada para a vida real.\n\nMais tecnologia. Mais autonomia. Mais conforto.\n\nUma nova forma de viver a mobilidade elétrica no Brasil.",
+        "visual_narrative": "Abrir com um hero shot elegante do veículo em cenário urbano brasileiro, com luz natural ou entardecer, evitando clima excessivamente sombrio ou futurista distante. Em seguida, mostrar animações claras e didáticas da bateria, destacando segurança, estrutura e eficiência sem linguagem excessivamente técnica. Depois, apresentar cenas de uso cotidiano: trânsito urbano, deslocamentos de família, trabalho e viagens curtas ou médias, para reforçar autonomia com relevância prática. Inserir a cabine inteligente com pessoas reais em interações simples, como comando de voz, navegação e conectividade, valorizando conveniência e facilidade de uso. Incluir imagens de engenharia, produção e controle de qualidade com estética limpa e confiável, sem depender de imagens que soem grandiosas demais ou genéricas. Finalizar com uma cena otimista e premium do carro em ambiente urbano brasileiro, transmitindo confiança, tecnologia e uma nova experiência de mobilidade.",
+        "platform_plan": "Hero film para YouTube, TV e streaming; cortes curtos para Instagram Reels, TikTok e Facebook com foco em autonomia, recarga e cabine inteligente; carrosséis informativos para Instagram e Facebook com benefícios e recursos em linguagem simples; vídeos explicativos para YouTube Shorts e TikTok com demonstrações práticas de bateria, recarga e conectividade; apresentação ao vivo da Brand Day no YouTube, Facebook e LinkedIn com foco institucional e técnico acessível; posts de tecnologia e negócios para X e LinkedIn com dados claros e sem jargões excessivos; peças de teaser e cards de citações para comunidades, grupos de WhatsApp e redes de fãs com tom leve, local e compartilhável; kit para concessionárias e parceiros com materiais adaptados para atendimento presencial e digital."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "节日开新车，开出“巴西新生活”｜BYD假日限时礼遇",
+        "positioning": "借巴西本地节日/季节性消费节点，直接承接中国式“节日焕新”打法，强化BYD以技术、规模、价格力和新能源领先优势带来的“换新一步到位”心智，主打高性价比、快充、安心用车与品牌实力，做成节日限定的购车热潮。",
+        "key_messages": [
+          "节日就是换新的最好时机，开上BYD，开启更高品质的新生活。",
+          "中国新能源技术领先，电池、安全、续航、快充一站到位。",
+          "价格更有竞争力，真正把‘高科技’带到更普惠的出行体验。",
+          "大品牌、大规模、更成熟，售后、零部件、长期使用更安心。",
+          "适合想升级一台更体面、更有科技感、更适合节日出行的车主与网约车用户。",
+          "限时礼遇、节日补贴、置换升级，抓住这波机会，不要错过。"
+        ],
+        "localized_copy": "Festival de novo carro, novo começo da vida brasileira｜Oferta limitada de feriado BYD\n\nNeste feriado, troque seu carro e entre de uma vez no novo estilo de vida com BYD.\nTecnologia de nova energia líder, bateria segura, autonomia forte e carregamento rápido, tudo em um só carro.\nPreço mais competitivo, trazendo tecnologia de ponta para uma experiência de mobilidade mais acessível.\nGrande marca, grande escala, mais maturidade — uso de longo prazo, peças e pós-venda com mais tranquilidade.\nSe você quer um carro mais premium, mais tecnológico e mais adequado para as viagens do feriado, BYD é a escolha certa.\nOferta por tempo limitado, incentivo de festival, oportunidade de upgrade — aproveite agora e não perca.\n\nBYD Dolphin / BYD Song / BYD Seal\nTroca com bônus especial de feriado\nCondições especiais para compra e upgrade\n\nEntre no feriado com um carro novo. Entre no futuro com BYD.",
+        "visual_narrative": "Abrir com cenas de celebração de feriado no Brasil: família e jovens saindo para praia, churrasco e encontro em carro novo, com enquadramentos de carro brilhando sob luz de festival. Inserir cortes rápidos de bateria, plataforma, tela, carregamento e painel digital para reforçar tecnologia. 用大字标题突出“限时礼遇”“节日换新”“更高品质出行”. 结尾用车队出发、城市夜景和烟花/节庆灯光做收束，强化‘梦想新生活’的节日氛围与品牌规模感。",
+        "platform_plan": "1) Instagram Reels / TikTok / Facebook短视频：主推节日焕新、价格力、科技感，使用强节奏剪辑和大字字幕，快速展示车型与优惠。\n2) YouTube pre-roll：15s/30s版本，重点讲技术、续航、快充、售后安心与限时礼遇。\n3) X/Twitter：发节日促销海报、倒计时、价格/金融方案信息，强化‘不要错过’的抢购感。\n4) WhatsApp传播：销售顾问一对一转发节日购车海报、报价、置换方案与门店预约链接。\n5) 本地KOL/车评人合作：以“节日升级”“网约车更体面”“新能车更划算”为主题做测评和体验分享。\n6) 门店与试驾活动：节日限定试驾礼、打卡拍照点、车主提车仪式，制造集中到店和社交扩散。"
+      },
+      "S_prime": {
+        "headline": "Seu próximo carro, no clima do feriado no Brasil｜Oferta limitada BYD",
+        "positioning": "Aproveitar um momento festivo no Brasil para convidar o público a conhecer a BYD de forma local, leve e relevante, sem traduzir literalmente conceitos chineses de “renovação” ou “vida nova”. A campanha deve conectar mobilidade elétrica a benefícios concretos para o consumidor brasileiro — economia no uso, tecnologia, conforto, segurança, autonomia e praticidade no dia a dia e nas viagens de feriado — com tom positivo, inclusivo e natural para o mercado local. O foco é inspirar uma compra por valor percebido e experiência, evitando promessas genéricas, exagero de urgência ou linguagem que soe forçada, estrangeira ou elitista.",
+        "key_messages": [
+          "O feriado é uma boa oportunidade para trocar de carro com mais tranquilidade e conhecer uma experiência de mobilidade elétrica mais moderna.",
+          "BYD oferece tecnologia, autonomia, carregamento rápido e recursos de segurança pensados para o uso real no Brasil.",
+          "A proposta combina custo-benefício, conforto e praticidade para quem quer um carro para a rotina e também para viajar no feriado.",
+          "A marca traz estrutura, escala e uma rede em expansão, com foco em pós-venda, assistência e confiança no longo prazo.",
+          "A campanha conversa com famílias, casais, jovens profissionais e motoristas de aplicativo que buscam um carro mais econômico, tecnológico e bem equipado.",
+          "Condições especiais por tempo limitado, com ofertas e facilidades de compra que valem a pena consultar na concessionária."
+        ],
+        "localized_copy": "Seu próximo carro, no clima do feriado no Brasil｜Oferta limitada BYD\n\nNeste feriado, vale conhecer uma forma mais moderna de dirigir.\nCom a BYD, você encontra tecnologia elétrica, boa autonomia, carregamento rápido e mais conforto para a rotina e para a estrada.\n\nMais economia no uso, mais tecnologia a bordo e uma experiência de direção pensada para quem quer dar um passo à frente.\nUma marca com presença global, estrutura em crescimento e foco em confiança, assistência e pós-venda.\n\nSe você está pensando em trocar de carro, aproveitar o feriado pode ser o momento certo para comparar condições e descobrir qual BYD combina com seu estilo de vida.\n\nBYD Dolphin / BYD Song / BYD Seal\nCondições especiais por tempo limitado\nFacilidades para troca e financiamento\nAgende seu test-drive na concessionária\n\nComece o feriado com um carro novo. Descubra a experiência BYD.",
+        "visual_narrative": "Abrir com cenas autênticas de feriado no Brasil, mostrando situações variadas e inclusivas: família saindo para a praia, um casal fazendo viagem curta, amigos encontrando-se para almoço e um motorista de aplicativo usando o carro no dia a dia. Evitar símbolos de festa que possam parecer restritos a uma religião, região ou classe social. Usar tomadas do carro em contexto real de uso, com foco em conforto, espaço, conectividade, painel digital, assistência de condução, autonomia e carregamento. Inserir textos curtos em português com expressões naturais como “ofertas especiais”, “agende seu test-drive” e “condições limitadas”. Manter estética alegre e limpa, com luz de feriado e cidade brasileira, sem excesso de elementos de espetáculo. Encerrar com o carro em movimento na estrada ou na cidade, reforçando liberdade, praticidade e confiança, em vez de uma promessa abstrata de “nova vida”.",
+        "platform_plan": "1) Instagram Reels / TikTok / Facebook: vídeos curtos com cenas reais de uso no feriado, mostrando design, autonomia, conforto e economia. Legendas em português do Brasil, diretas e naturais, com CTA para test-drive e consulta de condições.\n2) YouTube pre-roll: versões de 15s e 30s com foco em benefícios concretos — tecnologia, carregamento, segurança, espaço e custo-benefício — sem excesso de jargão técnico.\n3) X / Threads: posts com ofertas, prazo da campanha, comparação de vantagens e chamada para visitar a concessionária, usando linguagem objetiva e local.\n4) WhatsApp: materiais simples para consultores e concessionárias compartilharem com clientes, incluindo convite para test-drive, condições especiais e contato direto.\n5) Influenciadores locais / creators automotivos: conteúdos de experiência real com o carro, destacando uso na cidade e em viagens curtas de feriado, com depoimentos espontâneos e linguagem brasileira.\n6) Concessionárias e eventos de test-drive: ações presenciais com atendimento acolhedor, demonstração de recursos do carro, oferta especial de feriado e facilidades para agendamento, priorizando experiência e confiança."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    }
+  }
+}

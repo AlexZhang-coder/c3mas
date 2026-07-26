@@ -1,0 +1,346 @@
+[
+  {
+    "cluster": 0,
+    "persona": {
+      "dynamic_persona_tags": [
+        "BYD-fixation",
+        "price-status ambivalence",
+        "anti-establishment humor",
+        "social-media memetic",
+        "EV-curious"
+      ],
+      "user_pain_points": [
+        "Perceived high price or 'overpriced' premium positioning",
+        "Concerns about reliability and warranty quality",
+        "Uncertainty about safety or reputation of BYD vehicles",
+        "Limited trust in brand claims and hype",
+        "Need to justify EV purchase against social criticism",
+        "Fear of being mocked for choosing a polarizing brand"
+      ],
+      "psychological_drivers": [
+        "Status signaling through owning a trendy EV",
+        "Desire to participate in viral online conversations",
+        "Curiosity about new tech and electric mobility",
+        "Social proof from seeing others buy BYD",
+        "Anti-elitist or contrarian identity",
+        "Expectation of financial upgrade or business success"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short posts and quote-tweets",
+        "Meme-heavy text/image content",
+        "Viral clips and screenshots",
+        "Comment-thread banter and hot-take discussions"
+      ],
+      "audience_mix": [
+        {
+          "segment": "meme-driven EV observers",
+          "weight": 0.34
+        },
+        {
+          "segment": "aspirational status buyers",
+          "weight": 0.22
+        },
+        {
+          "segment": "price-conscious skeptics",
+          "weight": 0.2
+        },
+        {
+          "segment": "brand-loyal BYD supporters",
+          "weight": 0.14
+        },
+        {
+          "segment": "anti-BYD critics/trollers",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster is highly oriented around BYD as a cultural shorthand: part punchline, part aspiration, part controversy. They engage through irony and social proof, treating the brand as both a status marker and a target for skepticism about price, quality, and legitimacy.",
+      "dimension_scores": {
+        "safety_trust": 0.62,
+        "price_sensitivity": 0.78,
+        "family_scenario": 0.18,
+        "tech_rationality": 0.45,
+        "green_value": 0.22,
+        "social_sharing": 0.94,
+        "service_charging": 0.21,
+        "brand_trust": 0.31
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 1,
+    "persona": {
+      "dynamic_persona_tags": [
+        "ev-early-adopter",
+        "BYD-defender",
+        "price-aware upgrader",
+        "tech-and-value seeker",
+        "China-brand watcher",
+        "Brazil-localization focused"
+      ],
+      "user_pain_points": [
+        "Concerns about whether EVs are truly affordable in Brazil after taxes and local market markups",
+        "Need for reliable charging infrastructure and faster charging options",
+        "Uncertainty about long-term brand durability and parts/service availability",
+        "Skepticism from others about Chinese car quality and factory plans in Brazil",
+        "Desire to compare EVs with Tesla and other global brands on performance and value",
+        "Need for practical models that fit urban commuting and family use",
+        "Waiting for clearer evidence that localized production lowers prices"
+      ],
+      "psychological_drivers": [
+        "Desire to own cutting-edge technology before others",
+        "Price-value optimization",
+        "National-development optimism around Brazilian manufacturing jobs",
+        "Status signaling through being first to adopt a fast-growing brand",
+        "Validation from market leadership numbers and sales wins",
+        "Trust built through local assembly and market expansion",
+        "Curiosity about performance, autonomy, and design"
+      ],
+      "media_preferences": [
+        "X/Twitter for automotive news and debate",
+        "Short news articles and headlines",
+        "Viral posts about sales rankings and brand comparisons",
+        "Tech/auto blog links and infographic-style summaries",
+        "Content about launches, factory updates, discounts, and charging infrastructure"
+      ],
+      "audience_mix": [
+        {
+          "segment": "urban EV intenders",
+          "weight": 0.4
+        },
+        {
+          "segment": "brand-comparison enthusiasts",
+          "weight": 0.2
+        },
+        {
+          "segment": "value-seeking early adopters",
+          "weight": 0.2
+        },
+        {
+          "segment": "Brazil-localization supporters",
+          "weight": 0.1
+        },
+        {
+          "segment": "performance/status fans",
+          "weight": 0.1
+        }
+      ],
+      "persona_summary": "This cluster follows the EV market closely and is highly engaged with BYD’s rise in Brazil, especially sales leadership, local factory news, and price cuts. They are pragmatic but enthusiastic: they want affordable, tech-forward electric cars with strong autonomy, credible charging support, and proof that Chinese brands can win on quality and trust in the Brazilian market.",
+      "dimension_scores": {
+        "safety_trust": 0.58,
+        "price_sensitivity": 0.88,
+        "family_scenario": 0.34,
+        "tech_rationality": 0.9,
+        "green_value": 0.62,
+        "social_sharing": 0.73,
+        "service_charging": 0.77,
+        "brand_trust": 0.64
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 2,
+    "persona": {
+      "dynamic_persona_tags": [
+        "pro-industry nationalist",
+        "BYD-curious",
+        "politically polarized",
+        "tech-progress optimist",
+        "price-aware skeptic",
+        "regional-development watcher"
+      ],
+      "user_pain_points": [
+        "Concerns about whether Chinese EVs are truly affordable for the Brazilian market",
+        "Doubts about local job creation versus imported labor and semi-finished vehicles",
+        "Suspicion of government favoritism, subsidies, and corporate-political deals",
+        "Uncertainty about charging infrastructure availability and rollout speed",
+        "Questions about service quality, after-sales support, and long-term reliability",
+        "Frustration with polarized misinformation and ideological arguments around the brand"
+      ],
+      "psychological_drivers": [
+        "national development pride",
+        "desire for economic modernization",
+        "support for reindustrialization and local employment",
+        "status through association with innovation and large investment projects",
+        "skepticism toward elites and mainstream political/media narratives",
+        "pragmatic interest in technology adoption if it benefits the country"
+      ],
+      "media_preferences": [
+        "X/Twitter political commentary and live reaction threads",
+        "news clips and headline-driven posts",
+        "short viral commentary with strong opinions",
+        "TV/news talk-show segments",
+        "event photos and influencer/celebrity brand appearances",
+        "local city/region-specific updates"
+      ],
+      "audience_mix": [
+        {
+          "segment": "pro-government industrial policy supporters",
+          "weight": 0.38
+        },
+        {
+          "segment": "politically skeptical BYD detractors",
+          "weight": 0.27
+        },
+        {
+          "segment": "market-realism EV skeptics",
+          "weight": 0.18
+        },
+        {
+          "segment": "brand-curious urban observers",
+          "weight": 0.12
+        },
+        {
+          "segment": "local-development and regional pride advocates",
+          "weight": 0.05
+        }
+      ],
+      "persona_summary": "This cluster is highly engaged with BYD as a symbol of Brazil’s industrial future, especially in Bahia, and interprets the brand through a political and developmental lens. It mixes enthusiasm for jobs, reindustrialization, and Chinese investment with skepticism about pricing, labor practices, subsidies, and whether the company can באמת succeed in the Brazilian market. The conversation style is sharp, news-driven, and polarized, with strong reactions to both pro-BYD and anti-BYD narratives.",
+      "dimension_scores": {
+        "safety_trust": 0.47,
+        "price_sensitivity": 0.61,
+        "family_scenario": 0.18,
+        "tech_rationality": 0.66,
+        "green_value": 0.5,
+        "social_sharing": 0.58,
+        "service_charging": 0.52,
+        "brand_trust": 0.43
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 3,
+    "persona": {
+      "dynamic_persona_tags": [
+        "BYD-admirer",
+        "ride-hailing discoverer",
+        "status-curious",
+        "meme-driven",
+        "socially expressive"
+      ],
+      "user_pain_points": [
+        "Wanting a ride-hailing car that feels more premium than older/common models",
+        "Frustration when an Uber arrives as an older or less desirable car",
+        "Associating some cars with embarrassment in social or event settings",
+        "Limited awareness of technical ownership issues because exposure is mostly as passengers",
+        "Occasional negative sensory impressions tied to ride quality or cleanliness"
+      ],
+      "psychological_drivers": [
+        "status signaling",
+        "novelty seeking",
+        "aspirational consumption",
+        "social validation",
+        "brand fascination",
+        "peer-driven excitement"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short text posts",
+        "reaction-heavy meme content",
+        "screenshots/photos of cars in everyday moments",
+        "brief celebratory video clips",
+        "lighthearted automotive commentary"
+      ],
+      "audience_mix": [
+        {
+          "segment": "young urban ride-hailing users who celebrate getting a BYD in Uber",
+          "weight": 0.6
+        },
+        {
+          "segment": "style-conscious social media users who view BYD as a status/premium signal",
+          "weight": 0.2
+        },
+        {
+          "segment": "curious early adopters or aspirational EV admirers",
+          "weight": 0.2
+        }
+      ],
+      "persona_summary": "This cluster is made up of socially expressive Brazilian users who are excited by seeing a BYD show up in Uber rides, treating it as a small luxury or lucky moment. Their tone is playful and meme-like, with strong status awareness and a preference for brands that feel modern, attractive, and socially impressive.",
+      "dimension_scores": {
+        "safety_trust": 0.45,
+        "price_sensitivity": 0.15,
+        "family_scenario": 0.1,
+        "tech_rationality": 0.2,
+        "green_value": 0.1,
+        "social_sharing": 0.95,
+        "service_charging": 0.05,
+        "brand_trust": 0.7
+      }
+    },
+    "model": "gpt-5.4-mini"
+  },
+  {
+    "cluster": 4,
+    "persona": {
+      "dynamic_persona_tags": [
+        "price-watchers",
+        "EV-curious",
+        "BYD-aware",
+        "uber-observers",
+        "value-first",
+        "status-aware"
+      ],
+      "user_pain_points": [
+        "Electric cars are still priced too high for many buyers, even when discounted.",
+        "Confusion about which BYD Dolphin variant is actually cheaper or available in Brazil.",
+        "Fear of missing out on better deals for specific eligible buyer groups.",
+        "Uncertainty about how new competitors like Geely EX2 compare on price and value.",
+        "Concerns about long-term durability and whether EVs can handle high mileage.",
+        "Need for clearer information on total ownership costs, not just sticker price.",
+        "Limited trust in traditional automakers' competitiveness versus EV newcomers."
+      ],
+      "psychological_drivers": [
+        "deal hunting",
+        "aspirational ownership",
+        "tech novelty attraction",
+        "status signaling through a recognizable EV",
+        "belief in market disruption",
+        "pragmatic cost-benefit comparison",
+        "eco-modern identity"
+      ],
+      "media_preferences": [
+        "X/Twitter-style short news updates",
+        "car news headlines and link posts",
+        "viral sightings and anecdotal user posts",
+        "ranking and sales-performance content",
+        "spec and price comparison snippets",
+        "short video clips about costs and new features"
+      ],
+      "audience_mix": [
+        {
+          "segment": "price-sensitive EV shoppers",
+          "weight": 0.38
+        },
+        {
+          "segment": "car-news followers tracking model launches and rankings",
+          "weight": 0.24
+        },
+        {
+          "segment": "ride-hailing users noticing EVs in Uber and similar apps",
+          "weight": 0.16
+        },
+        {
+          "segment": "tech-status aspirants attracted by feature-rich EVs",
+          "weight": 0.14
+        },
+        {
+          "segment": "EV believers and brand advocates comparing BYD against legacy automakers",
+          "weight": 0.08
+        }
+      ],
+      "persona_summary": "This cluster is centered on bargain-conscious Brazilian consumers and auto-news followers who closely track BYD Dolphin Mini pricing, new rival entries, and sales rankings. They are highly alert to discounts, market disruption, and visible proof of EV adoption, such as seeing a Dolphin in Uber, while also weighing practicality, reliability, and total cost of ownership.",
+      "dimension_scores": {
+        "safety_trust": 0.43,
+        "price_sensitivity": 0.96,
+        "family_scenario": 0.28,
+        "tech_rationality": 0.73,
+        "green_value": 0.35,
+        "social_sharing": 0.62,
+        "service_charging": 0.41,
+        "brand_trust": 0.66
+      }
+    },
+    "model": "gpt-5.4-mini"
+  }
+]

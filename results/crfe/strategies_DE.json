@@ -1,0 +1,111 @@
+{
+  "market": "DE",
+  "strategies": {
+    "new_vehicle_launch": {
+      "S": {
+        "headline": "German engineering, new energy future — [Brand] brings China speed to Germany",
+        "positioning": "Position the new model as a high-value Chinese NEV that wins on technology, range, charging speed, battery safety, and total cost of ownership. Emphasize scale, real capability, and the confidence of a fast-growing global NEV brand, while directly contrasting with expensive legacy German EVs.",
+        "key_messages": [
+          "Strong price-performance: more equipment, more tech, lower entry price.",
+          "Real-world range and fast charging: long-distance usability, battery preconditioning, winter-ready performance.",
+          "Battery safety and durability: focus on core EV strengths and long-term reliability.",
+          "Smart cockpit and advanced driver assistance: make daily use easier and more intelligent.",
+          "China-scale manufacturing and global momentum: proven volume, rapid iteration, and strong product execution.",
+          "Aspirational new-energy lifestyle: a future-oriented dream car for modern German users."
+        ],
+        "localized_copy": "Neue Energie, neue Wahl. \n\nMit dem neuen [Brand] erleben Sie die Kraft der chinesischen NEV-Technologie: hohe Reichweite, schnelles Laden, intelligente Ausstattung und ein überzeugendes Preis-Leistungs-Verhältnis. \n\nNicht nur Zahlen auf dem Papier, sondern echte Alltagstauglichkeit: Winterbetrieb, Langstrecke, Schnellladen und einfache Nutzung. \n\n[Brand] ist ein neuer globaler Player mit großer Skalierung, moderner Batterie-Technologie und dem Anspruch, die Zukunft der Mobilität neu zu definieren. \n\nWarum mehr bezahlen für weniger? Wählen Sie ein Elektroauto, das Technologie, Qualität und Wert in einem vereint. \n\n[Brand] — Fahr in die Zukunft.",
+        "visual_narrative": "Open with dramatic highway and city visuals in Germany, then cut to close-ups of the car’s design, battery pack, charging port, digital cockpit, and fast-charging animation. Show winter roads, a family loading luggage for a long trip, and the car charging quickly at a public station. Include infographic-style overlays for range, charging time, battery safety, and equipment highlights. End with a bold hero shot and brand slogan emphasizing future mobility, scale, and confidence.",
+        "platform_plan": "Use a China-HQ style launch mix across YouTube, Instagram, Facebook, TikTok, automotive forums, and review-media partnerships. Prioritize specs-led short videos, range/charging comparison posts, and banner ads with strong price-performance claims. Seed content with influencer test-drive clips, technical explainers, and competitor comparison charts. Support the launch with retargeting, lead-gen landing pages, dealer/test-drive calls to action, and stock-style brand momentum messaging to build awareness quickly."
+      },
+      "S_prime": {
+        "headline": "Neue Mobilität aus [Brand] — modern, efficient, ready for Germany",
+        "positioning": "Position the new model as a carefully localized electric vehicle that focuses on everyday usability, safety, efficiency, and total value for German drivers. Emphasize dependable long-distance capability, transparent technology, solid build quality, and practical innovation. Avoid direct nationalistic comparisons or framing the car as a replacement for German engineering; instead, present [Brand] as a credible new choice in a competitive market that respects local expectations for quality, trust, and understated confidence.",
+        "key_messages": [
+          "Strong value without overstatement: thoughtful equipment, competitive pricing, and a clear ownership proposition.",
+          "Everyday electric confidence: practical range, reliable charging performance, and winter usability for real German driving conditions.",
+          "Safety and durability first: battery protection, robust engineering, and long-term quality focus.",
+          "Intuitive technology: helpful driver assistance and a clear, easy-to-use digital cockpit.",
+          "Built for local expectations: localized features, service support, and suitability for German roads and travel patterns.",
+          "Modern mobility choice: a fresh, international brand offering a credible alternative with substance, not hype."
+        ],
+        "localized_copy": "Neue Mobilität, die zu Ihrem Alltag passt.\n\nDer neue [Brand] verbindet moderne Elektromobilität mit alltagstauglicher Reichweite, schnellem Laden und einer Ausstattung, die den Fahrkomfort spürbar erhöht.\n\nOb im Stadtverkehr, auf der Autobahn oder im Winter: [Brand] wurde entwickelt, um in typischen Fahrsituationen zuverlässig und effizient zu überzeugen.\n\nIm Fokus stehen Sicherheit, Qualität und ein überzeugendes Preis-Leistungs-Verhältnis — ergänzt durch intelligente Assistenzsysteme und eine benutzerfreundliche Bedienung.\n\n[Brand] ist eine neue, internationale Option für Fahrerinnen und Fahrer, die Elektromobilität pragmatisch und zukunftsorientiert denken.\n\n[Brand] — Elektromobilität, die überzeugt.",
+        "visual_narrative": "Open with calm, premium shots of the car in familiar German settings: city streets, suburban roads, motorway, and a winter landscape. Show the vehicle in use rather than as a spectacle: commuting, weekend trips, parking, and charging at a clean public station. Include subtle close-ups of build quality, the digital interface, charging process, and safety-related features. Use clear but restrained graphic overlays for range, charging time, and key equipment, avoiding exaggerated claims or aggressive comparison visuals. End with a confident hero shot in a German environment and a message centered on practical electric mobility and trust.",
+        "platform_plan": "Use a localized media mix that matches German automotive research behavior: YouTube for product explainers and test-drive content, Instagram and Facebook for lifestyle and feature storytelling, and automotive forums, review sites, and comparison portals for credibility. Support with SEO-friendly landing pages in German, dealership and service information, transparent specification sheets, and test-drive booking flows. Use influencer and journalist partnerships with technical credibility rather than hype. Avoid overly promotional stock-style momentum messaging and direct competitor attacks; instead, build trust through clear facts, independent reviews, and locally relevant use cases."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "tech_brand_day": {
+      "S": {
+        "headline": "Battery, range, smart cockpit — one day to see the future of electric driving",
+        "positioning": "Use a China-style technology and scale narrative to position the brand as a high-value, high-performance NEV leader that proves its strength through battery safety, long range, fast charging, and smart-cabin intelligence. For Germany, the first-draft angle is \"compare on specs, trust on scale\" and \"buy more technology for the same money,\" with strong emphasis on battery credentials, real-world range, winter usability, and cabin tech advantages over traditional German cars.",
+        "key_messages": [
+          "Blade Battery technology: safety, durability, and strong confidence in the battery core",
+          "Long range as a headline advantage, with clear range numbers and fast-charging convenience",
+          "Smart cabin features that make every drive more efficient, more connected, and more comfortable",
+          "China-scale R&D and manufacturing power as proof of reliability and product iteration speed",
+          "Better value than legacy German EVs: more technology, more equipment, better price-performance",
+          "Practical daily usability for commuting and long-distance travel, including charging and preconditioning",
+          "Aspirational future-mobility framing: technology changes life, and the car becomes a smart mobile space"
+        ],
+        "localized_copy": "BYD Technologie- und Markentag\n\nDie Batterie ist das Herz. Die Reichweite ist die Stärke. Der intelligente Cockpit ist die Zukunft.\n\nBlade Battery. Sicher, stark, zuverlässig.\n\nGroße Reichweite. Weniger Sorgen.\nSchnelles Laden. Mehr Freiheit.\n\nIntelligentes Cockpit. Mehr Komfort. Mehr Kontrolle. Mehr Vernetzung.\n\nMit der Stärke der chinesischen NEV-Industrie bringt BYD neue Energie-Technologie in den Alltag.\n\nMehr Technologie für denselben Preis.\nMehr Ausstattung für denselben Preis.\nMehr Zukunft für denselben Preis.\n\nBYD — Technologie verändert das Fahren.",
+        "visual_narrative": "Open with dramatic battery-cell and pack visuals in a blue-tech style, showing cutaway layers, thermal management, and a battery safety sequence. Move to long-range road footage across highways, city streets, and winter scenes to visually reinforce range confidence and real-world usability. Use UI overlays for battery percentage, charging speed, driving range, and smart-cabin functions. Show the cockpit as a digital living space with voice control, large central display, connected navigation, comfort seats, and family-friendly interaction. End with a hero shot of the car under a bright stage light, backed by large-scale factory, R&D, and production imagery to communicate industrial strength and brand scale.",
+        "platform_plan": "Hero launch content on YouTube, Instagram, Facebook, and TikTok-style short video formats, with a central brand film cut into modular tech snippets. Use specification-led posts and carousel explainers for battery, charging, range, and smart-cabin highlights. Seed comparison-oriented content in EV forums and auto communities with charts, range claims, charging visuals, and value-per-euro messaging. Publish a livestream technology day recap with engineers presenting battery safety, winter range, and fast-charging demos. Push product-detail creatives to performance, range, and price-value audiences, and use community reply posts to answer skepticism about quality, long-term reliability, and real-world use. Prioritize repeat exposure through short clips, tech infographics, and quote cards that amplify the brand’s scale, efficiency, and \"more tech for the money\" message."
+      },
+      "S_prime": {
+        "headline": "Technologie- und Markentag: Batterie, Reichweite und smartes Cockpit im Fokus",
+        "positioning": "Position the brand in Germany as a credible, engineering-led EV innovator that emphasizes safety, everyday usability, and transparent performance. Replace confrontational ‘compare on specs, trust on scale’ language with a fact-based, testable proof approach that fits German expectations for seriousness, quality, and long-term reliability. Highlight battery safety, real-world winter range, charging convenience, and smart-cabin functions as practical benefits for daily commuting and long-distance travel. Avoid implying that scale alone guarantees trust or that Chinese origin is a substitute for proof; instead, communicate internationally developed technology, rigorous testing, clear data, and user-oriented innovation. Frame value as strong equipment and technology content for the segment, without making dismissive comparisons to German brands.",
+        "key_messages": [
+          "Blade Battery technology: engineered for safety, durability, and confidence in everyday use",
+          "Real-world range and charging performance presented with transparent, verifiable figures and testing conditions",
+          "Smart cockpit features that improve comfort, ease of use, and connectivity without overwhelming the driver",
+          "Winter suitability and preconditioning as practical benefits for German roads and climates",
+          "Global R&D and manufacturing capability presented as a foundation for quality, consistency, and fast improvement",
+          "Strong equipment and technology content for the segment, with a clear focus on value and completeness rather than direct brand confrontation",
+          "Future mobility framed as convenient, safe, and intuitive for everyday life and longer trips"
+        ],
+        "localized_copy": "BYD Technologie- und Markentag\n\nBatterie. Reichweite. Smartes Cockpit.\nDrei Stärken für den Alltag.\n\nBlade Battery.\nAuf Sicherheit, Haltbarkeit und den täglichen Einsatz ausgelegt.\n\nTransparente Reichweite.\nFür Stadt, Pendelstrecke und Langstrecke nachvollziehbar kommuniziert.\n\nSchnell laden.\nMehr Zeit unterwegs, weniger Zeit an der Säule.\n\nSmartes Cockpit.\nMehr Komfort, einfache Bedienung und vernetzte Funktionen.\n\nTechnologie, die im Alltag überzeugt.\nMit klaren Daten, durchdachtem Design und moderner Ausstattung.\n\nBYD — Technologie für moderne Mobilität.",
+        "visual_narrative": "Open with clean, precise battery visuals that communicate engineering quality, safety architecture, and thermal management in an uncluttered, premium style. Show range through realistic driving scenes in Germany: urban commuting, Autobahn travel, rain and winter conditions, and charging stops that feel natural rather than exaggerated. Use simple, data-led overlays for range, charging time, consumption, and cabin functions, with clear labels and restrained motion graphics. Present the smart cockpit as intuitive and useful: voice control, navigation, climate comfort, seat adjustments, and easy connectivity, shown in calm everyday situations. Close with a composed hero shot and supporting imagery of engineering, testing, and manufacturing capability, focusing on quality control, innovation, and reliability rather than scale spectacle.",
+        "platform_plan": "Lead with a central brand film on YouTube and a concise edit for Instagram, Facebook, and TikTok-style short-form video. Support the film with factual carousel posts, explainer videos, and infographics about battery safety, charging, winter performance, range testing, and smart-cockpit usability. Use comparison content carefully: frame it as category education and feature transparency, not direct criticism of German competitors. Publish expert-led livestream or panel content with engineers and product specialists discussing testing methods, everyday usability, and charging behavior in German conditions. Distribute community-friendly posts in EV and auto channels that answer typical concerns about reliability, service, range in winter, and long-term ownership with clear evidence and respectful tone. Prioritize consistent repetition of key facts, restrained design, and practical use cases so the message feels trustworthy, technically grounded, and locally relevant."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    },
+    "festival_promotion": {
+      "S": {
+        "headline": "火力全开，欢庆佳节｜以超长续航与超快补能，开启德国节日出行新体验",
+        "positioning": "以中国新能源科技实力为核心，主打高性价比、长续航、快充补能、可靠品质与全场景出行能力，借德国节庆节点强化“高价值、强科技、可放心选择”的品牌心智，突出中国品牌在新能源赛道上的领先优势。",
+        "key_messages": [
+          "长续航，远途更从容：一箱电/一充电，轻松覆盖城市通勤与节日长途出行。",
+          "超快充电，补能更高效：节日期间也能快速恢复电量，减少等待时间。",
+          "冬季也能安心用车：面向德国气候与冬季路况，强调低温续航与稳定操控。",
+          "高性价比，不为品牌溢价买单：同级更强配置，更优价格，更高价值感。",
+          "中国新能源硬实力：大规模研发制造、成熟供应链、领先电池技术，带来更可靠的长期选择。",
+          "节日出行更轻松：从城市购物到家庭聚会，一车满足多场景需求。",
+          "品质看得见：强调整车做工、底盘、车身安全与耐久表现。"
+        ],
+        "localized_copy": "德国节日季，选择真正更值得的新能源车。\n\n长续航，超快充，低温也能稳定发挥。\n\n不只是更便宜，而是更强配置、更高效率、更大空间。\n\n来自中国新能源科技的实力之作，为你带来：\n- 更长的真实续航\n- 更快的补能体验\n- 更安心的冬季驾驶\n- 更高的性价比\n\n这个节日，让出行不再等待。\n开启你的新年/节庆出行梦想，体验中国新能源品牌带来的全新电动生活。",
+        "visual_narrative": "画面以德国节日氛围为主线：街道灯饰、家庭聚会、圣诞集市/新年庆典场景切换，车辆穿行于城市与高速路段。镜头重点展示电池、充电、续航数字、座舱屏幕、冬季路面行驶、车身细节与空间。整体风格采用大气、科技感、红金色节庆视觉，强化“节日出行 + 中国新能源科技 + 高价值选择”的组合表达。",
+        "platform_plan": "1) Meta/Facebook & Instagram：以节庆主视觉短视频、轮播图和静态海报覆盖家庭用户与价格敏感EV用户，重点强调续航、充电速度、优惠价格与配置对比。\n2) YouTube：投放15s/30s视频，突出长途、冬季、快充与品质细节，用数据化表达建立“技术领先”认知。\n3) TikTok：用节日出行场景、充电前后对比、科技功能展示做短视频传播，强化年轻群体对中国新能源品牌的兴趣。\n4) 汽车论坛/社区：围绕真实续航、冬季表现、充电体验、价格价值做图文信息流与KOL讨论素材，配合FAQ式内容回应质疑。\n5) 搜索广告：围绕“长续航EV”“快充电动车”“高性价比电动车”“冬季电动车”等关键词承接主动需求，导向试驾与咨询页面。\n6) 节日节点联动：结合德国当地节庆促销期，主推限时优惠、预订权益、金融方案与试驾活动，形成“节日入手更划算”的购买理由。"
+      },
+      "S_prime": {
+        "headline": "Festliche Mobilität in Deutschland｜Mit hoher Reichweite, schnellem Laden und wintertauglicher Sicherheit entspannt durch die Saison",
+        "positioning": "Das Angebot wird als verlässliche, alltagstaugliche Elektromobilität für den deutschen Markt positioniert. Im Mittelpunkt stehen Reichweite, Ladegeschwindigkeit, Wintertauglichkeit, Verarbeitungsqualität und ein attraktives Preis-Leistungs-Verhältnis. Die Kommunikation betont praktische Vorteile für Feiertage und Winterreisen, ohne nationale Überlegenheit oder stereotype Vergleiche zu anderen Marken oder Herkunftsländern. Der Fokus liegt auf lokaler Relevanz, technischer Glaubwürdigkeit und einer sachlichen, vertrauensbildenden Tonalität.",
+        "key_messages": [
+          "Mehr Reichweite für Stadt, Pendelstrecken und Wochenendausflüge: Im Alltag und auf längeren Fahrten gut vorbereitet sein.",
+          "Schnell laden, weniger warten: Effizientes Nachladen unterstützt flexible Reise- und Familienpläne in der Feiertagszeit.",
+          "Wintertauglich im deutschen Klima: Zuverlässiges Fahrverhalten, stabile Leistung und komfortables Ankommen auch bei Kälte.",
+          "Starkes Preis-Leistungs-Verhältnis: Sinnvolle Ausstattung und faire Konditionen statt reiner Markenaufschläge.",
+          "Verlässlich entwickelt und geprüft: Fokus auf Sicherheitsmerkmale, Qualität in Verarbeitung und langlebige Technik.",
+          "Praktisch für die Feiertage: Genug Platz und Komfort für Einkäufe, Besuche und gemeinsame Fahrten.",
+          "Transparent kommuniziert: Verständliche Angaben zu Reichweite, Laden und Nutzung im Winter schaffen Vertrauen."
+        ],
+        "localized_copy": "Festliche Fahrten in Deutschland können entspannt sein – mit einem Elektroauto, das im Alltag überzeugt.\n\nHohe Reichweite, schnelles Laden und zuverlässige Performance auch bei kühleren Temperaturen.\n\nNicht nur ein attraktiver Preis, sondern ein ausgewogenes Gesamtpaket aus Ausstattung, Effizienz und Komfort.\n\nFür die Feiertage und darüber hinaus bietet unser Elektrofahrzeug:\n- alltagstaugliche Reichweite\n- effizientes Laden\n- angenehmen Komfort im Winter\n- ein überzeugendes Preis-Leistungs-Verhältnis\n\nSo wird Mobilität in der festlichen Saison einfacher, planbarer und angenehmer.",
+        "visual_narrative": "Die Bildwelt zeigt eine authentische deutsche Wintersaison mit dezenten festlichen Elementen: beleuchtete Straßen, Alltagsszenen mit Familie oder Freunden, ein Besuch auf dem Weihnachtsmarkt, Einkäufe vor den Feiertagen und entspannte Fahrten auf Stadt- und Landstraßen. Das Fahrzeug wird in realistischen Nutzungssituationen gezeigt, inklusive Laden an öffentlichen oder privaten Ladepunkten, Innenraumkomfort, Platzangebot und Fahrstabilität bei nasser oder winterlicher Fahrbahn. Die Gestaltung bleibt hochwertig, ruhig und glaubwürdig; statt auffälliger nationaler Symbolik oder überladener Festfarben steht eine klare, moderne und vertrauenswürdige Ästhetik im Vordergrund.",
+        "platform_plan": "1) Meta/Facebook & Instagram: Kurzvideos, Karussells und statische Motive mit Fokus auf Reichweite, Laden, Wintertauglichkeit und Alltagstauglichkeit; Zielgruppen: Familien, Pendler und EV-Interessierte.\n2) YouTube: 15s- und 30s-Spots mit klaren Nutzenszenen rund um Feiertagsfahrten, Laden und Winterbetrieb; sachliche, datenbasierte Aussagen mit gut verständlichen Belegen.\n3) TikTok: Leichte, alltagsnahe Kurzvideos zu Ladeerlebnissen, Reichweite im Winter und praktischen Feiertagsfahrten; keine übertriebenen Claims oder trendige Wortspiele, die lokal missverständlich sein könnten.\n4) Auto-Foren/Communities: Transparente Inhalte zu Reichweite, Ladezeiten, Winterleistung, Sicherheit und Service; FAQ-Formate mit nüchterner, glaubwürdiger Sprache.\n5) Suchanzeigen: Keywords rund um Elektroauto, Reichweite, Schnellladen, Wintertauglichkeit und Preis-Leistung; Verlinkung auf Testfahrt-, Vergleichs- und Kontaktseiten.\n6) Saisonale Aktivierung: Rund um die Feiertage mit klar kommunizierten Vorteilen wie Probefahrten, zeitlich begrenzten Angeboten und Finanzierungsmöglichkeiten arbeiten, dabei aber keine irreführenden Lockangebote oder kulturell unpassenden Festtagsformulierungen verwenden."
+      },
+      "gen_model": "gpt-5.4-mini",
+      "review_model": "gpt-5.4-mini"
+    }
+  }
+}

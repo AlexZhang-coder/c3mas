@@ -1,0 +1,79 @@
+{
+  "rows": {
+    "C3MAS_full": {
+      "n": 48,
+      "misread": 0.0,
+      "cont_risk": 0.09687499999999999,
+      "tech": 4.377083333333332,
+      "interaction": 0.6558333333333334,
+      "emotional": 3.875,
+      "brand": 3.9895833333333335
+    },
+    "keyword_rule": {
+      "n": 48,
+      "misread": 2.083333333333333,
+      "cont_risk": 0.186875,
+      "tech": 3.352083333333333,
+      "interaction": 0.29583333333333334,
+      "emotional": 2.3229166666666665,
+      "brand": 2.61875
+    },
+    "tfidf_cluster": {
+      "n": 48,
+      "misread": 100.0,
+      "cont_risk": 0.318125,
+      "tech": 1.1270833333333334,
+      "interaction": 0.046875,
+      "emotional": 1.0833333333333333,
+      "brand": 1.1145833333333333
+    },
+    "single_llm_cot": {
+      "n": 48,
+      "misread": 0.0,
+      "cont_risk": 0.14708333333333332,
+      "tech": 4.327083333333333,
+      "interaction": 0.67625,
+      "emotional": 3.8020833333333335,
+      "brand": 3.7541666666666664
+    },
+    "single_llm_schema": {
+      "n": 48,
+      "misread": 2.083333333333333,
+      "cont_risk": 0.1683333333333333,
+      "tech": 4.395833333333333,
+      "interaction": 0.6922916666666666,
+      "emotional": 3.78125,
+      "brand": 3.88125
+    },
+    "rag_llm": {
+      "n": 48,
+      "misread": 0.0,
+      "cont_risk": 0.11729166666666667,
+      "tech": 4.391666666666667,
+      "interaction": 0.6893750000000001,
+      "emotional": 3.9812500000000006,
+      "brand": 4.0562499999999995
+    },
+    "camel_mas": {
+      "n": 48,
+      "misread": 6.25,
+      "cont_risk": 0.181875,
+      "tech": 4.4520833333333325,
+      "interaction": 0.6677083333333332,
+      "emotional": 3.7249999999999996,
+      "brand": 3.81875
+    }
+  },
+  "friedman_cont_risk_stat": 83.97577714977781,
+  "friedman_p": 5.380081666521382e-16,
+  "systems": [
+    "C3MAS_full",
+    "keyword_rule",
+    "tfidf_cluster",
+    "single_llm_cot",
+    "single_llm_schema",
+    "rag_llm",
+    "camel_mas"
+  ],
+  "n_matched": 48
+}

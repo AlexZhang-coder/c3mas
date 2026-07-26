@@ -1,0 +1,24 @@
+{
+  "markets": [
+    "GB",
+    "BR",
+    "JP",
+    "DE"
+  ],
+  "dims": [
+    "safety_trust",
+    "price_sensitivity",
+    "family_scenario",
+    "tech_rationality",
+    "green_value",
+    "social_sharing",
+    "service_charging",
+    "brand_trust"
+  ],
+  "raw_label_cross_market_maxJaccard_mean": 0.03518518518518519,
+  "aligned_dim_cross_market_cosine_mean": 0.9584139826814454,
+  "aligned_transfer_spearman_mean": 0.6547619047619049,
+  "raw_transfer_spearman_mean": -0.31339338509220155,
+  "raw_label_vocab_overlap_mean": 0.00872893016855865,
+  "verdict": "CPAC's aligned 8-dim representation makes market audience profiles comparable and transferable across markets (high cosine + positive Spearman), whereas raw persona labels share almost no vocabulary and cannot transfer. This is the downstream value the risk-reduction ablation could not capture: CPAC is a representation/transfer module."
+}

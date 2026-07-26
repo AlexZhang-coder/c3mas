@@ -1,0 +1,1773 @@
+[
+  {
+    "run": 0,
+    "seed": 42,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.0956340956340956,
+        "tags": [
+          "shipper-fandom",
+          "live-commerce engaged",
+          "romance-first",
+          "social-native",
+          "brand-curious",
+          "festival-ready"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.12,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.18,
+          "green_value": 0.1,
+          "social_sharing": 0.96,
+          "service_charging": 0.14,
+          "brand_trust": 0.35
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.1424116424116424,
+        "tags": [
+          "idol-driven fanbase",
+          "livestream hypesquad",
+          "cute-aesthetic loyalist",
+          "social-media engaged",
+          "brand-campaign follower"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.08,
+          "green_value": 0.03,
+          "social_sharing": 0.98,
+          "service_charging": 0.01,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.1652806652806653,
+        "tags": [
+          "budget-ev-shoppers",
+          "china-ev-watchers",
+          "promo-driven",
+          "spec-comparison",
+          "range-conscious",
+          "status-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.98,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.92,
+          "green_value": 0.55,
+          "social_sharing": 0.22,
+          "service_charging": 0.77,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.1174636174636174,
+        "tags": [
+          "EV-fandom",
+          "celebrity-led",
+          "design-status",
+          "feature-focused",
+          "price-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.66,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.82,
+          "green_value": 0.35,
+          "social_sharing": 0.9,
+          "service_charging": 0.76,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.1465696465696465,
+        "tags": [
+          "event-driven",
+          "idol-fan crossover",
+          "social-sharing",
+          "promo-seeking",
+          "EV-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.34,
+          "price_sensitivity": 0.58,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.29,
+          "green_value": 0.22,
+          "social_sharing": 0.94,
+          "service_charging": 0.21,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.106029106029106,
+        "tags": [
+          "policy-aware EV adopter",
+          "cost-saving pragmatist",
+          "brand-sensitive watcher",
+          "news-driven buyer",
+          "safety-anxious observer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.86,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.77,
+          "green_value": 0.68,
+          "social_sharing": 0.72,
+          "service_charging": 0.74,
+          "brand_trust": 0.83
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.1112266112266112,
+        "tags": [
+          "price-conscious EV shopper",
+          "BYD-watchful",
+          "tech-value seeker",
+          "market-news follower",
+          "range-anxiety aware",
+          "deal-driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.94,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.82,
+          "green_value": 0.42,
+          "social_sharing": 0.2,
+          "service_charging": 0.83,
+          "brand_trust": 0.67
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.1153846153846153,
+        "tags": [
+          "price-watcher",
+          "EV bargain hunter",
+          "BYD skeptical",
+          "pragmatic commuter",
+          "deal-sensitive",
+          "online chatter"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.96,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.7,
+          "green_value": 0.35,
+          "social_sharing": 0.54,
+          "service_charging": 0.46,
+          "brand_trust": 0.28
+        }
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "seed": 1864,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.09966777408637874,
+        "tags": [
+          "promotion-hunter",
+          "brand-curious",
+          "social-media-active",
+          "deal-driven",
+          "event-aware"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.33,
+          "green_value": 0.28,
+          "social_sharing": 0.88,
+          "service_charging": 0.22,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.10631229235880399,
+        "tags": [
+          "EV-value-seeker",
+          "family-pragmatic",
+          "brand-comparison",
+          "charging-aware",
+          "tech-cautious",
+          "Thai motor-show watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.7,
+          "tech_rationality": 0.82,
+          "green_value": 0.45,
+          "social_sharing": 0.58,
+          "service_charging": 0.87,
+          "brand_trust": 0.64
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.14285714285714285,
+        "tags": [
+          "idol-fan audience",
+          "livestream hype",
+          "cute-aesthetic buyer",
+          "socially engaged",
+          "brand-campaign driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.08,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.12,
+          "green_value": 0.03,
+          "social_sharing": 0.95,
+          "service_charging": 0.02,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.1511627906976744,
+        "tags": [
+          "deal-hunter",
+          "EV value seeker",
+          "BYD-aware",
+          "price-watchful",
+          "tech-comparison",
+          "pragmatic upgrader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.98,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.83,
+          "green_value": 0.48,
+          "social_sharing": 0.55,
+          "service_charging": 0.61,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.11627906976744186,
+        "tags": [
+          "price-sensitive EV watcher",
+          "policy-aware bargain hunter",
+          "China-brand skeptic",
+          "local-content believer",
+          "charging-pragmatic"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.82,
+          "green_value": 0.41,
+          "social_sharing": 0.18,
+          "service_charging": 0.64,
+          "brand_trust": 0.88
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.10631229235880399,
+        "tags": [
+          "fandom-driven",
+          "live-commerce-engaged",
+          "romance-shipper",
+          "social-sharing",
+          "promo-responsive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.18,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.12,
+          "green_value": 0.08,
+          "social_sharing": 0.97,
+          "service_charging": 0.06,
+          "brand_trust": 0.34
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.12292358803986711,
+        "tags": [
+          "event-driven",
+          "celebrity-led",
+          "social-sharing",
+          "brand-festival",
+          "lightly-price-aware",
+          "family-friendly"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.55,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.45,
+          "green_value": 0.2,
+          "social_sharing": 0.9,
+          "service_charging": 0.3,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.15448504983388706,
+        "tags": [
+          "ev-enthusiast",
+          "celebrity-led",
+          "price-aware",
+          "tech-practical",
+          "status-curious",
+          "first-time-upgrader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.83,
+          "green_value": 0.47,
+          "social_sharing": 0.85,
+          "service_charging": 0.67,
+          "brand_trust": 0.69
+        }
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "seed": 2864,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.09819967266775777,
+        "tags": [
+          "fandom-driven",
+          "romance-seeking",
+          "live-stream-engaged",
+          "socially playful",
+          "celebrity-ship",
+          "brand-event amplifiers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.08,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.04,
+          "tech_rationality": 0.06,
+          "green_value": 0.03,
+          "social_sharing": 0.98,
+          "service_charging": 0.02,
+          "brand_trust": 0.18
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.132569558101473,
+        "tags": [
+          "price-watcher",
+          "EV-value-arguer",
+          "BYD-centered",
+          "deal-chaser",
+          "skeptical-buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.58,
+          "green_value": 0.36,
+          "social_sharing": 0.71,
+          "service_charging": 0.22,
+          "brand_trust": 0.18
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.14566284779050737,
+        "tags": [
+          "idol-fandom fans",
+          "live-event hype",
+          "cute-romantic branding",
+          "social-first engagers",
+          "celebrity-led attention"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.08,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.06,
+          "green_value": 0.04,
+          "social_sharing": 0.95,
+          "service_charging": 0.03,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.13747954173486088,
+        "tags": [
+          "deal-hunter",
+          "spec-conscious",
+          "Chinese EV shopper",
+          "motor-show follower",
+          "range-value seeker",
+          "tech-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.94,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.88,
+          "green_value": 0.56,
+          "social_sharing": 0.61,
+          "service_charging": 0.69,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.09983633387888707,
+        "tags": [
+          "EV-controversy watchers",
+          "BYD skepticism",
+          "feature-curious commuters",
+          "safety-anxiety",
+          "price-aware pragmatists"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.91,
+          "price_sensitivity": 0.28,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.66,
+          "green_value": 0.18,
+          "social_sharing": 0.52,
+          "service_charging": 0.22,
+          "brand_trust": 0.14
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.16530278232405893,
+        "tags": [
+          "event-driven EV shopper",
+          "idol-fan community",
+          "deal-sensitive",
+          "social-media engaged",
+          "brand-campaign follower",
+          "urban mall-goer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.52,
+          "green_value": 0.34,
+          "social_sharing": 0.92,
+          "service_charging": 0.39,
+          "brand_trust": 0.57
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.12929623567921442,
+        "tags": [
+          "value-hunter",
+          "EV-news follower",
+          "China-brand aware",
+          "spec-driven shopper",
+          "price-war sensitive",
+          "upgrade-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.65,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.58,
+          "tech_rationality": 0.83,
+          "green_value": 0.42,
+          "social_sharing": 0.34,
+          "service_charging": 0.61,
+          "brand_trust": 0.48
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.09165302782324058,
+        "tags": [
+          "ev-news-followers",
+          "battery-safety-watchers",
+          "price-sensitive upgraders",
+          "charging-convenience seekers",
+          "china-brand pragmatists"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.95,
+          "price_sensitivity": 0.85,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.9,
+          "green_value": 0.4,
+          "social_sharing": 0.45,
+          "service_charging": 0.92,
+          "brand_trust": 0.7
+        }
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "seed": 3864,
+    "clusters": [
+      {
+        "cluster": 7,
+        "share": 0.11735537190082644,
+        "tags": [
+          "EV-curious",
+          "status-aware",
+          "price-conscious",
+          "tech-pragmatic",
+          "trust-anxious",
+          "socially-observant"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.83,
+          "price_sensitivity": 0.74,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.57,
+          "green_value": 0.46,
+          "social_sharing": 0.88,
+          "service_charging": 0.62,
+          "brand_trust": 0.34
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.14710743801652892,
+        "tags": [
+          "fan-driven anticipation",
+          "idol-linked auto buzz",
+          "socially expressive",
+          "event-live followers",
+          "emotion-first engagement"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.08,
+          "green_value": 0.03,
+          "social_sharing": 0.95,
+          "service_charging": 0.02,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.11239669421487604,
+        "tags": [
+          "budget EV shoppers",
+          "BYD-curious",
+          "range-value seekers",
+          "deal hunters",
+          "pragmatic tech fans"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.84,
+          "green_value": 0.42,
+          "social_sharing": 0.61,
+          "service_charging": 0.73,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.07272727272727272,
+        "tags": [
+          "shipper-fan",
+          "romance-first",
+          "social-media-hype",
+          "celebrity-driven",
+          "live-event-engaged"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.03,
+          "tech_rationality": 0.08,
+          "green_value": 0.04,
+          "social_sharing": 0.98,
+          "service_charging": 0.03,
+          "brand_trust": 0.22
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.18677685950413223,
+        "tags": [
+          "EV value hunter",
+          "Chinese-brand curious",
+          "tech-and-range focused",
+          "promo-driven buyer",
+          "price-aware upgrader"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.93,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.88,
+          "green_value": 0.67,
+          "social_sharing": 0.54,
+          "service_charging": 0.81,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.1768595041322314,
+        "tags": [
+          "celebrity-fan",
+          "event-driven",
+          "EV-curious",
+          "deal-chasing",
+          "social-sharing",
+          "brand-loyal-lite"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.78,
+          "family_scenario": 0.31,
+          "tech_rationality": 0.46,
+          "green_value": 0.42,
+          "social_sharing": 0.94,
+          "service_charging": 0.47,
+          "brand_trust": 0.64
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.15867768595041323,
+        "tags": [
+          "china-ev-watchdog",
+          "value-seeking upgrader",
+          "tech-curious buyer",
+          "local-industry aware",
+          "price-sensitive optimist",
+          "service-anxious pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.58,
+          "tech_rationality": 0.82,
+          "green_value": 0.35,
+          "social_sharing": 0.18,
+          "service_charging": 0.74,
+          "brand_trust": 0.77
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.02809917355371901,
+        "tags": [
+          "fandom-driven",
+          "celebrity-led",
+          "event-hype seeker",
+          "promo-game participant",
+          "socially visible",
+          "light EV curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.45,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.22,
+          "green_value": 0.12,
+          "social_sharing": 0.92,
+          "service_charging": 0.14,
+          "brand_trust": 0.4
+        }
+      }
+    ]
+  },
+  {
+    "run": 4,
+    "seed": 4864,
+    "clusters": [
+      {
+        "cluster": 2,
+        "share": 0.13122923588039867,
+        "tags": [
+          "celebrity-fanbase",
+          "livestream-engaged",
+          "emotion-led",
+          "brand-event-activated",
+          "gift-seeking",
+          "socially playful"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.1,
+          "price_sensitivity": 0.15,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.1,
+          "green_value": 0.05,
+          "social_sharing": 0.95,
+          "service_charging": 0.05,
+          "brand_trust": 0.35
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.14451827242524917,
+        "tags": [
+          "event-driven EV fans",
+          "promo-chasing social crowd",
+          "idol-and-brand crossover",
+          "showroom experience seekers",
+          "giveaway motivated",
+          "Thai urban trend followers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.48,
+          "green_value": 0.34,
+          "social_sharing": 0.92,
+          "service_charging": 0.22,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.1611295681063123,
+        "tags": [
+          "EV-news-followers",
+          "China-brand-comparison",
+          "price-aware upgraders",
+          "tech-curious pragmatists",
+          "market-watchers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.82,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.88,
+          "green_value": 0.46,
+          "social_sharing": 0.58,
+          "service_charging": 0.74,
+          "brand_trust": 0.79
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.08139534883720931,
+        "tags": [
+          "BYD-aware",
+          "price-sensitive",
+          "safety-concerned",
+          "tech-curious",
+          "deal-chasing",
+          "social-commentary"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.81,
+          "price_sensitivity": 0.88,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.66,
+          "green_value": 0.22,
+          "social_sharing": 0.74,
+          "service_charging": 0.58,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.10132890365448505,
+        "tags": [
+          "EV-curious",
+          "price-aware pragmatist",
+          "policy-following mainstream",
+          "China-brand watcher",
+          "tech-and-savings driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.45,
+          "tech_rationality": 0.78,
+          "green_value": 0.7,
+          "social_sharing": 0.55,
+          "service_charging": 0.72,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.09800664451827243,
+        "tags": [
+          "fandom-driven",
+          "celebrity-romance",
+          "live-stream-engaged",
+          "playful-shipping",
+          "brand-event-participant"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.08,
+          "family_scenario": 0.03,
+          "tech_rationality": 0.12,
+          "green_value": 0.05,
+          "social_sharing": 0.96,
+          "service_charging": 0.04,
+          "brand_trust": 0.34
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.13953488372093023,
+        "tags": [
+          "EV-curious bargain hunter",
+          "spec-driven shopper",
+          "fan-culture influenced",
+          "brand-agnostic comparer",
+          "status-seeking urban buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.56,
+          "price_sensitivity": 0.86,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.88,
+          "green_value": 0.54,
+          "social_sharing": 0.79,
+          "service_charging": 0.77,
+          "brand_trust": 0.49
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.14285714285714285,
+        "tags": [
+          "price-watcher",
+          "EV-deal-hunter",
+          "BYD-followers",
+          "policy-sensitive",
+          "comparison-shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.46,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.73,
+          "green_value": 0.31,
+          "social_sharing": 0.34,
+          "service_charging": 0.48,
+          "brand_trust": 0.52
+        }
+      }
+    ]
+  },
+  {
+    "run": 5,
+    "seed": 5864,
+    "clusters": [
+      {
+        "cluster": 5,
+        "share": 0.14735099337748345,
+        "tags": [
+          "fan-driven",
+          "livestream-anticipator",
+          "celebrity-coupled-brand",
+          "emoji-heavy",
+          "playful-community"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.06,
+          "green_value": 0.04,
+          "social_sharing": 0.95,
+          "service_charging": 0.03,
+          "brand_trust": 0.28
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.10264900662251655,
+        "tags": [
+          "policy-aware EV watcher",
+          "China-brand skeptic",
+          "price-and-energy pragmatic",
+          "factory-news follower",
+          "trust-sensitive buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.88,
+          "price_sensitivity": 0.82,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.76,
+          "green_value": 0.55,
+          "social_sharing": 0.34,
+          "service_charging": 0.71,
+          "brand_trust": 0.92
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.10927152317880795,
+        "tags": [
+          "deal-hunter",
+          "price-watchful",
+          "EV-news-driven",
+          "brand-skeptical",
+          "spec-comparison",
+          "discount-chaser"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.34,
+          "tech_rationality": 0.78,
+          "green_value": 0.28,
+          "social_sharing": 0.42,
+          "service_charging": 0.24,
+          "brand_trust": 0.33
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.15894039735099338,
+        "tags": [
+          "value-seeking EV watcher",
+          "China-brand aware",
+          "policy-sensitive buyer",
+          "family-use pragmatist",
+          "tech-curious comparer",
+          "charging-concerned"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.93,
+          "family_scenario": 0.74,
+          "tech_rationality": 0.88,
+          "green_value": 0.55,
+          "social_sharing": 0.34,
+          "service_charging": 0.81,
+          "brand_trust": 0.7
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.13245033112582782,
+        "tags": [
+          "EV-curious",
+          "price-aware upgrader",
+          "Thai social trend follower",
+          "brand-comparison shopper",
+          "style-and-spec seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.63,
+          "price_sensitivity": 0.84,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.88,
+          "green_value": 0.41,
+          "social_sharing": 0.92,
+          "service_charging": 0.58,
+          "brand_trust": 0.66
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.12417218543046357,
+        "tags": [
+          "fandom-driven",
+          "shipper-leaning",
+          "live-stream engaged",
+          "playful romance content",
+          "brand-event participator"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.22,
+          "price_sensitivity": 0.12,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.31,
+          "green_value": 0.08,
+          "social_sharing": 0.96,
+          "service_charging": 0.14,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.13410596026490065,
+        "tags": [
+          "price-sensitive",
+          "BYD-watchers",
+          "promotion-hunters",
+          "deal-driven",
+          "social-feed-native"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.52,
+          "green_value": 0.22,
+          "social_sharing": 0.66,
+          "service_charging": 0.31,
+          "brand_trust": 0.4
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.09105960264900662,
+        "tags": [
+          "event-hype",
+          "celebrity-driven",
+          "social-sharing",
+          "brand-curious",
+          "sports-fan",
+          "light EV explorer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.42,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.3,
+          "green_value": 0.22,
+          "social_sharing": 0.93,
+          "service_charging": 0.14,
+          "brand_trust": 0.58
+        }
+      }
+    ]
+  },
+  {
+    "run": 6,
+    "seed": 6864,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.14144736842105263,
+        "tags": [
+          "fandom-led",
+          "live-stream fan",
+          "celebrity-affinity",
+          "playful-social",
+          "brand-event follower"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.08,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.12,
+          "green_value": 0.07,
+          "social_sharing": 0.95,
+          "service_charging": 0.03,
+          "brand_trust": 0.4
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.13486842105263158,
+        "tags": [
+          "fandom-driven",
+          "ship-content hunter",
+          "live-commerce engager",
+          "reward-seeking",
+          "playful romantic",
+          "socially viral"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.22,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.12,
+          "green_value": 0.03,
+          "social_sharing": 0.98,
+          "service_charging": 0.05,
+          "brand_trust": 0.42
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.05098684210526316,
+        "tags": [
+          "EV-policy watchers",
+          "energy-cost aware",
+          "status-conscious pragmatists",
+          "government-news followers",
+          "BYD-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.5,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.72,
+          "green_value": 0.7,
+          "social_sharing": 0.58,
+          "service_charging": 0.42,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.1118421052631579,
+        "tags": [
+          "EV-curious",
+          "celebrity-influenced",
+          "tech-and-comfort",
+          "price-aware aspirer",
+          "social-proof driven"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.36,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.62,
+          "green_value": 0.34,
+          "social_sharing": 0.88,
+          "service_charging": 0.55,
+          "brand_trust": 0.67
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.15625,
+        "tags": [
+          "price-sensitive EV watcher",
+          "brand-risk aware",
+          "tech-value seeker",
+          "service-anxious",
+          "Thailand urban buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.93,
+          "family_scenario": 0.46,
+          "tech_rationality": 0.82,
+          "green_value": 0.35,
+          "social_sharing": 0.22,
+          "service_charging": 0.84,
+          "brand_trust": 0.73
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.15625,
+        "tags": [
+          "event-driven EV explorer",
+          "celebrity-influenced",
+          "social-share seeker",
+          "deal-aware",
+          "brand-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.48,
+          "price_sensitivity": 0.67,
+          "family_scenario": 0.24,
+          "tech_rationality": 0.52,
+          "green_value": 0.31,
+          "social_sharing": 0.92,
+          "service_charging": 0.43,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.15789473684210525,
+        "tags": [
+          "deal-driven EV shopper",
+          "brand-comparison watcher",
+          "spec-sensitive upgrader",
+          "charging-conscious",
+          "Thai mainstream adopter"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.54,
+          "tech_rationality": 0.9,
+          "green_value": 0.48,
+          "social_sharing": 0.35,
+          "service_charging": 0.83,
+          "brand_trust": 0.86
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.09046052631578948,
+        "tags": [
+          "BYD-fan-community",
+          "price-aware EV buyer",
+          "tech-and-range practical",
+          "social-media driven",
+          "brand-comparison shopper"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.78,
+          "green_value": 0.55,
+          "social_sharing": 0.86,
+          "service_charging": 0.72,
+          "brand_trust": 0.67
+        }
+      }
+    ]
+  },
+  {
+    "run": 7,
+    "seed": 7864,
+    "clusters": [
+      {
+        "cluster": 1,
+        "share": 0.1515650741350906,
+        "tags": [
+          "fandom-driven",
+          "celebrity-coupled",
+          "playful-social",
+          "hype-seeking",
+          "brand-event-engaged"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.12,
+          "price_sensitivity": 0.05,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.08,
+          "green_value": 0.05,
+          "social_sharing": 0.96,
+          "service_charging": 0.03,
+          "brand_trust": 0.34
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.15321252059308071,
+        "tags": [
+          "deal-hunter",
+          "range-conscious",
+          "Chinese-EV-curious",
+          "promo-driven",
+          "tech-rational"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.52,
+          "price_sensitivity": 0.97,
+          "family_scenario": 0.41,
+          "tech_rationality": 0.86,
+          "green_value": 0.58,
+          "social_sharing": 0.39,
+          "service_charging": 0.78,
+          "brand_trust": 0.63
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.08896210873146623,
+        "tags": [
+          "policy-aware EV observer",
+          "price-and-energy sensitive",
+          "brand-skeptical",
+          "government-exemplar watcher",
+          "China-NEV news follower"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.8,
+          "price_sensitivity": 0.92,
+          "family_scenario": 0.25,
+          "tech_rationality": 0.78,
+          "green_value": 0.6,
+          "social_sharing": 0.55,
+          "service_charging": 0.7,
+          "brand_trust": 0.38
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.11696869851729819,
+        "tags": [
+          "event-driven",
+          "celebrity-fan",
+          "social-share-seeker",
+          "brand-activation-engaged",
+          "light-nev-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.28,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.26,
+          "green_value": 0.2,
+          "social_sharing": 0.93,
+          "service_charging": 0.14,
+          "brand_trust": 0.67
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.1630971993410214,
+        "tags": [
+          "ev-price-watcher",
+          "china-auto-news follower",
+          "spec-driven upgrader",
+          "value-conscious adopter",
+          "policy-sensitive buyer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.66,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.88,
+          "green_value": 0.35,
+          "social_sharing": 0.55,
+          "service_charging": 0.44,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.13673805601317957,
+        "tags": [
+          "price-watchers",
+          "BYD-focused",
+          "deal-seeking",
+          "social-media-native",
+          "meme-reactive"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.45,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.2,
+          "tech_rationality": 0.7,
+          "green_value": 0.35,
+          "social_sharing": 0.8,
+          "service_charging": 0.25,
+          "brand_trust": 0.5
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.1301482701812191,
+        "tags": [
+          "EV-obsessed social chatter",
+          "price-to-value comparer",
+          "feature-savvy urban buyer",
+          "brand-skeptical pragmatist",
+          "tech-and-bug watcher"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.72,
+          "price_sensitivity": 0.9,
+          "family_scenario": 0.28,
+          "tech_rationality": 0.86,
+          "green_value": 0.34,
+          "social_sharing": 0.8,
+          "service_charging": 0.45,
+          "brand_trust": 0.41
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.05930807248764415,
+        "tags": [
+          "fan-driven discovery",
+          "celebrity-led engagement",
+          "playful shipping culture",
+          "emotion-first car interest",
+          "social live-stream audience"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.12,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.22,
+          "green_value": 0.08,
+          "social_sharing": 0.95,
+          "service_charging": 0.1,
+          "brand_trust": 0.4
+        }
+      }
+    ]
+  },
+  {
+    "run": 8,
+    "seed": 8864,
+    "clusters": [
+      {
+        "cluster": 4,
+        "share": 0.08417508417508418,
+        "tags": [
+          "shipper-fan",
+          "livestream-engaged",
+          "celeb-culture",
+          "playful-commentator",
+          "emotion-led"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.08,
+          "price_sensitivity": 0.03,
+          "family_scenario": 0.02,
+          "tech_rationality": 0.05,
+          "green_value": 0.02,
+          "social_sharing": 0.98,
+          "service_charging": 0.02,
+          "brand_trust": 0.18
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.14983164983164984,
+        "tags": [
+          "fan-driven",
+          "livestream-hype",
+          "idol-culture",
+          "playful-social",
+          "brand-affinity"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.15,
+          "price_sensitivity": 0.1,
+          "family_scenario": 0.05,
+          "tech_rationality": 0.05,
+          "green_value": 0.05,
+          "social_sharing": 0.95,
+          "service_charging": 0.02,
+          "brand_trust": 0.35
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.08249158249158249,
+        "tags": [
+          "celebrity-led",
+          "event-hungry",
+          "social-media fan",
+          "brand-launch watcher",
+          "experience-seeking",
+          "tech-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.45,
+          "family_scenario": 0.1,
+          "tech_rationality": 0.4,
+          "green_value": 0.2,
+          "social_sharing": 0.95,
+          "service_charging": 0.15,
+          "brand_trust": 0.55
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.12289562289562289,
+        "tags": [
+          "EV price watcher",
+          "brand-comparison shopper",
+          "charging-range pragmatist",
+          "social-media car observer",
+          "deal-hunter"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.95,
+          "family_scenario": 0.12,
+          "tech_rationality": 0.84,
+          "green_value": 0.33,
+          "social_sharing": 0.78,
+          "service_charging": 0.58,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.10942760942760943,
+        "tags": [
+          "event-hunter",
+          "brand-fan",
+          "social-share",
+          "price-watchful",
+          "family-friendly",
+          "EV-curious"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.42,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.33,
+          "tech_rationality": 0.58,
+          "green_value": 0.28,
+          "social_sharing": 0.95,
+          "service_charging": 0.22,
+          "brand_trust": 0.54
+        }
+      },
+      {
+        "cluster": 0,
+        "share": 0.12457912457912458,
+        "tags": [
+          "price-sensitive EV watcher",
+          "Chinese-brand skeptic",
+          "deal-hunter",
+          "policy-aware",
+          "resale-risk conscious",
+          "service-worrier"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.78,
+          "price_sensitivity": 0.96,
+          "family_scenario": 0.35,
+          "tech_rationality": 0.82,
+          "green_value": 0.28,
+          "social_sharing": 0.46,
+          "service_charging": 0.74,
+          "brand_trust": 0.71
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.13804713804713806,
+        "tags": [
+          "EV-acceptor",
+          "price-aware urban driver",
+          "brand-banters",
+          "tech-curious commuter",
+          "status-sensitive pragmatist"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.58,
+          "price_sensitivity": 0.7,
+          "family_scenario": 0.22,
+          "tech_rationality": 0.66,
+          "green_value": 0.48,
+          "social_sharing": 0.84,
+          "service_charging": 0.62,
+          "brand_trust": 0.56
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.18855218855218855,
+        "tags": [
+          "value-driven EV shoppers",
+          "BYD-aware",
+          "motor-show browsers",
+          "price-first pragmatists",
+          "tech-curious comparers",
+          "brand-comparison readers"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.62,
+          "price_sensitivity": 0.96,
+          "family_scenario": 0.42,
+          "tech_rationality": 0.88,
+          "green_value": 0.5,
+          "social_sharing": 0.56,
+          "service_charging": 0.73,
+          "brand_trust": 0.67
+        }
+      }
+    ]
+  },
+  {
+    "run": 9,
+    "seed": 9864,
+    "clusters": [
+      {
+        "cluster": 0,
+        "share": 0.11639344262295082,
+        "tags": [
+          "shipping-fandom",
+          "live-commerce-engaged",
+          "price-watchers",
+          "meme-reactive",
+          "brand-promo-friendly"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.28,
+          "price_sensitivity": 0.72,
+          "family_scenario": 0.08,
+          "tech_rationality": 0.22,
+          "green_value": 0.12,
+          "social_sharing": 0.94,
+          "service_charging": 0.15,
+          "brand_trust": 0.46
+        }
+      },
+      {
+        "cluster": 5,
+        "share": 0.16721311475409836,
+        "tags": [
+          "event-driven fan",
+          "celebrity-seeking",
+          "giveaway hunter",
+          "social-first EV shopper",
+          "motor-show explorer"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.35,
+          "price_sensitivity": 0.5,
+          "family_scenario": 0.15,
+          "tech_rationality": 0.4,
+          "green_value": 0.2,
+          "social_sharing": 0.95,
+          "service_charging": 0.2,
+          "brand_trust": 0.45
+        }
+      },
+      {
+        "cluster": 6,
+        "share": 0.05573770491803279,
+        "tags": [
+          "ev-fandom",
+          "brand-comparison",
+          "price-conscious",
+          "tech-curious",
+          "socially engaged",
+          "politically vocal"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.54,
+          "price_sensitivity": 0.76,
+          "family_scenario": 0.18,
+          "tech_rationality": 0.68,
+          "green_value": 0.47,
+          "social_sharing": 0.82,
+          "service_charging": 0.49,
+          "brand_trust": 0.63
+        }
+      },
+      {
+        "cluster": 3,
+        "share": 0.13442622950819672,
+        "tags": [
+          "EV-tech-followers",
+          "price-aware pragmatists",
+          "safety-conscious buyers",
+          "BYD-watching",
+          "policy-savvy",
+          "brand-comparison"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.93,
+          "price_sensitivity": 0.81,
+          "family_scenario": 0.32,
+          "tech_rationality": 0.88,
+          "green_value": 0.67,
+          "social_sharing": 0.58,
+          "service_charging": 0.9,
+          "brand_trust": 0.76
+        }
+      },
+      {
+        "cluster": 7,
+        "share": 0.10327868852459017,
+        "tags": [
+          "EV-curious urban trendwatcher",
+          "status-and-style driven",
+          "feature-aware practical buyer",
+          "charging-and-safety cautious",
+          "social-media influenced"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.77,
+          "price_sensitivity": 0.32,
+          "family_scenario": 0.23,
+          "tech_rationality": 0.72,
+          "green_value": 0.28,
+          "social_sharing": 0.9,
+          "service_charging": 0.54,
+          "brand_trust": 0.58
+        }
+      },
+      {
+        "cluster": 1,
+        "share": 0.15245901639344261,
+        "tags": [
+          "celebrity-fandom",
+          "live-event-anticipation",
+          "cute-romance-aesthetic",
+          "brand-hashtag-engaged",
+          "gift-hunting",
+          "social-media-hype"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.18,
+          "price_sensitivity": 0.06,
+          "family_scenario": 0.1,
+          "tech_rationality": 0.05,
+          "green_value": 0.08,
+          "social_sharing": 0.98,
+          "service_charging": 0.02,
+          "brand_trust": 0.22
+        }
+      },
+      {
+        "cluster": 4,
+        "share": 0.14262295081967213,
+        "tags": [
+          "price-sensitive EV shopper",
+          "tech-curious upgrader",
+          "brand-comparison watcher",
+          "risk-aware buyer",
+          "feature-hungry SUV seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.73,
+          "price_sensitivity": 0.96,
+          "family_scenario": 0.48,
+          "tech_rationality": 0.84,
+          "green_value": 0.37,
+          "social_sharing": 0.31,
+          "service_charging": 0.7,
+          "brand_trust": 0.78
+        }
+      },
+      {
+        "cluster": 2,
+        "share": 0.12786885245901639,
+        "tags": [
+          "deal-hunter",
+          "EV-curious",
+          "spec-comparison",
+          "range-anxiety",
+          "promotion-driven",
+          "value-seeker"
+        ],
+        "dim_scores": {
+          "safety_trust": 0.34,
+          "price_sensitivity": 0.96,
+          "family_scenario": 0.29,
+          "tech_rationality": 0.9,
+          "green_value": 0.41,
+          "social_sharing": 0.44,
+          "service_charging": 0.68,
+          "brand_trust": 0.52
+        }
+      }
+    ]
+  }
+]
