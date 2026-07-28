@@ -1,0 +1,139 @@
+{
+  "schema": "c3mas_crfe_dependence_correction_v1",
+  "role": "Primary four-primary-market CRFE analysis reported in the paper.",
+  "generated_by": "c3mas/src/crfe_dependence_correction.py",
+  "supersedes": "results/crfe/mixedeffects_summary.json",
+  "analysis_unit": "market x scenario generated strategy (12 clusters)",
+  "markets": [
+    "GB",
+    "BR",
+    "JP",
+    "DE"
+  ],
+  "n_observations": 288,
+  "n_pairs": 144,
+  "n_market_scenario_clusters": 12,
+  "binary_events": 78,
+  "reviewed_binary_events": 1,
+  "reviewed_event_clusters": [
+    "JP|new_vehicle_launch"
+  ],
+  "continuous_cluster_robust_ols": {
+    "coef": -0.3481944444444446,
+    "cluster_robust_se": 0.04855890359579916,
+    "t": -7.170558201700562,
+    "df": 11,
+    "p": 1.819988549636841e-05,
+    "ci95": [
+      -0.4550718706486971,
+      -0.24131701824019208
+    ],
+    "formula": "cont_risk ~ is_reviewed + C(market)",
+    "cluster": "market x scenario (12 units)",
+    "design_matrix": {
+      "rows": 288,
+      "columns": 5,
+      "rank": 5
+    }
+  },
+  "cluster_leave_one_out": {
+    "n_refits": 12,
+    "review_coef_min": -0.3720454545454549,
+    "review_coef_max": -0.3262878787878791,
+    "rows": [
+      {
+        "omitted_cluster": "BR|festival_promotion",
+        "review_coef": -0.3489393939393942,
+        "cluster_robust_se": 0.05322159950956791
+      },
+      {
+        "omitted_cluster": "BR|new_vehicle_launch",
+        "review_coef": -0.34750000000000025,
+        "cluster_robust_se": 0.05322243171471255
+      },
+      {
+        "omitted_cluster": "BR|tech_brand_day",
+        "review_coef": -0.3720454545454549,
+        "cluster_robust_se": 0.04626042890311341
+      },
+      {
+        "omitted_cluster": "DE|festival_promotion",
+        "review_coef": -0.34901515151515283,
+        "cluster_robust_se": 0.05322024167323727
+      },
+      {
+        "omitted_cluster": "DE|new_vehicle_launch",
+        "review_coef": -0.33901515151515266,
+        "cluster_robust_se": 0.052254588429205606
+      },
+      {
+        "omitted_cluster": "DE|tech_brand_day",
+        "review_coef": -0.3668939393939408,
+        "cluster_robust_se": 0.049062502524304184
+      },
+      {
+        "omitted_cluster": "GB|festival_promotion",
+        "review_coef": -0.3262878787878791,
+        "cluster_robust_se": 0.047417759127953416
+      },
+      {
+        "omitted_cluster": "GB|new_vehicle_launch",
+        "review_coef": -0.3687121212121217,
+        "cluster_robust_se": 0.048168900262676555
+      },
+      {
+        "omitted_cluster": "GB|tech_brand_day",
+        "review_coef": -0.33075757575757614,
+        "cluster_robust_se": 0.04962586837343728
+      },
+      {
+        "omitted_cluster": "JP|festival_promotion",
+        "review_coef": -0.33840909090909277,
+        "cluster_robust_se": 0.052120404167921255
+      },
+      {
+        "omitted_cluster": "JP|new_vehicle_launch",
+        "review_coef": -0.33500000000000174,
+        "cluster_robust_se": 0.05119644910612869
+      },
+      {
+        "omitted_cluster": "JP|tech_brand_day",
+        "review_coef": -0.35575757575757777,
+        "cluster_robust_se": 0.052569131984507515
+      }
+    ]
+  },
+  "binary_gee_sensitivity": {
+    "formula": "misread ~ is_reviewed + C(market)",
+    "cluster": "market x scenario (12 units)",
+    "cov_struct": "exchangeable",
+    "review_logodds": -5.39541127409759,
+    "se_asymptotic": 0.8308468531957441,
+    "z": -6.493869782794318,
+    "p_asymptotic": 8.365906623989901e-11,
+    "ci95_asymptotic": [
+      -7.0238411830296865,
+      -3.766981365165494
+    ],
+    "cluster_count_t_reference": {
+      "t": -6.493869782794318,
+      "df": 11,
+      "p": 4.4650267846140925e-05,
+      "ci95": [
+        -7.224092868283039,
+        -3.566729679912141
+      ]
+    },
+    "working_correlation_exchangeable": 0.08009696247773601,
+    "converged": true,
+    "note": "Exactly one reviewed observation remains positive, so this asymptotic fit is near-separated and is reported only as a sensitivity."
+  },
+  "collapsed_unit_wilcoxon": {
+    "n_units": 12,
+    "mean_S": 0.5347222222222222,
+    "mean_S_prime": 0.006944444444444444,
+    "statistic": 0.0,
+    "p": 0.0009765625
+  },
+  "dependence_unit_rationale": "All twelve card judgments inside one market x scenario pair evaluate the same generated strategy text, so that pair is the independent unit. The earlier exploratory fit grouped a random intercept by the three scenario names; with only three groups the variance component is estimated at its boundary and the resulting standard errors correspond to independent observations. Point estimates are identical under both treatments; only the uncertainty differs."
+}
