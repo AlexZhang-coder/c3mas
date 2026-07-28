@@ -43,18 +43,24 @@ python src/make_figures.py
 # Submission-grade real-data exports of Figures 3-6 (writes figures_real/ + manifest)
 python src/plot_real_figures.py
 
-# RQ2: four-market cluster-robust mixed-effects analysis (S vs S')
-python src/crfe_mixedeffects.py
+# RQ2: four-market S/S' estimate clustered by market x scenario (12 clusters)
+python src/crfe_dependence_correction.py
 
 # RQ3: component paths, seven-configuration ladder, Friedman/Nemenyi
 python src/ablation_analyze.py
 python src/nemenyi_posthoc.py
 
-# RQ4: 4x4 matrix strategy-clustered model and GEE sensitivity
+# RQ4: 4x4 matrix clustered by generated strategy (48 clusters) + GEE sensitivity
+python src/evaluator_dependence_correction.py
+
+# Earlier exploratory fits at a coarser dependence unit (retained for transparency)
+python src/crfe_mixedeffects.py
 python src/matrix_mixedeffects.py
 ```
 
 Each analysis script documents its inputs/outputs in its module docstring; figure manifests (`results/figures/figure_source_manifest.json`, `figures_real/figure_source_manifest.json`) record the SHA-256 of every source artifact behind every figure.
+
+The two RQ2/RQ4 inferential models are reported at the dependence unit described in the paper's Section 4: the market × scenario pair (12 clusters, t(11)) and the generated strategy (48 clusters, t(47)). `results/README.md` states which artifact backs each reported statistic and why those units were chosen; the earlier fits in `results/crfe/mixedeffects_summary.json` and `results/crfe_matrix/mixedeffects_summary.json` are kept unchanged, with the same point estimates and wider-unit standard errors.
 
 ## Map from paper items to code and artifacts
 
@@ -66,10 +72,10 @@ Each analysis script documents its inputs/outputs in its module docstring; figur
 | Table 3, Fig. 3 (ten-run stability, jackknife) | `src/cpac_stage2_tag.py`, `src/cpac_stage34_runs.py`, `src/cpac_stability.py` | `results/stage2/*_personas.json`, `results/stage34/*_runs.json`, `results/stage4/*_stability.json`, `calibration_table_*.json`, `stability_summary.csv` |
 | Transfer diagnostic (−0.313 → +0.655) | `src/cpac_transfer.py` | `results/stage4/cpac_transfer_summary.json` |
 | Table 4, Fig. 4 (S/S′ stress test, 180 pairs) | `src/crfe_cards.py`, `src/crfe_strategies.py`, `src/crfe_evaluate.py`, `src/crfe_analyze.py` | `results/crfe/cards_*.json`, `strategies_*.json`, `evals_*.json`, `crfe_main.json`, `table5_summary.csv` |
-| Four-market continuous estimate (−0.348) | `src/crfe_expand.py`, `src/crfe_mixedeffects.py` | `results/crfe_expand/expand_GB.json`, `results/crfe/mixedeffects_summary.json` |
+| Four-market continuous estimate (−0.348), t(11), LOCO range, collapsed-unit check | `src/crfe_expand.py`, `src/crfe_dependence_correction.py` | `results/crfe_expand/expand_GB.json`, `results/crfe/dependence_correction/crfe_dependence_correction.json` |
 | Table 5 (component paths) | `src/ablation_baseline.py`, `src/ablation_extra.py`, `src/ablation_analyze.py` | `results/ablation/wo_*.json`, `ablation_*.csv`, `stats.json` |
 | Table 6, Fig. 5 (seven-configuration ladder) | `src/baselines_extra.py`, `src/baseline_table_full.py`, `src/nemenyi_posthoc.py` | `results/ablation/{keyword_rule,tfidf_cluster,single_llm_cot,single_llm_schema,camel_mas,rag_llm}_*.json`, `table7_full.*`, `baselines_*`, `nemenyi_summary.json` |
-| Table 7, Fig. 6 (4×4 matrix, 1,536 judgments) | `src/crfe_matrix_strategies.py`, `src/fill_matrix_strat.py`, `src/drive_matrix_eval.py`, `src/crfe_matrix_evaluate.py`, `src/crfe_matrix_analyze.py`, `src/matrix_mixedeffects.py` | `results/crfe_matrix/strat_*.json`, `eval_*.json`, `matrix_misread_*.csv`, `matrix_summary.json`, `mixedeffects_summary.json` |
+| Table 7, Fig. 6 (4×4 matrix, 1,536 judgments) | `src/crfe_matrix_strategies.py`, `src/fill_matrix_strat.py`, `src/drive_matrix_eval.py`, `src/crfe_matrix_evaluate.py`, `src/crfe_matrix_analyze.py`, `src/evaluator_dependence_correction.py` | `results/crfe_matrix/strat_*.json`, `eval_*.json`, `matrix_misread_*.csv`, `matrix_summary.json`, `dependence_correction/evaluator_dependence_correction.json` |
 | §5.3.1 boundary tasks (adversarial, injection) | `src/adv_traps.py`, `src/adv_experiment.py`, `src/adv_analyze.py`, `src/inject_experiment.py` | `results/adversarial/adv_*.json`, `results/inject/inject_*.json` |
 | §5.4.1 LLM-simulated role evidence | `src/sim_eval_config.py`, `src/sim_expert_eval.py`, `src/sim_user_eval.py`, `src/sim_eval_analyze.py` | `results/sim_eval/expert_scores.json`, `user_scores.json`, `sim_eval_summary.json` |
 | Corpus embedding/clustering upstream | `src/embed_all.py`, `src/embed_resumable.py` | requires the raw corpus (not redistributed) |

@@ -1,4 +1,15 @@
 {
+  "_artifact_status": {
+    "role": "early exploratory fit, retained for transparency",
+    "reported_in_paper": false,
+    "superseded_by": "results/crfe/dependence_correction/crfe_dependence_correction.json",
+    "produced_by": "src/crfe_mixedeffects.py",
+    "analysis_unit": "scenario name (3 groups)",
+    "reason_superseded": "Grouping by scenario name pools the four markets into three groups, so the random intercept lands on the boundary (scenario_var = 0.0, scenario_icc = 0.0). With zero between-group variance the 288 observations are treated as independent, which is why 'mixed_continuous.p' is far smaller than the paper's value. The point estimate is unaffected.",
+    "point_estimate_note": "review_coef here (-0.3482) equals the coefficient reported in the paper; only the standard error, confidence interval and p value differ.",
+    "reported_values": "The paper reports the market x scenario clustered fit: S'-S = -0.348, 95% CI [-0.455, -0.241], t(11) = -7.17, p = 1.82e-05. See the superseding artifact.",
+    "see_also": "results/README.md"
+  },
   "n_obs": 288,
   "n_markets": 4,
   "n_scenarios_per_market": 3,

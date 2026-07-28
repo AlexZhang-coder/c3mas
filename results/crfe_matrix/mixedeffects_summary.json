@@ -1,4 +1,15 @@
 {
+  "_artifact_status": {
+    "role": "early exploratory fit, retained for transparency",
+    "reported_in_paper": false,
+    "superseded_by": "results/crfe_matrix/dependence_correction/evaluator_dependence_correction.json",
+    "produced_by": "src/matrix_mixedeffects.py",
+    "analysis_unit": "generator family (4 groups)",
+    "reason_superseded": "Grouping by generator family gives four groups, which is too coarse to absorb the dependence among the 32 evaluations that share one generated strategy. The paper clusters at the generated-strategy unit (market x generator x scenario; 48 clusters) and uses a t(47) small-cluster reference, which widens the interval accordingly. The point estimate is unaffected.",
+    "point_estimate_note": "selfpref_continuous.coef here (-0.0201) equals the same-family coefficient reported in the paper, and the evaluator_severity_model coefficients (+0.0708 / +0.0945 / +0.1098) equal the reported severity coefficients; only the standard errors, confidence intervals and p values differ.",
+    "reported_values": "The paper reports the 48-cluster fit: same_family = -0.020, 95% CI [-0.0438, 0.0037], t(47) = -1.698, p = 0.0961; evaluator severity relative to Alibaba +0.110 (p = 5.67e-10, OpenAI), +0.095 (p = 1.19e-06, Google), +0.071 (p = 3.96e-05, Anthropic). See the superseding artifact.",
+    "see_also": "results/README.md"
+  },
   "n_items": 1536,
   "n_diagonal": 384,
   "n_offdiagonal": 1152,

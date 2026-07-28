@@ -1,0 +1,507 @@
+{
+  "schema": "c3mas_evaluator_dependence_correction_v1",
+  "role": "Primary crossed generator-evaluator matrix analysis reported in the paper.",
+  "generated_by": "c3mas/src/evaluator_dependence_correction.py",
+  "supersedes": "results/crfe_matrix/mixedeffects_summary.json",
+  "analysis_unit": "generated strategy: market x generator x scenario (48 clusters)",
+  "markets": [
+    "BR",
+    "GB",
+    "JP",
+    "DE"
+  ],
+  "families": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Alibaba"
+  ],
+  "n_observations": 1536,
+  "n_strategy_clusters": 48,
+  "same_family_observations": 384,
+  "cross_family_observations": 1152,
+  "binary_events": 157,
+  "continuous_cluster_robust_ols_primary": {
+    "formula": "cont_risk ~ same_family + C(evaluator) + C(generator) + C(scenario) + C(card)",
+    "design_matrix": {
+      "rows": 1536,
+      "columns": 41,
+      "rank": 41,
+      "rank_deficiency": 0
+    },
+    "same_family": {
+      "coef": -0.020069444444444466,
+      "cluster_robust_se": 0.011820548069416398,
+      "t": -1.6978438162584564,
+      "df": 47,
+      "p": 0.09614990168290202,
+      "ci95": [
+        -0.043849319890179594,
+        0.0037104310012906656
+      ]
+    },
+    "evaluator_severity_relative_to_Alibaba": {
+      "Anthropic": {
+        "coef": 0.0707552083333334,
+        "cluster_robust_se": 0.01558322204897166,
+        "t": 4.5404736010934625,
+        "df": 47,
+        "p": 3.9023077042553085e-05,
+        "ci95": [
+          0.03940580920297015,
+          0.10210460746369665
+        ]
+      },
+      "Google": {
+        "coef": 0.09453125000000008,
+        "cluster_robust_se": 0.016949053307469215,
+        "t": 5.577376404754209,
+        "df": 47,
+        "p": 1.1669235704099224e-06,
+        "ci95": [
+          0.06043415279199878,
+          0.12862834720800137
+        ]
+      },
+      "OpenAI": {
+        "coef": 0.10981770833333333,
+        "cluster_robust_se": 0.014123226027966219,
+        "t": 7.775681569910226,
+        "df": 47,
+        "p": 5.517025284789855e-10,
+        "ci95": [
+          0.08140544234831099,
+          0.13822997431835568
+        ]
+      }
+    },
+    "note": "Full-rank specification. The same-family estimate reported in the paper comes from this fit."
+  },
+  "continuous_redundant_market_formula_sensitivity": {
+    "formula": "cont_risk ~ same_family + C(evaluator) + C(generator) + C(market) + C(scenario) + C(card)",
+    "design_matrix": {
+      "rows": 1536,
+      "columns": 44,
+      "rank": 41,
+      "rank_deficiency": 3
+    },
+    "same_family": {
+      "coef": -0.020069444444444626,
+      "cluster_robust_se": 0.011832426030614027,
+      "t": -1.6961394385664417,
+      "df": 47,
+      "p": 0.09647450717269934,
+      "ci95": [
+        -0.04387321526594154,
+        0.0037343263770522883
+      ]
+    },
+    "evaluator_severity_relative_to_Alibaba": {
+      "Anthropic": {
+        "coef": 0.07075520833333326,
+        "cluster_robust_se": 0.015598880959687582,
+        "t": 4.5359156542182095,
+        "df": 47,
+        "p": 3.961296511575306e-05,
+        "ci95": [
+          0.03937430753788191,
+          0.10213610912878462
+        ]
+      },
+      "Google": {
+        "coef": 0.09453124999999972,
+        "cluster_robust_se": 0.016966084683369995,
+        "t": 5.571777564723487,
+        "df": 47,
+        "p": 1.1897098948855451e-06,
+        "ci95": [
+          0.06039989008309426,
+          0.12866260991690517
+        ]
+      },
+      "OpenAI": {
+        "coef": 0.10981770833333324,
+        "cluster_robust_se": 0.01413741785137077,
+        "t": 7.767875964894485,
+        "df": 47,
+        "p": 5.667770320255715e-10,
+        "ci95": [
+          0.08137689208220425,
+          0.13825852458446222
+        ]
+      }
+    },
+    "max_absolute_fitted_value_difference_vs_primary": 4.440892098500626e-15,
+    "note": "C(card) uses market-qualified identifiers and already spans the market indicators, so this variant adds three redundant columns without changing fitted values. Its residual degrees of freedom count the redundant columns, which very slightly widens the small-sample correction. The evaluator-severity values reported in the paper come from this fit; the primary-fit versions above differ only in the fourth significant digit."
+  },
+  "binary_gee_sensitivity": {
+    "formula": "misread ~ same_family + C(evaluator) + C(generator) + C(market) + C(scenario)",
+    "cluster": "generated strategy (48 units)",
+    "cov_struct": "exchangeable",
+    "same_family_logodds": -0.6686031489695053,
+    "se_asymptotic": 0.3563966492494872,
+    "z": -1.8760085157295214,
+    "p_asymptotic": 0.06065411056930934,
+    "ci95_asymptotic": [
+      -1.3671277457092543,
+      0.029921447770243637
+    ],
+    "cluster_count_t_reference": {
+      "t": -1.8760085157295214,
+      "df": 47,
+      "p": 0.06687213242415273,
+      "ci95": [
+        -1.3855807272222358,
+        0.04837442928322511
+      ]
+    },
+    "working_correlation_exchangeable": 0.04893276159821127,
+    "converged": true
+  },
+  "cluster_leave_one_out": {
+    "n_refits": 48,
+    "same_family_coef_min": -0.024935839371980795,
+    "same_family_coef_max": -0.011335295893719401,
+    "same_family_sign_retained": true,
+    "rows": [
+      {
+        "omitted_cluster": "BR|Alibaba|festival_promotion",
+        "same_family_coef": -0.017816274154589404,
+        "evaluator_Anthropic_coef": 0.06878332498201246,
+        "evaluator_Google_coef": 0.0918684313649914,
+        "evaluator_OpenAI_coef": 0.10769289945009759
+      },
+      {
+        "omitted_cluster": "BR|Alibaba|new_vehicle_launch",
+        "same_family_coef": -0.018848882850241624,
+        "evaluator_Anthropic_coef": 0.06933721027340864,
+        "evaluator_Google_coef": 0.09375210389043105,
+        "evaluator_OpenAI_coef": 0.10835316772021826
+      },
+      {
+        "omitted_cluster": "BR|Alibaba|tech_brand_day",
+        "same_family_coef": -0.019609752415459022,
+        "evaluator_Anthropic_coef": 0.07041722877479656,
+        "evaluator_Google_coef": 0.09430020749820081,
+        "evaluator_OpenAI_coef": 0.10900765430671129
+      },
+      {
+        "omitted_cluster": "BR|Anthropic|festival_promotion",
+        "same_family_coef": -0.0201494565217391,
+        "evaluator_Anthropic_coef": 0.0693851179463461,
+        "evaluator_Google_coef": 0.09348404255319165,
+        "evaluator_OpenAI_coef": 0.10699468085106388
+      },
+      {
+        "omitted_cluster": "BR|Anthropic|new_vehicle_launch",
+        "same_family_coef": -0.022051630434782414,
+        "evaluator_Anthropic_coef": 0.0685999653098986,
+        "evaluator_Google_coef": 0.0942819148936171,
+        "evaluator_OpenAI_coef": 0.1095478723404259
+      },
+      {
+        "omitted_cluster": "BR|Anthropic|tech_brand_day",
+        "same_family_coef": -0.020774456521738895,
+        "evaluator_Anthropic_coef": 0.06995692645698444,
+        "evaluator_Google_coef": 0.0946808510638295,
+        "evaluator_OpenAI_coef": 0.10938829787234047
+      },
+      {
+        "omitted_cluster": "BR|Google|festival_promotion",
+        "same_family_coef": -0.011335295893719401,
+        "evaluator_Anthropic_coef": 0.08130319148936152,
+        "evaluator_Google_coef": 0.10933329157672939,
+        "evaluator_OpenAI_coef": 0.11747340425531888
+      },
+      {
+        "omitted_cluster": "BR|Google|new_vehicle_launch",
+        "same_family_coef": -0.01928819444444442,
+        "evaluator_Anthropic_coef": 0.06800531914893644,
+        "evaluator_Google_coef": 0.0940045065011822,
+        "evaluator_OpenAI_coef": 0.10864361702127681
+      },
+      {
+        "omitted_cluster": "BR|Google|tech_brand_day",
+        "same_family_coef": -0.020049064009661666,
+        "evaluator_Anthropic_coef": 0.06960106382978727,
+        "evaluator_Google_coef": 0.09398831778702854,
+        "evaluator_OpenAI_coef": 0.10928191489361687
+      },
+      {
+        "omitted_cluster": "BR|OpenAI|festival_promotion",
+        "same_family_coef": -0.020240036231883866,
+        "evaluator_Anthropic_coef": 0.07119680851063834,
+        "evaluator_Google_coef": 0.09441489361702143,
+        "evaluator_OpenAI_coef": 0.10975553114400258
+      },
+      {
+        "omitted_cluster": "BR|OpenAI|new_vehicle_launch",
+        "same_family_coef": -0.019877717391304506,
+        "evaluator_Anthropic_coef": 0.07013297872340431,
+        "evaluator_Google_coef": 0.09441489361702143,
+        "evaluator_OpenAI_coef": 0.10976324005550435
+      },
+      {
+        "omitted_cluster": "BR|OpenAI|tech_brand_day",
+        "same_family_coef": -0.020493659420289564,
+        "evaluator_Anthropic_coef": 0.07199468085106368,
+        "evaluator_Google_coef": 0.0946808510638295,
+        "evaluator_OpenAI_coef": 0.10985651788467429
+      },
+      {
+        "omitted_cluster": "DE|Alibaba|festival_promotion",
+        "same_family_coef": -0.020877868357487984,
+        "evaluator_Anthropic_coef": 0.07150803975228695,
+        "evaluator_Google_coef": 0.09419420996505302,
+        "evaluator_OpenAI_coef": 0.11182718868845737
+      },
+      {
+        "omitted_cluster": "DE|Alibaba|new_vehicle_launch",
+        "same_family_coef": -0.01969127415458896,
+        "evaluator_Anthropic_coef": 0.07002002710967203,
+        "evaluator_Google_coef": 0.09403598455648077,
+        "evaluator_OpenAI_coef": 0.10991364413094898
+      },
+      {
+        "omitted_cluster": "DE|Alibaba|tech_brand_day",
+        "same_family_coef": -0.024935839371980795,
+        "evaluator_Anthropic_coef": 0.07491884764621265,
+        "evaluator_Google_coef": 0.09654118807174439,
+        "evaluator_OpenAI_coef": 0.11824331573131892
+      },
+      {
+        "omitted_cluster": "DE|Anthropic|festival_promotion",
+        "same_family_coef": -0.021644021739130437,
+        "evaluator_Anthropic_coef": 0.0684756591119334,
+        "evaluator_Google_coef": 0.0937500000000001,
+        "evaluator_OpenAI_coef": 0.10848404255319129
+      },
+      {
+        "omitted_cluster": "DE|Anthropic|new_vehicle_launch",
+        "same_family_coef": -0.020566123188405883,
+        "evaluator_Anthropic_coef": 0.07009433780450271,
+        "evaluator_Google_coef": 0.09454787234042586,
+        "evaluator_OpenAI_coef": 0.10930851063829825
+      },
+      {
+        "omitted_cluster": "DE|Anthropic|tech_brand_day",
+        "same_family_coef": -0.019823369565217634,
+        "evaluator_Anthropic_coef": 0.06957822617946363,
+        "evaluator_Google_coef": 0.09175531914893625,
+        "evaluator_OpenAI_coef": 0.10832446808510658
+      },
+      {
+        "omitted_cluster": "DE|Google|festival_promotion",
+        "same_family_coef": -0.01915232487922683,
+        "evaluator_Anthropic_coef": 0.07305851063829763,
+        "evaluator_Google_coef": 0.09719888670469688,
+        "evaluator_OpenAI_coef": 0.11276595744680826
+      },
+      {
+        "omitted_cluster": "DE|Google|new_vehicle_launch",
+        "same_family_coef": -0.020818991545893437,
+        "evaluator_Anthropic_coef": 0.0733244680851065,
+        "evaluator_Google_coef": 0.09556768103093827,
+        "evaluator_OpenAI_coef": 0.11260638297872323
+      },
+      {
+        "omitted_cluster": "DE|Google|tech_brand_day",
+        "same_family_coef": -0.021208484299516696,
+        "evaluator_Anthropic_coef": 0.0727925531914898,
+        "evaluator_Google_coef": 0.0942296067170317,
+        "evaluator_OpenAI_coef": 0.1102925531914893
+      },
+      {
+        "omitted_cluster": "DE|OpenAI|festival_promotion",
+        "same_family_coef": -0.0202853260869564,
+        "evaluator_Anthropic_coef": 0.07119680851063806,
+        "evaluator_Google_coef": 0.09494680851063805,
+        "evaluator_OpenAI_coef": 0.10988754625346853
+      },
+      {
+        "omitted_cluster": "DE|OpenAI|new_vehicle_launch",
+        "same_family_coef": -0.020656702898550275,
+        "evaluator_Anthropic_coef": 0.07146276595744669,
+        "evaluator_Google_coef": 0.0952127659574467,
+        "evaluator_OpenAI_coef": 0.10969347440641355
+      },
+      {
+        "omitted_cluster": "DE|OpenAI|tech_brand_day",
+        "same_family_coef": -0.02016757246376786,
+        "evaluator_Anthropic_coef": 0.07199468085106357,
+        "evaluator_Google_coef": 0.09468085106382984,
+        "evaluator_OpenAI_coef": 0.11018260484119596
+      },
+      {
+        "omitted_cluster": "GB|Alibaba|festival_promotion",
+        "same_family_coef": -0.018350694444444565,
+        "evaluator_Anthropic_coef": 0.06852873817966873,
+        "evaluator_Google_coef": 0.09374150413711556,
+        "evaluator_OpenAI_coef": 0.10767767434988122
+      },
+      {
+        "omitted_cluster": "GB|Alibaba|new_vehicle_launch",
+        "same_family_coef": -0.019356129227053147,
+        "evaluator_Anthropic_coef": 0.06815119423887313,
+        "evaluator_Google_coef": 0.09509268360057542,
+        "evaluator_OpenAI_coef": 0.1097203431750434
+      },
+      {
+        "omitted_cluster": "GB|Alibaba|tech_brand_day",
+        "same_family_coef": -0.01979996980676344,
+        "evaluator_Anthropic_coef": 0.07055425467673972,
+        "evaluator_Google_coef": 0.0948361695703566,
+        "evaluator_OpenAI_coef": 0.10890531850652672
+      },
+      {
+        "omitted_cluster": "GB|Anthropic|festival_promotion",
+        "same_family_coef": -0.020982789855072348,
+        "evaluator_Anthropic_coef": 0.06995249383287108,
+        "evaluator_Google_coef": 0.09468085106383001,
+        "evaluator_OpenAI_coef": 0.1100000000000001
+      },
+      {
+        "omitted_cluster": "GB|Anthropic|new_vehicle_launch",
+        "same_family_coef": -0.019343297101449372,
+        "evaluator_Anthropic_coef": 0.07158312133826791,
+        "evaluator_Google_coef": 0.09454787234042646,
+        "evaluator_OpenAI_coef": 0.11010638297872422
+      },
+      {
+        "omitted_cluster": "GB|Anthropic|tech_brand_day",
+        "same_family_coef": -0.019334239130435207,
+        "evaluator_Anthropic_coef": 0.07184927150786352,
+        "evaluator_Google_coef": 0.09547872340425556,
+        "evaluator_OpenAI_coef": 0.10994680851063834
+      },
+      {
+        "omitted_cluster": "GB|Google|festival_promotion",
+        "same_family_coef": -0.020094353864734047,
+        "evaluator_Anthropic_coef": 0.0711968085106387,
+        "evaluator_Google_coef": 0.09451926906670823,
+        "evaluator_OpenAI_coef": 0.10941489361702161
+      },
+      {
+        "omitted_cluster": "GB|Google|new_vehicle_launch",
+        "same_family_coef": -0.01998565821256046,
+        "evaluator_Anthropic_coef": 0.07026595744680823,
+        "evaluator_Google_coef": 0.09398966684654114,
+        "evaluator_OpenAI_coef": 0.1084308510638296
+      },
+      {
+        "omitted_cluster": "GB|Google|tech_brand_day",
+        "same_family_coef": -0.02022116545893702,
+        "evaluator_Anthropic_coef": 0.07132978723404276,
+        "evaluator_Google_coef": 0.09451657094768279,
+        "evaluator_OpenAI_coef": 0.10965425531914925
+      },
+      {
+        "omitted_cluster": "GB|OpenAI|festival_promotion",
+        "same_family_coef": -0.02041213768115916,
+        "evaluator_Anthropic_coef": 0.07226063829787233,
+        "evaluator_Google_coef": 0.09521276595744665,
+        "evaluator_OpenAI_coef": 0.1102039970706134
+      },
+      {
+        "omitted_cluster": "GB|OpenAI|new_vehicle_launch",
+        "same_family_coef": -0.019877717391304017,
+        "evaluator_Anthropic_coef": 0.06999999999999992,
+        "evaluator_Google_coef": 0.09494680851063828,
+        "evaluator_OpenAI_coef": 0.10989621877890832
+      },
+      {
+        "omitted_cluster": "GB|OpenAI|tech_brand_day",
+        "same_family_coef": -0.020240036231883946,
+        "evaluator_Anthropic_coef": 0.07226063829787244,
+        "evaluator_Google_coef": 0.09574468085106413,
+        "evaluator_OpenAI_coef": 0.11055340348442802
+      },
+      {
+        "omitted_cluster": "JP|Alibaba|festival_promotion",
+        "same_family_coef": -0.018839824879227172,
+        "evaluator_Anthropic_coef": 0.07173063457189832,
+        "evaluator_Google_coef": 0.09215616648679203,
+        "evaluator_OpenAI_coef": 0.10752850691232366
+      },
+      {
+        "omitted_cluster": "JP|Alibaba|new_vehicle_launch",
+        "same_family_coef": -0.01833257850241544,
+        "evaluator_Anthropic_coef": 0.06626771443622208,
+        "evaluator_Google_coef": 0.09320920379792444,
+        "evaluator_OpenAI_coef": 0.11041665060643499
+      },
+      {
+        "omitted_cluster": "JP|Alibaba|tech_brand_day",
+        "same_family_coef": -0.018178592995169197,
+        "evaluator_Anthropic_coef": 0.06732826793606733,
+        "evaluator_Google_coef": 0.09320592751053534,
+        "evaluator_OpenAI_coef": 0.10889741687223758
+      },
+      {
+        "omitted_cluster": "JP|Anthropic|festival_promotion",
+        "same_family_coef": -0.020756340579710077,
+        "evaluator_Anthropic_coef": 0.06969135445575059,
+        "evaluator_Google_coef": 0.09441489361702088,
+        "evaluator_OpenAI_coef": 0.10880319148936143
+      },
+      {
+        "omitted_cluster": "JP|Anthropic|new_vehicle_launch",
+        "same_family_coef": -0.020575181159420503,
+        "evaluator_Anthropic_coef": 0.06849840040086366,
+        "evaluator_Google_coef": 0.0916223404255321,
+        "evaluator_OpenAI_coef": 0.10747340425531933
+      },
+      {
+        "omitted_cluster": "JP|Anthropic|tech_brand_day",
+        "same_family_coef": -0.020185688405797146,
+        "evaluator_Anthropic_coef": 0.07050136833179163,
+        "evaluator_Google_coef": 0.0940159574468087,
+        "evaluator_OpenAI_coef": 0.10992021276595751
+      },
+      {
+        "omitted_cluster": "JP|Google|festival_promotion",
+        "same_family_coef": -0.020583484299516574,
+        "evaluator_Anthropic_coef": 0.0706648936170213,
+        "evaluator_Google_coef": 0.0939769471425638,
+        "evaluator_OpenAI_coef": 0.10978723404255317
+      },
+      {
+        "omitted_cluster": "JP|Google|new_vehicle_launch",
+        "same_family_coef": -0.021516455314009534,
+        "evaluator_Anthropic_coef": 0.07119680851063823,
+        "evaluator_Google_coef": 0.09342518180182922,
+        "evaluator_OpenAI_coef": 0.11039893617021271
+      },
+      {
+        "omitted_cluster": "JP|Google|tech_brand_day",
+        "same_family_coef": -0.022349788647342925,
+        "evaluator_Anthropic_coef": 0.06986702127659648,
+        "evaluator_Google_coef": 0.09181170662452501,
+        "evaluator_OpenAI_coef": 0.10938829787234046
+      },
+      {
+        "omitted_cluster": "JP|OpenAI|festival_promotion",
+        "same_family_coef": -0.0208378623188403,
+        "evaluator_Anthropic_coef": 0.07226063829787237,
+        "evaluator_Google_coef": 0.09574468085106397,
+        "evaluator_OpenAI_coef": 0.10995557739747153
+      },
+      {
+        "omitted_cluster": "JP|OpenAI|new_vehicle_launch",
+        "same_family_coef": -0.02167119565217357,
+        "evaluator_Anthropic_coef": 0.0706648936170213,
+        "evaluator_Google_coef": 0.09148936170212783,
+        "evaluator_OpenAI_coef": 0.10717188945420894
+      },
+      {
+        "omitted_cluster": "JP|OpenAI|tech_brand_day",
+        "same_family_coef": -0.0211458333333333,
+        "evaluator_Anthropic_coef": 0.07226063829787209,
+        "evaluator_Google_coef": 0.09521276595744727,
+        "evaluator_OpenAI_coef": 0.10947030141843976
+      }
+    ]
+  },
+  "dependence_unit_rationale": "All 32 judgments inside one market x generator x scenario cell score the same generated strategy text across eight fixed cards and four evaluator families, so that cell is the independent unit. The earlier exploratory fit grouped a random intercept by the four generator families only. Point estimates are identical under both treatments; only the uncertainty differs.",
+  "boundary": "The same-family point estimate is negative but its 95% cluster-robust interval includes zero, so no same-family effect is separated at the 0.05 level. Evaluator-severity contrasts remain clearly resolved. Neither result establishes cultural correctness."
+}
